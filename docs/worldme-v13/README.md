@@ -51,16 +51,16 @@ love 的反色每次维持 2–4 帧，长短由原混音 1.8–10 kHz 能量决
 ## 复现与验收
 
 ```powershell
-& 'python' build-worldme-v13.py
-node verify-worldme-v13.mjs
-node render-worldme-v13.mjs
-node package-worldme-v13.mjs
-& 'python' verify-worldme-v13-encoded.py
-& 'python' verify-worldme-v13-rhythm.py
-node verify-worldme-v13-review.mjs
-node finalize-worldme-v13.mjs
+& 'python' scripts/build/current.py
+node scripts/verify/verify.mjs
+node scripts/render/studies.mjs
+node scripts/render/assemble-hd.mjs
+& 'python' scripts/verify/verify-encoded.py
+& 'python' scripts/verify/verify-rhythm.py
+node scripts/verify/verify-review.mjs
+node scripts/verify/finalize.mjs
 ```
 
-输入为原音轨 `src/worldme-v8/full.wav` 与 V12 整曲。新镜头 6171 帧，整曲 13014 帧，1920×1080 / 60 fps。实际 WebGL 设备要求 RTX 5070；编码器为 NVENC。修改视觉代码后使用新的帧缓存目录。
+输入为原音轨 `src/mv/versions/worldme-v8/full.wav` 与 V12 整曲。新镜头 6171 帧，整曲 13014 帧，1920×1080 / 60 fps。实际 WebGL 设备要求 RTX 5070；编码器为 NVENC。修改视觉代码后使用新的帧缓存目录。
 
 验收记录包含浏览器 856 个采样点、原始帧与编码帧比较、拼接边界、音轨相关性、反色保持规则及播放器功能。检查光标和碎片深度不能为正、训练误差递减、平面收缩至沙盒范围、倍增数量与背景状态一致。视觉验收使用导出关键帧和转场密集采样，不声称已人工逐帧审看整曲所有画面。

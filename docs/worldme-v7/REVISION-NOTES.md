@@ -24,8 +24,8 @@
 
 ```powershell
 node render.mjs --film worldme-v7-travel --frames=0:600 --frames-dir=output/frames-v7-travel-focus --workers=2 --encoder=h264_nvenc --require-gpu=NVIDIA --out=output/worldme-v7-travel.mp4
-node verify-worldme-v7.mjs
-node finalize-worldme-v7.mjs
+node scripts/archive/v7/verify-worldme-v7.mjs
+node scripts/archive/v7/finalize-worldme-v7.mjs
 ```
 
 有画面修改时必须用新的 frames-dir，避免断点续渲读入旧帧。每支 MP4 附带 render.json，记录实际 GPU、编码器与帧数。

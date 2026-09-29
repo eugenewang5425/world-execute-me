@@ -6,7 +6,7 @@
 
 - `output/worldme-preview.mp4`：H.264 + AAC，可直接播放。
 - `output/worldme-preview-stills/`：五个镜头的检查静帧。
-- 原有 `output/world-execute-me.mp4` 与 `src/worldme/` 保留。
+- 原有 `output/world-execute-me.mp4` 与 `src/mv/versions/worldme/` 保留。
 
 ## 分镜
 
@@ -31,12 +31,12 @@
 在项目根目录执行：
 
 ```powershell
-node build-worldme-preview.mjs
+node scripts/archive/prototype/build-worldme-preview.mjs
 node render.mjs --film worldme-preview --frames=0:450 --workers=4 --out=output/worldme-preview.mp4
 ```
 
 `--frames` 使用断点续渲。修改画面后，要换一个新的 `--frames-dir` 输出目录，避免复用旧帧。例如 `--frames-dir=frames-worldme-preview-v2`。
 
-源文件：`src/worldme-preview/anim.js`；时长与音频截取位置：`timeline.js`；音频幅度与瞬态由 `build-worldme-preview.mjs` 从截取音频生成到 `signal.json`。
+源文件：`src/mv/versions/worldme-preview/anim.js`；时长与音频截取位置：`timeline.js`；音频幅度与瞬态由 `scripts/archive/prototype/build-worldme-preview.mjs` 从截取音频生成到 `signal.json`。
 
 预览入口：本地服务的 `/index.html?film=worldme-preview`。

@@ -10,11 +10,30 @@
 
 本仓库公开《world.execute(me);》MV 的动画源码、歌词时间轴、特效参数、分镜、制作方法与验收记录。画面由 **Canvas 2D / WebGL2 / GLSL** 逐帧计算生成，使用 OpenAI Codex 辅助编写与修订程序，未使用图像或视频生成模型。创意方向、歌词解读、分镜和审美调整由作者参与完成。
 
-当前成片为 **V13**。它由不同迭代中保留的镜头组合而成：`src/worldme-v13/` 是最新重制部分，完整源码还依赖 V4–V12 的共享组件与保留片段。4K 脚本会从源码重新绘制整曲，不需要旧版本 MP4。
+当前成片为 **V13**。它由不同迭代中保留的镜头组合而成：`src/mv/versions/worldme-v13/` 是最新重制部分，完整源码还依赖 V4–V12 的共享组件与保留片段。4K 脚本会从源码重新绘制整曲，不需要旧版本 MP4。
 
 源码公开版本不包含原曲录音、参考视频、成片、逐帧缓存、模型权重、下载的第三方项目或其他视频实验。源素材请自行合法取得，作品与参考信息见 [CREDITS.md](CREDITS.md)。
 
 ## 先看哪里
+
+日常使用从 `npm run preview` 和 `npm run render` 开始；修改镜头先看 [源码导航](src/mv/README.md)，查找工具先看 [脚本说明](scripts/README.md)。
+
+```text
+src/
+  main.js              播放器与渲染桥
+  mv/
+    index.js           MV 统一入口与当前镜头列表
+    versions/          各代镜头实现、共享组件和时间轴
+scripts/
+  render/              当前整曲与样片渲染
+  build/               当前数据与音轨准备
+  verify/              当前验收与目录检查
+  lib/                 脚本公共组件
+  archive/             按版本归档的旧工具
+docs/                  分镜、制作方法和历史验收
+```
+
+版本实现集中保留在 `versions/`，因为最终成片仍调用其中的旧组件；旧构建脚本则独立收进 `scripts/archive/`，不再平铺在根目录。已保存的 film ID 与历史缓存名称保持兼容。
 
 | 内容 | 入口 |
 |---|---|
@@ -23,10 +42,12 @@
 | 从剧本到运镜、特效的经验整理 | [创作研究与制作方法库](docs/worldme-creative-atlas/README.md) |
 | 原生 4K 渲染原理与验收 | [4K 说明](docs/worldme-v13/4k/README.md) |
 | 全曲镜头来源 | [17 段剪接记录](docs/worldme-v13/4k/source-map.json) |
-| WebGL 渲染器 | [world.js](src/worldme-v8/world.js) |
+| WebGL 渲染器 | [world.js](src/mv/versions/worldme-v8/world.js) |
 | 高分辨率画布适配 | [render-resolution.js](src/render-resolution.js) |
 
 历史文档中的“方案”与“已实现”有区分。历史验收结果来自作者制作机器，不能视为当前电脑已通过验收；发布副本中的本机绝对路径已归一化。
+
+历史 JSON 验收报告保留当时的文件名和哈希；查找当前源码时，以这里的目录导航为准。
 
 ## 安装与静音预览
 
@@ -54,10 +75,10 @@ npm run preview
 
 项目的词级时间轴基于一条 **216.9 秒、48 kHz、双声道、16-bit PCM** 的音轨。不同发行版本或开头留白可能造成错位；请自行检查时间对齐。原制作音轨的校验值保存在 `docs/assets-local-manifest.json`，仓库不提供下载。
 
-将合法取得并对齐的音轨放在 `src/worldme-v8/full.wav`，然后执行：
+将合法取得并对齐的音轨放在 `src/mv/versions/worldme-v8/full.wav`，然后执行：
 
 ```powershell
-node prepare-audio.mjs
+npm run prepare:audio
 ```
 
 这个脚本只按既有时间表切分 V9–V13 预览音轨，不下载音乐，不改动歌词时间轴和视觉参数。全曲 4K 导出仅需 `full.wav`，不需要所有预览片段音轨。
@@ -73,7 +94,7 @@ node render.mjs --film=worldme-v13-geometry --scale=2 --stills=5,10,15 --out=out
 整曲渲染：
 
 ```powershell
-node render-worldme-4k.mjs
+npm run render
 ```
 
 输出 `output/worldme-v13-full-4k.mp4`。脚本使用 H.264 NVENC 和 AAC，支持按完成片段续渲。可通过 `MV_CHROME` 指定 Chrome 路径，`MV_REQUIRE_GPU` 指定渲染器必须包含的设备名称，`MV_WORKERS` 调整并行页面数。例如：
@@ -81,7 +102,7 @@ node render-worldme-4k.mjs
 ```powershell
 $env:MV_REQUIRE_GPU = 'NVIDIA'
 $env:MV_WORKERS = '2'
-node render-worldme-4k.mjs
+npm run render
 ```
 
 预览不要求 NVIDIA；当前整曲导出使用 NVENC，需要支持该编码器的 NVIDIA GPU。历史渲染、分析和验证脚本可能还需要各版本本地音轨、字体、Python 环境或旧帧缓存，具体以对应文档为准。

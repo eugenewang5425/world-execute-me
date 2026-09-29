@@ -5,7 +5,7 @@ import fs from 'node:fs/promises';
 import path from 'node:path';
 import {fileURLToPath, pathToFileURL} from 'node:url';
 import puppeteer from 'puppeteer-core';
-import {segments as director} from '../../src/worldme-v8/director.mjs';
+import {segments as director} from '../../src/mv/versions/worldme-v8/director.mjs';
 
 const dir = path.dirname(fileURLToPath(import.meta.url));
 const out = path.resolve(dir, '../../output/creative-atlas-qa');

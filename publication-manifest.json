@@ -1,11 +1,11 @@
 {
-  "sourceCommit": "6c745a09549dc90dc804d5f52ac45c117c8e9521",
+  "sourceCommit": "bc5af34d2cd5675fd0fdb14a871d2fdaf573cb94",
   "sourceVideoCommit": "a98d14b",
   "publicBranch": "codex/github-release",
   "defaultRemoteBranch": "main",
   "note": "Source-only snapshot. Machine paths normalized. Public entry point adds silent preview; optional FFprobe dependency and GPU/browser environment overrides added. No audio, video, unrelated demos or downloaded reference copies.",
-  "fileCount": 431,
-  "totalBytes": 5281396,
+  "fileCount": 438,
+  "totalBytes": 5294167,
   "files": [
     {
       "file": ".gitattributes",
@@ -24,108 +24,8 @@
     },
     {
       "file": "README.md",
-      "bytes": 5936,
-      "sha256": "f002be62e850acf982d04b19fd809bc646f577cc0f3eb6bbd00022b7d5e2aa82"
-    },
-    {
-      "file": "align-worldme-v3.py",
-      "bytes": 2928,
-      "sha256": "94e2ec71c8a953631c43c34d75bf95fdd0ea602d71af29476e7fb6d6957e69a4"
-    },
-    {
-      "file": "analyse-worldme-v6-audio.py",
-      "bytes": 1847,
-      "sha256": "423930bf0bd01b99ba7258fc4bedc837fb540d0f74d75452ea595a5270cce117"
-    },
-    {
-      "file": "analyse-worldme-v9-reference.py",
-      "bytes": 2386,
-      "sha256": "13efb23ee8dabda42182f51e9666207b6252d654a1de6d9809bcd0fcfd82ec23"
-    },
-    {
-      "file": "build-worldme-preview.mjs",
-      "bytes": 2033,
-      "sha256": "ec3c61b71bccd0d904fc1077769e4979a2dadc61c51f4af71f1149961fa5f52e"
-    },
-    {
-      "file": "build-worldme-v10.py",
-      "bytes": 5937,
-      "sha256": "38d57bd9e6710779d41f268d38b869c27d4b3e033476765fe263f7a9e9dec61e"
-    },
-    {
-      "file": "build-worldme-v11.py",
-      "bytes": 2424,
-      "sha256": "4f70f8770c41689e96b66dd535317ff7e417e677cf42faa0c8dc6f741ce12132"
-    },
-    {
-      "file": "build-worldme-v12.py",
-      "bytes": 749,
-      "sha256": "eeebcb7a36fc28f60b3f7b193fe18c00f5271e1a3d554ca2aad3349923c3d287"
-    },
-    {
-      "file": "build-worldme-v13.py",
-      "bytes": 2594,
-      "sha256": "8b92f29a6ca7bd702f0a0fb98e71ffa766db36e2cd35d77d10792646f0f801cc"
-    },
-    {
-      "file": "build-worldme-v3.py",
-      "bytes": 2979,
-      "sha256": "5ae2f506a0c2f4c797e86bbd5bd12926072f0af0753a3153d22d72830f75563e"
-    },
-    {
-      "file": "build-worldme-v4.py",
-      "bytes": 5332,
-      "sha256": "3bc37459c6fde520c109b1c9923196f330d2b86f1011f9260d5f286c1c963a45"
-    },
-    {
-      "file": "build-worldme-v5-docs.mjs",
-      "bytes": 8930,
-      "sha256": "e486b3224ea365d8169d44648f9f366856d023d225162068ce9e8ed4136a1659"
-    },
-    {
-      "file": "build-worldme-v6-docs.mjs",
-      "bytes": 9327,
-      "sha256": "a94fdf1f99bedb846e49e9d2e499dceae7c4aaf1f57c8340ceaf82d0644c56aa"
-    },
-    {
-      "file": "build-worldme-v7-audio.py",
-      "bytes": 968,
-      "sha256": "00efb2b7c45b121a189dee23ab906951d023ca6debdec96e8ff9ed26139ec3eb"
-    },
-    {
-      "file": "build-worldme-v7-docs.mjs",
-      "bytes": 9378,
-      "sha256": "dda49da59b5fc079aaeeaaed96644823d354195cd1aa5b70089abe0b2ab6ed52"
-    },
-    {
-      "file": "build-worldme-v8-audio.py",
-      "bytes": 1425,
-      "sha256": "749c01cb4b864aa9c7932e7592b33533b664ba7e7152fbec07a7e1bb1b6ae6fc"
-    },
-    {
-      "file": "build-worldme-v8-cues.py",
-      "bytes": 1569,
-      "sha256": "c8eff2be52faaa93759d09b19335bf9b1657e92b39b71cfea5414bb5574d7845"
-    },
-    {
-      "file": "build-worldme-v8-docs.mjs",
-      "bytes": 13304,
-      "sha256": "ca0f6d7a7f3774e1661f4ec20ded6e54e1b17bcaf1fe17b885d660aaeba84d19"
-    },
-    {
-      "file": "contact-worldme-v11.py",
-      "bytes": 535,
-      "sha256": "10360a7e3b35c7d269c63752357b40cff38f68a167590eb638a246078158c069"
-    },
-    {
-      "file": "contact-worldme-v12.py",
-      "bytes": 535,
-      "sha256": "9453ea376ace1bf616bed18d68a40f928061d91af82cfdcc1482aa8e1d9875e1"
-    },
-    {
-      "file": "contact-worldme-v13.py",
-      "bytes": 535,
-      "sha256": "eae7078da8d21b3bbbd804d19ba72d8ddbcee37e175cbce310405c360e3a9d76"
+      "bytes": 6982,
+      "sha256": "d9522d590583ed50621e2ae3030a35899b6af3e8bb7e92f7b363cae97bf4e657"
     },
     {
       "file": "docs/MV-PLAYBOOK.md",
@@ -134,18 +34,18 @@
     },
     {
       "file": "docs/WORLDME-PREVIEW.md",
-      "bytes": 2200,
-      "sha256": "c01515c0377895f9894a2a0d8d2711b295f82c1e25dc3ed10647ba661d2dddfc"
+      "bytes": 2276,
+      "sha256": "d29f63d382e413e9bd7ced72f3e35d72a1edfa88a6c11d19a3304499fa47519e"
     },
     {
       "file": "docs/WORLDME-V2-STORYBOARD.md",
-      "bytes": 8104,
-      "sha256": "042c67784564cafc032e66c2600984c1d47efd054cabc32dea5960bce1fc3b41"
+      "bytes": 8135,
+      "sha256": "2a4912f32439e2f16b5df56a28def01281b64a46f7a5d42ad3be5f34c27a9a01"
     },
     {
       "file": "docs/WORLDME-V3-LYRIC-STORYBOARD.md",
-      "bytes": 5457,
-      "sha256": "275827f4c0e944317315ce05bd1a840366187e8002c9ae327d4e4fff7e275577"
+      "bytes": 5469,
+      "sha256": "b844408f05f829eec69c264c580e01d0a51e155d8b1096b9858f17779f6ae462"
     },
     {
       "file": "docs/WORLDME-V4-SPATIAL-STORYBOARD.md",
@@ -164,8 +64,8 @@
     },
     {
       "file": "docs/worldme-creative-atlas/02-effects.md",
-      "bytes": 18204,
-      "sha256": "5118bdcb0054912dcb01798b9e45cdc1b4a65a8cab2db496d2feb939440e54e0"
+      "bytes": 18228,
+      "sha256": "01fa5d5d49e6ba7c2416ccae8e761a4e564fad575104db24f144324584fa38ba"
     },
     {
       "file": "docs/worldme-creative-atlas/03-interpretation.md",
@@ -189,18 +89,18 @@
     },
     {
       "file": "docs/worldme-creative-atlas/07-templates-sources.md",
-      "bytes": 10210,
-      "sha256": "f4ca099ca2e282e584a5c30bbb8bce8814203610b0f9696807cbed9af7829070"
+      "bytes": 10222,
+      "sha256": "49ceb953545f053ec0d9ff40f7058cca087cd8a445da140d12816e16ef6b0421"
     },
     {
       "file": "docs/worldme-creative-atlas/README.md",
-      "bytes": 4910,
-      "sha256": "63162add66b0b3da89fdef002b29285bd6c34427afc4d96f038263968d2d5c2b"
+      "bytes": 4922,
+      "sha256": "c6861d4709d9151baab2ca1962158f2a71924a81c99d3aad07c842e0c342db28"
     },
     {
       "file": "docs/worldme-creative-atlas/VALIDATION.md",
-      "bytes": 1695,
-      "sha256": "b7ac061d7cebd400732bbb7cb26f19b701212ba28d36d6c0bb5082507f2af2d2"
+      "bytes": 1707,
+      "sha256": "c66c3b9033b03fc7abab47b37fd1e08afc21f64666d8f90c1d587ef84f5d2e55"
     },
     {
       "file": "docs/worldme-creative-atlas/atlas-index.json",
@@ -219,8 +119,8 @@
     },
     {
       "file": "docs/worldme-creative-atlas/index.html",
-      "bytes": 324257,
-      "sha256": "df09cf921f89863f7e325c59dd47e45bd73a8f5ecde20ff8bb0ff81af52e5ded"
+      "bytes": 324353,
+      "sha256": "eb53cf4e85a66d99e62fe975e15a2e6e5b56afffa2d1e0040ec648a128a9ea8b"
     },
     {
       "file": "docs/worldme-creative-atlas/requirements-atlas.txt",
@@ -229,8 +129,8 @@
     },
     {
       "file": "docs/worldme-creative-atlas/verify-atlas.mjs",
-      "bytes": 5283,
-      "sha256": "48c3d80882f3ec503360ea36b01a0370924c85a113913c7bc7a6c4b049383375"
+      "bytes": 5295,
+      "sha256": "ec143c5c5f1f9f47e2e9dd52d7b662797003245000042b42e0f4cd05d80dd879"
     },
     {
       "file": "docs/worldme-lyrics-raw.json",
@@ -239,8 +139,8 @@
     },
     {
       "file": "docs/worldme-v10/README.md",
-      "bytes": 6244,
-      "sha256": "b576a3bcc995eba107663502686caf6740687eb7289662bee4b290c7fdce8b34"
+      "bytes": 6336,
+      "sha256": "a4b039239b9de8dd967e028f6024d7d5eacc09c718e050a6655c1bfaca9dc21b"
     },
     {
       "file": "docs/worldme-v10/edit-decisions.json",
@@ -259,8 +159,8 @@
     },
     {
       "file": "docs/worldme-v11/README.md",
-      "bytes": 6393,
-      "sha256": "98ef5052da2cab24893013d630e0ebcdcac73a306c2de450399c180c8325620a"
+      "bytes": 6525,
+      "sha256": "e68a4ba0994896bc546db2824dc76fa5b32216810cdae692d341b8850a203761"
     },
     {
       "file": "docs/worldme-v11/SHOT-PLAN.md",
@@ -299,8 +199,8 @@
     },
     {
       "file": "docs/worldme-v12/README.md",
-      "bytes": 5726,
-      "sha256": "e8e83d6eda2d819e4da5e25e8cd356e838133fcc95416442f71ebb03cd8eb53a"
+      "bytes": 5878,
+      "sha256": "3ae68bf60e820111223c31dc9c22d40f2497f1b83bf903c6fcb67c39feda6837"
     },
     {
       "file": "docs/worldme-v12/SHOT-PLAN.md",
@@ -339,8 +239,8 @@
     },
     {
       "file": "docs/worldme-v13/4k/README.md",
-      "bytes": 3640,
-      "sha256": "8ecc26584899b6676857b379a088a6e3ca3add8215c458e08d54eb72256c9256"
+      "bytes": 3666,
+      "sha256": "18acdff27a49226860e8ecc0731fb1065deea7d21492269f51a3b8e2806f21b7"
     },
     {
       "file": "docs/worldme-v13/4k/hd-regression.json",
@@ -379,8 +279,8 @@
     },
     {
       "file": "docs/worldme-v13/README.md",
-      "bytes": 6573,
-      "sha256": "ede54a5e3d87d7e54ff65566ea69d5cc7fabe98b5233267a7f1eb6606c194b5a"
+      "bytes": 6615,
+      "sha256": "a43a93e9a01fd2356b63a730b97c063e47c9fb4af8e64c47e7b0e3295d7c94e7"
     },
     {
       "file": "docs/worldme-v13/SHOT-PLAN.md",
@@ -649,8 +549,8 @@
     },
     {
       "file": "docs/worldme-v6/REVISION-NOTES.md",
-      "bytes": 2738,
-      "sha256": "f08225ad541cc99cb41cf95a472c1e02b072969d55c096365f167c98089cf601"
+      "bytes": 2795,
+      "sha256": "8433dab1e2b704399a74ce199de5aa1aee168beaacbab3077b4146db8d8a09e8"
     },
     {
       "file": "docs/worldme-v6/director.json",
@@ -864,8 +764,8 @@
     },
     {
       "file": "docs/worldme-v7/REVISION-NOTES.md",
-      "bytes": 4007,
-      "sha256": "6a30d347e1247fb2626239c4bedcda02ac7f1026bedfe5b0762762605b0ee986"
+      "bytes": 4045,
+      "sha256": "750793254312166c42aab06e4a07099d7435065b77810a26b321a0e215c2e579"
     },
     {
       "file": "docs/worldme-v7/director.json",
@@ -1289,48 +1189,13 @@
     },
     {
       "file": "docs/worldme-v9/DELIVERY.md",
-      "bytes": 3200,
-      "sha256": "f64d16c358b8d640507c68410274eb6e8492659fc77fa0bd7159659061bd7e62"
+      "bytes": 3288,
+      "sha256": "86749c047b85cdd3d7fc07fddbf96a2e3c41e6945b82f6d1382dcd844d6f7889"
     },
     {
       "file": "docs/worldme-v9/review.html",
       "bytes": 8952,
       "sha256": "8f33f44addd52aac84c0dbe967882841c9c032a067fcae75a777ff56cbadf8b4"
-    },
-    {
-      "file": "finalize-worldme-v11.mjs",
-      "bytes": 1695,
-      "sha256": "fb41b07c283dbb367bc7782bb6c6a4fe97acc9c018d4ea7484b1653d262c7b5a"
-    },
-    {
-      "file": "finalize-worldme-v12.mjs",
-      "bytes": 1695,
-      "sha256": "e3efd67d6a78b0dafea8cf2b69de6421be8131fcafed4ed3af527e473f2a2eca"
-    },
-    {
-      "file": "finalize-worldme-v13.mjs",
-      "bytes": 2095,
-      "sha256": "99154e81ce421934b37d7aee4659a5476baa15d9ebd2a24c352c6fcd5ce7d2d0"
-    },
-    {
-      "file": "finalize-worldme-v4.mjs",
-      "bytes": 1888,
-      "sha256": "db33da2104a3e51fc29c229d6f58f0b9e0fdde435311e20bb95aecb653b5d29b"
-    },
-    {
-      "file": "finalize-worldme-v5.mjs",
-      "bytes": 1919,
-      "sha256": "00aadf1683f1d4902cd1e3098dafdbb6390b4fb2ff5b3b26d9ceaa6dede61787"
-    },
-    {
-      "file": "finalize-worldme-v6.mjs",
-      "bytes": 1919,
-      "sha256": "2171c857ccb68930850c5a4894e08c8619e378b0f6f7efe2be66e408fd457580"
-    },
-    {
-      "file": "finalize-worldme-v7.mjs",
-      "bytes": 2961,
-      "sha256": "b5e90a4d8e33e2ae5fbeb44c02727bbca67a2d4f31cb5c826c1ac3035c46118c"
     },
     {
       "file": "index.html",
@@ -1343,69 +1208,364 @@
       "sha256": "1f2994a147cf1c769b7a18995a1a8bb1b8e7722b3c2f6ec272a73ca59cd6815b"
     },
     {
-      "file": "package-worldme-v10.mjs",
-      "bytes": 4968,
-      "sha256": "c7d2fe7e10cd95b2621b1926dbed4395968f221869c6f1f6471e1570ec7a3ba2"
-    },
-    {
-      "file": "package-worldme-v11.mjs",
-      "bytes": 3710,
-      "sha256": "f071f277571059bcaa406efeab193e379847313d88a351b51e94418711ea187d"
-    },
-    {
-      "file": "package-worldme-v12.mjs",
-      "bytes": 3644,
-      "sha256": "7b896330363cd06e7f589490d894c5ead724605fcbb5661fc14c42819524f38e"
-    },
-    {
-      "file": "package-worldme-v13.mjs",
-      "bytes": 5085,
-      "sha256": "530344a22fd2eb6426cad9732ecf50c007c2b0c2ed3e188eba30142b884c136c"
-    },
-    {
-      "file": "package-worldme-v9.mjs",
-      "bytes": 2019,
-      "sha256": "4e390145545e554d4e9421fb2e85017d7ebbf5762f2193a5409e060862869231"
-    },
-    {
       "file": "package.json",
-      "bytes": 547,
-      "sha256": "fbf7e09c25fc2c553fee3b4bd72db82a245ee07aeb71ad36fd9ecbfac6267ead"
-    },
-    {
-      "file": "prepare-audio.mjs",
-      "bytes": 2183,
-      "sha256": "925c3b05d661a79fad8e4ae8c8321933d0489ba7284465c4f7d5ac7141450d8a"
-    },
-    {
-      "file": "prepare-worldme-v4.py",
-      "bytes": 1524,
-      "sha256": "bf2b67abe9d41771e01359b55157445ab8236775912bf606da9dffcc2f993551"
-    },
-    {
-      "file": "render-worldme-4k.mjs",
-      "bytes": 11031,
-      "sha256": "359016b32541af8cda3bc6de26b202ba02fe279ef1f45afa72c9fef1b2cdf0b4"
-    },
-    {
-      "file": "render-worldme-v11.mjs",
-      "bytes": 625,
-      "sha256": "39d7aa823ceebfc46a02fd55ea3401af6c38ee97164d551c0e8577e8c842832c"
-    },
-    {
-      "file": "render-worldme-v12.mjs",
-      "bytes": 498,
-      "sha256": "224f0c6e0a49603459bf1d019340b18d2b436c4c2a0f70ac064fb553b90745a9"
-    },
-    {
-      "file": "render-worldme-v13.mjs",
-      "bytes": 524,
-      "sha256": "3ed3133f1096eb415a20e8759d87f0270da6fe712796d902fa7702042f50b9ed"
+      "bytes": 771,
+      "sha256": "79e79c5e12db3be64e9deaa8698b04143ba62b06140a4ab721fe3cde934fd5e7"
     },
     {
       "file": "render.mjs",
       "bytes": 10503,
       "sha256": "47944675f18115333621f91c2df3f279f4f3e544ae28b6f538089f1224b8b299"
+    },
+    {
+      "file": "scripts/README.md",
+      "bytes": 1464,
+      "sha256": "44f1f3ee6f0fd833caa980b9083c59892aff22f425c5a30afc4cffce14708bf8"
+    },
+    {
+      "file": "scripts/archive/prototype/build-worldme-preview.mjs",
+      "bytes": 2122,
+      "sha256": "dfe9c92c66d2165bed999f49b2aacfb14d57c9a314dda12768cfb89ceccbd137"
+    },
+    {
+      "file": "scripts/archive/prototype/transcribe_lyrics.py",
+      "bytes": 987,
+      "sha256": "7e989c9ae0a61bfeccafd7e1e9cd0c7ff1865ca905a9ff62d1ff692350dd122e"
+    },
+    {
+      "file": "scripts/archive/v10/build-worldme-v10.py",
+      "bytes": 5965,
+      "sha256": "5fe10146f970df25e70cfe9c0a08641eae8793f35683c5714b48bb0453c5793b"
+    },
+    {
+      "file": "scripts/archive/v10/package-worldme-v10.mjs",
+      "bytes": 5129,
+      "sha256": "07c4c17a5428a86b44cbcbf63cf55d2a0d1674b2bd87fdefc5d02a15c0eebc26"
+    },
+    {
+      "file": "scripts/archive/v10/verify-worldme-v10-encoded.py",
+      "bytes": 3241,
+      "sha256": "e7be5babab199be447ce5045ee467c7224c9b795152455917efae639e81a5a3a"
+    },
+    {
+      "file": "scripts/archive/v10/verify-worldme-v10-review.mjs",
+      "bytes": 2089,
+      "sha256": "3195ae3cc5701f1c29d4a86868f9d09776dd61550c3993e32cc832813819c1c4"
+    },
+    {
+      "file": "scripts/archive/v10/verify-worldme-v10.mjs",
+      "bytes": 4133,
+      "sha256": "1d60fd2e52c0fa5c70b3ee0783598375c4e97ff7669c554d16b8786e6cebd273"
+    },
+    {
+      "file": "scripts/archive/v11/build-worldme-v11.py",
+      "bytes": 2462,
+      "sha256": "7f7ebb8b5a5413c508ceba4fb24f75d79be09496a767ae2baac32fa669db678a"
+    },
+    {
+      "file": "scripts/archive/v11/contact-worldme-v11.py",
+      "bytes": 549,
+      "sha256": "eedabf63b8d98d01300cf083e9a1ec4c68a4c9a55fc86380f0c24d30ea626c9a"
+    },
+    {
+      "file": "scripts/archive/v11/finalize-worldme-v11.mjs",
+      "bytes": 1731,
+      "sha256": "919bdf9ff5e3e5284075b89ad9d963b20879cc1ebb92ee2c110b8b71bcf2c63e"
+    },
+    {
+      "file": "scripts/archive/v11/package-worldme-v11.mjs",
+      "bytes": 3741,
+      "sha256": "87d217bb0aa1202e0ecf9f1ffd4ce4a8a37bcb2b142c155970d7f5050565ecf0"
+    },
+    {
+      "file": "scripts/archive/v11/render-worldme-v11.mjs",
+      "bytes": 625,
+      "sha256": "39d7aa823ceebfc46a02fd55ea3401af6c38ee97164d551c0e8577e8c842832c"
+    },
+    {
+      "file": "scripts/archive/v11/study-worldme-v11.py",
+      "bytes": 910,
+      "sha256": "10b9673923d3eb44caee6df6a6498bc55fbbd761f8aa5831e94f8b83df5893b3"
+    },
+    {
+      "file": "scripts/archive/v11/verify-worldme-v11-encoded.py",
+      "bytes": 2866,
+      "sha256": "d960f7468fcd8c677a52535721aa386702a38221bbc0abb4c7e3bbd3d52313de"
+    },
+    {
+      "file": "scripts/archive/v11/verify-worldme-v11-review.mjs",
+      "bytes": 2483,
+      "sha256": "78dfbbcb62680652a0b0bb5d755ef973fc8d18b077733063c5ab8e2e90dad660"
+    },
+    {
+      "file": "scripts/archive/v11/verify-worldme-v11.mjs",
+      "bytes": 3614,
+      "sha256": "a4ac4196bf45d224f5c687ddb7c0991f780ccce3e366010e24bb2ef33c9b3ef1"
+    },
+    {
+      "file": "scripts/archive/v12/build-worldme-v12.py",
+      "bytes": 787,
+      "sha256": "04bfa26ad835165b8a3f6514e574b93ffc303a4e1c3e5435ce1c2ef62d19489d"
+    },
+    {
+      "file": "scripts/archive/v12/contact-worldme-v12.py",
+      "bytes": 549,
+      "sha256": "617957976e453e400a7297f7e1bc6930514c4002f92ce4862c46060e711e305e"
+    },
+    {
+      "file": "scripts/archive/v12/finalize-worldme-v12.mjs",
+      "bytes": 1731,
+      "sha256": "e1bb50eee05a18c47fb859a1477c3a82a94ec018db0c1b20848785e1f3eb986b"
+    },
+    {
+      "file": "scripts/archive/v12/package-worldme-v12.mjs",
+      "bytes": 3675,
+      "sha256": "b55fdc21eac71288dd0bf23880dac918491caec4e51648fbfb9432070c69315f"
+    },
+    {
+      "file": "scripts/archive/v12/render-worldme-v12.mjs",
+      "bytes": 498,
+      "sha256": "224f0c6e0a49603459bf1d019340b18d2b436c4c2a0f70ac064fb553b90745a9"
+    },
+    {
+      "file": "scripts/archive/v12/verify-worldme-v12-encoded.py",
+      "bytes": 2753,
+      "sha256": "23dc44efe252652f91fce173728a3b6fd9fbda894ca13b75ce973f2180b5451d"
+    },
+    {
+      "file": "scripts/archive/v12/verify-worldme-v12-review.mjs",
+      "bytes": 2615,
+      "sha256": "f439ff7e086f28b078361bad92900e7cc383eb2d12c6e81f199aa11b5d3589d3"
+    },
+    {
+      "file": "scripts/archive/v12/verify-worldme-v12.mjs",
+      "bytes": 3330,
+      "sha256": "ab40c510c4c79415416e9850d89ecca2028c02b37a82f236093f80345b4ed299"
+    },
+    {
+      "file": "scripts/archive/v2/verify-worldme-v2.mjs",
+      "bytes": 2052,
+      "sha256": "461a7027bab7112a56b1e8bed91bd94fb1014bcb2a2080e828101088f0f8c3b4"
+    },
+    {
+      "file": "scripts/archive/v3/align-worldme-v3.py",
+      "bytes": 2942,
+      "sha256": "a2cd85b90d5c98571bdc9ee5d4f6455454bdae775a3729d88367416d8fd8366a"
+    },
+    {
+      "file": "scripts/archive/v3/build-worldme-v3.py",
+      "bytes": 3005,
+      "sha256": "c9304e9183b14f605f0a8932aff634634f7a7912df010455b06177a95e0640b7"
+    },
+    {
+      "file": "scripts/archive/v3/verify-worldme-v3.mjs",
+      "bytes": 2677,
+      "sha256": "d82cb289ade5ad97ea327aee701e80b2a6a99ca3da59ccf4084cf4929e27eb65"
+    },
+    {
+      "file": "scripts/archive/v4/build-worldme-v4.py",
+      "bytes": 5358,
+      "sha256": "4433578acf5c4fdc47a006a1ab056375269350129f83b324a68d32390a587170"
+    },
+    {
+      "file": "scripts/archive/v4/finalize-worldme-v4.mjs",
+      "bytes": 1888,
+      "sha256": "db33da2104a3e51fc29c229d6f58f0b9e0fdde435311e20bb95aecb653b5d29b"
+    },
+    {
+      "file": "scripts/archive/v4/prepare-worldme-v4.py",
+      "bytes": 1538,
+      "sha256": "3c17ef9d042bd300ec4f693bd641bd38864a5dee84e419da4187a327acc22d9a"
+    },
+    {
+      "file": "scripts/archive/v4/verify-worldme-v4.mjs",
+      "bytes": 2742,
+      "sha256": "5ec2a3a2cb62580734f1811661797d5307e228f0c78823fe600a808f7a2475de"
+    },
+    {
+      "file": "scripts/archive/v5/build-worldme-v5-docs.mjs",
+      "bytes": 8949,
+      "sha256": "59e406279bd6828fa9f5e724828c29ab3f30e93a9d6fdc8fc6da2309e372b1f0"
+    },
+    {
+      "file": "scripts/archive/v5/finalize-worldme-v5.mjs",
+      "bytes": 1919,
+      "sha256": "00aadf1683f1d4902cd1e3098dafdbb6390b4fb2ff5b3b26d9ceaa6dede61787"
+    },
+    {
+      "file": "scripts/archive/v5/inspect-v5-structure.py",
+      "bytes": 986,
+      "sha256": "86a0ff1e93b18eef84425fb2bfbca17914a57809b0b28d54592f6e4d5e285618"
+    },
+    {
+      "file": "scripts/archive/v5/verify-worldme-v5.mjs",
+      "bytes": 4584,
+      "sha256": "0144d6ddd474271f8d339ac428f8eda87842477f69e14d6552bf1711fab68779"
+    },
+    {
+      "file": "scripts/archive/v6/analyse-worldme-v6-audio.py",
+      "bytes": 1897,
+      "sha256": "e74c126d57a55b59d42b99ebb314c60d02944f765ea8ad0120cb9a2f80528530"
+    },
+    {
+      "file": "scripts/archive/v6/build-worldme-v6-docs.mjs",
+      "bytes": 9346,
+      "sha256": "3a1623c9a135ab74fa003dcd955a0b447bd593bdd075f1b26172f8e3d3ab59e3"
+    },
+    {
+      "file": "scripts/archive/v6/finalize-worldme-v6.mjs",
+      "bytes": 1919,
+      "sha256": "2171c857ccb68930850c5a4894e08c8619e378b0f6f7efe2be66e408fd457580"
+    },
+    {
+      "file": "scripts/archive/v6/verify-worldme-v6.mjs",
+      "bytes": 5413,
+      "sha256": "fdbce956a5e346e93f27b7016e7eff67bd4c655557293374361fbfa6b39df645"
+    },
+    {
+      "file": "scripts/archive/v7/build-worldme-v7-audio.py",
+      "bytes": 1023,
+      "sha256": "b128de8cd0ec622fd64c99fb8f5ed912caad8496d31bd32cc7c8206ce861638f"
+    },
+    {
+      "file": "scripts/archive/v7/build-worldme-v7-docs.mjs",
+      "bytes": 9397,
+      "sha256": "21b178777275762202376e5cceaebe513f916f5d277fee67e0efa1c6b2bb4f30"
+    },
+    {
+      "file": "scripts/archive/v7/finalize-worldme-v7.mjs",
+      "bytes": 2968,
+      "sha256": "c5362e8d17a36972b294714a4d4202680dd23dde97bc15df34c85d87a481d8ff"
+    },
+    {
+      "file": "scripts/archive/v7/verify-worldme-v7.mjs",
+      "bytes": 8644,
+      "sha256": "f51fa576b1ff3921df0fdce89c0a63d3a434b7b493646bafaad4a8a04f23f373"
+    },
+    {
+      "file": "scripts/archive/v8/build-worldme-v8-audio.py",
+      "bytes": 1482,
+      "sha256": "3cd5f1f94b9c8cc0138c5e6217d4fae95bc713932d29ac65f14c73b141da783b"
+    },
+    {
+      "file": "scripts/archive/v8/build-worldme-v8-cues.py",
+      "bytes": 1593,
+      "sha256": "1a17809e9204a9285454eb7068b4886425701133e03a511fa16ef5b37c89d0cf"
+    },
+    {
+      "file": "scripts/archive/v8/build-worldme-v8-docs.mjs",
+      "bytes": 13335,
+      "sha256": "c28de5f14101a8b8ccea27aea95334fe445d50e0bd55bab9770988885a56b1c7"
+    },
+    {
+      "file": "scripts/archive/v8/verify-worldme-v8-review.mjs",
+      "bytes": 1695,
+      "sha256": "efdab6471c7415cd66bdb99cbc00e47932e8ceaab71864e3405d1eecd8bd5a01"
+    },
+    {
+      "file": "scripts/archive/v8/verify-worldme-v8.mjs",
+      "bytes": 4236,
+      "sha256": "9f83edd2f4b4de2c42fd2fd39b7730adcb2c1e719474e1672b51dd681fb3a38e"
+    },
+    {
+      "file": "scripts/archive/v9/analyse-worldme-v9-reference.py",
+      "bytes": 2390,
+      "sha256": "fe885c77e9819029590b0eeebc2896f36075c4617bec8ce7759110b3e747124f"
+    },
+    {
+      "file": "scripts/archive/v9/package-worldme-v9.mjs",
+      "bytes": 2031,
+      "sha256": "cdd0c1967f81d85ab3c38c74c8ad892a228d4cb06aa2b1a4d3e5579961ba0362"
+    },
+    {
+      "file": "scripts/archive/v9/verify-worldme-v9-pixels.py",
+      "bytes": 1181,
+      "sha256": "99fad01335ec3b66a1bbf6a155ec1d717c8e018c1c271ca5b6e4adf6389c02ca"
+    },
+    {
+      "file": "scripts/archive/v9/verify-worldme-v9-review.mjs",
+      "bytes": 2322,
+      "sha256": "51ee494736cd9d7131c6007082f1d35991e01ff7e54462127be821c5f2631475"
+    },
+    {
+      "file": "scripts/archive/v9/verify-worldme-v9.mjs",
+      "bytes": 3458,
+      "sha256": "cf4948953e83bc19d1f1ee538ad4c211ab9df155a7d818d307b9579b7cf60bd0"
+    },
+    {
+      "file": "scripts/build/current.py",
+      "bytes": 2644,
+      "sha256": "41fad87adf80972e93e4187d0dd86fb4eec49ed082acba774068d291d631d9d4"
+    },
+    {
+      "file": "scripts/build/prepare-audio.mjs",
+      "bytes": 2274,
+      "sha256": "695b707f8d18680d12ce9c979f8c042d017be50545c4442e8932db60393918d4"
+    },
+    {
+      "file": "scripts/lib/project-root.mjs",
+      "bytes": 192,
+      "sha256": "45aa81edb91188e850ab7612a23deb87c0629a9e83f79be130c5552e242f27db"
+    },
+    {
+      "file": "scripts/render/assemble-hd.mjs",
+      "bytes": 5125,
+      "sha256": "6cc09913f89a8bf7034969351bbe6bebdbabdc872bb1c120aba489aadb152235"
+    },
+    {
+      "file": "scripts/render/full.mjs",
+      "bytes": 11249,
+      "sha256": "bd9ad59628d093b67c89bf1a7f4d57c0b552186c6b882f21e9540ebabdc9c61a"
+    },
+    {
+      "file": "scripts/render/studies.mjs",
+      "bytes": 524,
+      "sha256": "3ed3133f1096eb415a20e8759d87f0270da6fe712796d902fa7702042f50b9ed"
+    },
+    {
+      "file": "scripts/verify/contact.py",
+      "bytes": 549,
+      "sha256": "f94502a20ebf38f84609b5b5869108fda09255ca21d5d7cfb3957218233a858e"
+    },
+    {
+      "file": "scripts/verify/encoded-4k.py",
+      "bytes": 4763,
+      "sha256": "48e0cbfeed6b1f6f653c663cbcc4332d500d488e76b307025770f9ee23160c9f"
+    },
+    {
+      "file": "scripts/verify/finalize.mjs",
+      "bytes": 2131,
+      "sha256": "41df18ba347f76d5cc8f57dd42d8660f0d0cc6a39762266c2a59ba8cb1fde990"
+    },
+    {
+      "file": "scripts/verify/layout.mjs",
+      "bytes": 2263,
+      "sha256": "2bed40eed84a214e32f306df9e689aadd3078e7e5c98093c44a1e04b95260e74"
+    },
+    {
+      "file": "scripts/verify/review-4k.mjs",
+      "bytes": 2797,
+      "sha256": "918b84e8f3af11c3cc7f455f9d3873837918c7a055736ea9f4d084f90b8f1714"
+    },
+    {
+      "file": "scripts/verify/verify-encoded.py",
+      "bytes": 2876,
+      "sha256": "1b0b020b6f4e4396e03cdc97fe8e73ba57cd283be56e1242ef674c48d9754a33"
+    },
+    {
+      "file": "scripts/verify/verify-review.mjs",
+      "bytes": 2620,
+      "sha256": "a186e73ee2ab87f7ca7999cbbb1fc05b0ba955bb83ece12f85e2a32c340780e5"
+    },
+    {
+      "file": "scripts/verify/verify-rhythm.py",
+      "bytes": 2612,
+      "sha256": "5ad4fa255df725c7861160a77870f4f37c29427f112be38fd1d15326fc13eaf5"
+    },
+    {
+      "file": "scripts/verify/verify.mjs",
+      "bytes": 3650,
+      "sha256": "e7c52f4795a3086a41e11a9dbfcf38a19c4763ed5de25e03bb4cb8fadd2c4d23"
     },
     {
       "file": "serve.mjs",
@@ -1414,8 +1574,613 @@
     },
     {
       "file": "src/main.js",
-      "bytes": 4382,
-      "sha256": "3dba294a9d663f1e07a2abbcc66b6aa5779311e672fb3c0f473e3fbd59ab30f2"
+      "bytes": 4053,
+      "sha256": "aaa8692ea01d1afa80131501646bcb3adc7f61db308bfd1032e76dd8ae39f8b8"
+    },
+    {
+      "file": "src/mv/README.md",
+      "bytes": 1261,
+      "sha256": "84ca4336c1f287c76b5d0163a36410f53ae1be162eb3aa1cd9b594f22a1ae28c"
+    },
+    {
+      "file": "src/mv/index.js",
+      "bytes": 1011,
+      "sha256": "fd334ec236b950476c11826f228ee2867ba193d6e9054fd31ab2b265d1bcd9d8"
+    },
+    {
+      "file": "src/mv/versions/worldme-preview/anim.js",
+      "bytes": 14040,
+      "sha256": "e50c7651c9fc1f52d4ac1a8e6d71cd40dd58bb1a40248cb53c1f5d3c9450715b"
+    },
+    {
+      "file": "src/mv/versions/worldme-preview/music.js",
+      "bytes": 561,
+      "sha256": "4c1ce516c4d8453bced34c5d0f073f72e03461264ee9ab8ca4a1456a39ef48c0"
+    },
+    {
+      "file": "src/mv/versions/worldme-preview/signal.json",
+      "bytes": 35394,
+      "sha256": "69385e9c8e9b9d35e0f0862f4749f8893dbf2a5b3db667761e08bd43542b9414"
+    },
+    {
+      "file": "src/mv/versions/worldme-preview/timeline.js",
+      "bytes": 217,
+      "sha256": "3e0d79f67e029723c47cfe630341a15932931ef301be7e8418582a69c548bc0b"
+    },
+    {
+      "file": "src/mv/versions/worldme-v10/anim.js",
+      "bytes": 20799,
+      "sha256": "e7b8524cb198e938ce30e09f525a399a3d8255bdb9873167735c0e72acd1f249"
+    },
+    {
+      "file": "src/mv/versions/worldme-v10/audio-drive.json",
+      "bytes": 152962,
+      "sha256": "c1c8ae05d9b3049ecb8fd6a4f63fc31055c60c833024216ac2c14830f726a411"
+    },
+    {
+      "file": "src/mv/versions/worldme-v10/experiment-summary.json",
+      "bytes": 3273,
+      "sha256": "6186d3c7d238542dd9dcb9415cb2d4732e1f69cb4874646a61f96f2801062e1a"
+    },
+    {
+      "file": "src/mv/versions/worldme-v10/gradient.json",
+      "bytes": 2786,
+      "sha256": "f801e7ef5fdf4ee79ea3da2b8b34bb40fb52eebee1bfd2e1f61f7e7af54fb29b"
+    },
+    {
+      "file": "src/mv/versions/worldme-v10/learning.json",
+      "bytes": 1759504,
+      "sha256": "c0ec804945b9ebaaaf63f7197b0f73d8583d5d3b3b85aa252289d28e692b478b"
+    },
+    {
+      "file": "src/mv/versions/worldme-v10/music.js",
+      "bytes": 289,
+      "sha256": "ec27c5722d5c7e2a34119b70abf9da153347d590cc912cb6e642bd4403941e00"
+    },
+    {
+      "file": "src/mv/versions/worldme-v10/timeline.js",
+      "bytes": 603,
+      "sha256": "efb660c760ee6f8bc93cfa29b42e01365edd31420f9581f7f747369760c94231"
+    },
+    {
+      "file": "src/mv/versions/worldme-v11/anim.js",
+      "bytes": 2085,
+      "sha256": "bff63b235e80087812bfe9a29c3e79e4890ffc56c789660ccb076b9b5ea8d0e0"
+    },
+    {
+      "file": "src/mv/versions/worldme-v11/common.js",
+      "bytes": 4228,
+      "sha256": "bcd0ccb60c16204d5974d517c434be1751a17128669ec871150bf543a1eaa814"
+    },
+    {
+      "file": "src/mv/versions/worldme-v11/crisis.js",
+      "bytes": 7083,
+      "sha256": "cd4a0a00c005e335a78d04c4742ae47c5b6dfb7ed60edde469c106fa9a14c492"
+    },
+    {
+      "file": "src/mv/versions/worldme-v11/execution.js",
+      "bytes": 7262,
+      "sha256": "a46873cca190e5af82256c871f049b18156e391377069844d4a811795a0247d7"
+    },
+    {
+      "file": "src/mv/versions/worldme-v11/geometry.js",
+      "bytes": 7002,
+      "sha256": "628894b9961dff848e8e6033aa2ee1f790a558a4cdda85b7f4436b24f627c684"
+    },
+    {
+      "file": "src/mv/versions/worldme-v11/life.js",
+      "bytes": 8696,
+      "sha256": "9cd97c9feadcded5ea3f58e988ca016b6216c30aa2f2921da3fa6695a19da3ff"
+    },
+    {
+      "file": "src/mv/versions/worldme-v11/music.js",
+      "bytes": 289,
+      "sha256": "ec27c5722d5c7e2a34119b70abf9da153347d590cc912cb6e642bd4403941e00"
+    },
+    {
+      "file": "src/mv/versions/worldme-v11/opening.js",
+      "bytes": 4489,
+      "sha256": "2ba025a510356d8198b250764b7a8c3528a43ee780c4ff881d3754d07f1dbc73"
+    },
+    {
+      "file": "src/mv/versions/worldme-v11/overflow.json",
+      "bytes": 594,
+      "sha256": "c8b1d7499a01bc06cdfb89db53943d04b5b3bd0ae96b4ddcb005dc1a31fc29c1"
+    },
+    {
+      "file": "src/mv/versions/worldme-v11/targets.json",
+      "bytes": 53601,
+      "sha256": "1023c09fb3a98eccafed2226ccf1935320010d5a2b2375555c20d49d9ee1a6cc"
+    },
+    {
+      "file": "src/mv/versions/worldme-v11/timeline.js",
+      "bytes": 820,
+      "sha256": "55ee2da317cae8e83b5dfa18728dbe086e991da946060374ebfcfdc377203775"
+    },
+    {
+      "file": "src/mv/versions/worldme-v12/anim.js",
+      "bytes": 1242,
+      "sha256": "3192febe05c704b10255047ada8a585985e29ffd217228e2ec5261ee52da8dc8"
+    },
+    {
+      "file": "src/mv/versions/worldme-v12/boundary.js",
+      "bytes": 2200,
+      "sha256": "7a631e1ad17dc10cb50ae99adca712d12219d2972ac7be2994c48f4f21f2ab6a"
+    },
+    {
+      "file": "src/mv/versions/worldme-v12/common.js",
+      "bytes": 4228,
+      "sha256": "bcd0ccb60c16204d5974d517c434be1751a17128669ec871150bf543a1eaa814"
+    },
+    {
+      "file": "src/mv/versions/worldme-v12/ending.js",
+      "bytes": 3638,
+      "sha256": "9cc45aa57ccccaae0e943d5fbff372d9bbca9dec9731e67af2109a50977df83c"
+    },
+    {
+      "file": "src/mv/versions/worldme-v12/music.js",
+      "bytes": 289,
+      "sha256": "ec27c5722d5c7e2a34119b70abf9da153347d590cc912cb6e642bd4403941e00"
+    },
+    {
+      "file": "src/mv/versions/worldme-v12/opening.js",
+      "bytes": 4966,
+      "sha256": "78a974445b286cbff6c003ea58f14c6a313c442204f7ae2c004ede4d90ef2a7e"
+    },
+    {
+      "file": "src/mv/versions/worldme-v12/sandbox.js",
+      "bytes": 3809,
+      "sha256": "5a91891d147217c7e944e93d51a6bf8d65b8a0f2ac6ad27cc4d3539f9dd92e18"
+    },
+    {
+      "file": "src/mv/versions/worldme-v12/screen.js",
+      "bytes": 5913,
+      "sha256": "29095a004e0024c785983906c09844f31b4ec108baf86e80cb34b3224c709f90"
+    },
+    {
+      "file": "src/mv/versions/worldme-v12/timeline.js",
+      "bytes": 652,
+      "sha256": "dcc6dab26aa6cd4321ed5b0050292c1677a22fb2cb9e47ce8ac6fbab1e0e3ce1"
+    },
+    {
+      "file": "src/mv/versions/worldme-v13/anim.js",
+      "bytes": 1800,
+      "sha256": "8c59dd4ff3fa9e9a9402befc0941879c0f92c4498f80c7946086aeb95f967bc7"
+    },
+    {
+      "file": "src/mv/versions/worldme-v13/common.js",
+      "bytes": 4228,
+      "sha256": "bcd0ccb60c16204d5974d517c434be1751a17128669ec871150bf543a1eaa814"
+    },
+    {
+      "file": "src/mv/versions/worldme-v13/effects.js",
+      "bytes": 748,
+      "sha256": "397e14545650fe146788f45d65d25b2c5dfcfecdf47f000c03ecacb7a15332cd"
+    },
+    {
+      "file": "src/mv/versions/worldme-v13/effects.json",
+      "bytes": 16841,
+      "sha256": "65d9a9f122cb602c15836a3d9815cad0833023bb6deb533304bb385c717dee04"
+    },
+    {
+      "file": "src/mv/versions/worldme-v13/ending.js",
+      "bytes": 7731,
+      "sha256": "92c30febc1c9d871134bd58eaee42089bea4bf1523ef9136574be26dc11fae40"
+    },
+    {
+      "file": "src/mv/versions/worldme-v13/execution.js",
+      "bytes": 2368,
+      "sha256": "ab3ef0528be0d364baf4bf8fb13f53a063e78ad6068d6cbe827e10111cd03180"
+    },
+    {
+      "file": "src/mv/versions/worldme-v13/geometry.js",
+      "bytes": 8330,
+      "sha256": "2f96352c82b0273737e63477a14679a5a0f92203db307bd6ea0eb84ae6d9bc5c"
+    },
+    {
+      "file": "src/mv/versions/worldme-v13/heart.js",
+      "bytes": 4785,
+      "sha256": "b01e9350d086233e046a0f2802fd0d4c54035fe1d3f7f5abe22fa36171bd2376"
+    },
+    {
+      "file": "src/mv/versions/worldme-v13/languages.js",
+      "bytes": 2152,
+      "sha256": "888cb6dd8566635d924ecbe0f5bf9c94ce20152544a47747e05a3b68640e1274"
+    },
+    {
+      "file": "src/mv/versions/worldme-v13/love.js",
+      "bytes": 4283,
+      "sha256": "52b4a03298ad3d1de793db02441641ceeab394c5056f2037cd4b2efbdfbcd064"
+    },
+    {
+      "file": "src/mv/versions/worldme-v13/music.js",
+      "bytes": 289,
+      "sha256": "ec27c5722d5c7e2a34119b70abf9da153347d590cc912cb6e642bd4403941e00"
+    },
+    {
+      "file": "src/mv/versions/worldme-v13/opening.js",
+      "bytes": 5532,
+      "sha256": "f125661fd5c4e9640780f8dee6db73119628449b16280a4ee25ecd134d02bca8"
+    },
+    {
+      "file": "src/mv/versions/worldme-v13/sandbox.js",
+      "bytes": 3809,
+      "sha256": "5a91891d147217c7e944e93d51a6bf8d65b8a0f2ac6ad27cc4d3539f9dd92e18"
+    },
+    {
+      "file": "src/mv/versions/worldme-v13/timeline.js",
+      "bytes": 675,
+      "sha256": "f9765f7c11dee589ce4217f6e4b9da1133a5f67c2f2e2200b4836887c4d2c660"
+    },
+    {
+      "file": "src/mv/versions/worldme-v2/anim.js",
+      "bytes": 9085,
+      "sha256": "5a28c6064221e666d953c185181d4720d02682f3620422d85c530ae1b210dbc0"
+    },
+    {
+      "file": "src/mv/versions/worldme-v2/glyph-space.js",
+      "bytes": 6966,
+      "sha256": "24e0f6c0660cacfa4c878e97ebb9662a533acae6b60f6a1da83d1ee991261d9d"
+    },
+    {
+      "file": "src/mv/versions/worldme-v2/music.js",
+      "bytes": 358,
+      "sha256": "7ead9773f408f67ba3a9fe5c0f95eaf6adb9fc04323896b6757f32d9aef51472"
+    },
+    {
+      "file": "src/mv/versions/worldme-v2/timeline.js",
+      "bytes": 317,
+      "sha256": "aa9f21c73d7415fd01e0fb4c830afa9077722a87e73fe7d70b3c48d01ce987b9"
+    },
+    {
+      "file": "src/mv/versions/worldme-v3/anim.js",
+      "bytes": 10478,
+      "sha256": "40b6dfeab33ae9829fe248ce3b1a5dd4b9dae5ae112aebcecdca4818c64c19af"
+    },
+    {
+      "file": "src/mv/versions/worldme-v3/cues.json",
+      "bytes": 11022,
+      "sha256": "13f9d8d5f4d0b4c1f4a56076442ca5c71af9ed1807bee0715ea340c13e9b90ab"
+    },
+    {
+      "file": "src/mv/versions/worldme-v3/music.js",
+      "bytes": 306,
+      "sha256": "c123574e9265732f773759741e5de9385630011875e53b5d13c2ebe1573bebf6"
+    },
+    {
+      "file": "src/mv/versions/worldme-v3/timeline.js",
+      "bytes": 130,
+      "sha256": "f04ebb980acc0b0b752182b036b4b7b13517dcfe68a48a1c2abf1ef67c093459"
+    },
+    {
+      "file": "src/mv/versions/worldme-v4/anim.js",
+      "bytes": 1613,
+      "sha256": "2ff06c08bfedc1226c31a6d3a33cb361db48a810757f080dfe8a001abe132106"
+    },
+    {
+      "file": "src/mv/versions/worldme-v4/emotion.json",
+      "bytes": 8108,
+      "sha256": "1d97f2db9a47a37b3655efab85552325f832912c4c6b6afeef0f00fa152aa325"
+    },
+    {
+      "file": "src/mv/versions/worldme-v4/music.js",
+      "bytes": 301,
+      "sha256": "8018b31eca1ea5ad8ce447968d388056ddb3258f50eedf11ee9ee5dd8011e634"
+    },
+    {
+      "file": "src/mv/versions/worldme-v4/objects.js",
+      "bytes": 2747,
+      "sha256": "c5485f38b3083998c1c3a203d901ed7e57de9ebd29f0469b51b7388289d6f7b4"
+    },
+    {
+      "file": "src/mv/versions/worldme-v4/scenes.js",
+      "bytes": 9853,
+      "sha256": "a352fa9e1137dfc4bf89cac56b31220bcfa51a4768f814213a4253f1674460ed"
+    },
+    {
+      "file": "src/mv/versions/worldme-v4/terminal.js",
+      "bytes": 1761,
+      "sha256": "77cfae893456f825f838a92206c7a0809c86f3e1f1c93ccd3952d10ec70c5174"
+    },
+    {
+      "file": "src/mv/versions/worldme-v4/timeline.js",
+      "bytes": 376,
+      "sha256": "c6e8b1e51d6156fb30f4793b4de6ab7d2573150dbac0421fcbf27e0d188eb562"
+    },
+    {
+      "file": "src/mv/versions/worldme-v4/travel.json",
+      "bytes": 4724,
+      "sha256": "ac7a069576015e098cee1b25d4a76bc1aa1fd5168a875cfb605f625a36589983"
+    },
+    {
+      "file": "src/mv/versions/worldme-v4/understand.json",
+      "bytes": 4914,
+      "sha256": "52b8b6c39f858bdbb9390dd068c7c2b9e7016370fecf98ded2b86bb795be12ed"
+    },
+    {
+      "file": "src/mv/versions/worldme-v4/world.js",
+      "bytes": 7631,
+      "sha256": "00bc69f5f956f7d4ef4641450e73be435b9ebfccc02a35e011460744ca374283"
+    },
+    {
+      "file": "src/mv/versions/worldme-v5/anim.js",
+      "bytes": 5931,
+      "sha256": "1eeace145332183a1112d235ede4a748dc7955dc52a8b9f6daea69f69b9e1d6a"
+    },
+    {
+      "file": "src/mv/versions/worldme-v5/director.mjs",
+      "bytes": 40430,
+      "sha256": "acac50cba7a692b7588fc164869470806fb5f8bc2b093c0111bacf50c08f5a8a"
+    },
+    {
+      "file": "src/mv/versions/worldme-v5/music.js",
+      "bytes": 313,
+      "sha256": "1ed44696f0cac98fb09f98fadfdc1b9c3cb7c50fda6d3abff788efbebcfd7659"
+    },
+    {
+      "file": "src/mv/versions/worldme-v5/scenes.js",
+      "bytes": 6892,
+      "sha256": "a03c27bee4b7115ab8e22b4259f07b7b4a85b20c81b21d25990fb26e07418159"
+    },
+    {
+      "file": "src/mv/versions/worldme-v5/timeline.js",
+      "bytes": 371,
+      "sha256": "41f71f26743564ce18701f0469b390e4b3ff31d7dc86193b7618b0a6ccf9804f"
+    },
+    {
+      "file": "src/mv/versions/worldme-v5/world.js",
+      "bytes": 8563,
+      "sha256": "4e158d650e3e5ff1b234d6cc110afedd4e76554ffb8497fb23a7e464656ed067"
+    },
+    {
+      "file": "src/mv/versions/worldme-v6/anim.js",
+      "bytes": 7409,
+      "sha256": "63fa88045603ed1f9da24b8c885893d6a178627c790e2c699035e0f71cd66cca"
+    },
+    {
+      "file": "src/mv/versions/worldme-v6/director.mjs",
+      "bytes": 7051,
+      "sha256": "26c21afa9f48abac0ad59afc34c001ba48bc93d7f247adb61f25976592773010"
+    },
+    {
+      "file": "src/mv/versions/worldme-v6/electronic.json",
+      "bytes": 305591,
+      "sha256": "7353ae0522205e4ea1e831b12d14f0364b5cad4e87dba9d19a3a09ca9248d135"
+    },
+    {
+      "file": "src/mv/versions/worldme-v6/music.js",
+      "bytes": 313,
+      "sha256": "1ed44696f0cac98fb09f98fadfdc1b9c3cb7c50fda6d3abff788efbebcfd7659"
+    },
+    {
+      "file": "src/mv/versions/worldme-v6/scenes.js",
+      "bytes": 5536,
+      "sha256": "36aa326affaea25c1a249d7086bc255d89f0b92fe930e792069c2de570c7ec01"
+    },
+    {
+      "file": "src/mv/versions/worldme-v6/terminal.js",
+      "bytes": 2368,
+      "sha256": "bede888fa61eda3f114249bad103d5aa6537966ddc3f62bb162c3388a38908dc"
+    },
+    {
+      "file": "src/mv/versions/worldme-v6/timeline.js",
+      "bytes": 472,
+      "sha256": "a0ae74c435f6ccbc98d3dc0baa22743efe2a03005cdaf2a7b0b63d1752068439"
+    },
+    {
+      "file": "src/mv/versions/worldme-v6/travel.js",
+      "bytes": 7294,
+      "sha256": "5a96124351c24f8886ee93a00569550dc7cd845e5b5690eefd4292a3d94a6abf"
+    },
+    {
+      "file": "src/mv/versions/worldme-v7/anim.js",
+      "bytes": 8104,
+      "sha256": "adb6d79740a3a0f59748bce9153c04d54d895c45d0f455732977687414485bf7"
+    },
+    {
+      "file": "src/mv/versions/worldme-v7/biology.json",
+      "bytes": 4185,
+      "sha256": "261e41e2c93f34dce13eff764d99dc33d6239dd1bb180c3297113357ce4f74d2"
+    },
+    {
+      "file": "src/mv/versions/worldme-v7/chapters.js",
+      "bytes": 8427,
+      "sha256": "fe4c62889a0d887acb956ca1a9db3e9949716c107a6aac3a3e4e2e700d24731e"
+    },
+    {
+      "file": "src/mv/versions/worldme-v7/chorus.json",
+      "bytes": 7820,
+      "sha256": "bf2973f4b623f6bc11fa7b3d9ceae06996f43d2aa460731ade64205088140c1f"
+    },
+    {
+      "file": "src/mv/versions/worldme-v7/director.mjs",
+      "bytes": 9580,
+      "sha256": "df50dcc310cee98fb6be5355c96b6d43b1af9f8a4c53ca1c3e009930090bde37"
+    },
+    {
+      "file": "src/mv/versions/worldme-v7/music.js",
+      "bytes": 375,
+      "sha256": "af47479a495200743c48264d3261eb7e2012df0dfd2dc5d5d993372d28bbe4d2"
+    },
+    {
+      "file": "src/mv/versions/worldme-v7/panels.js",
+      "bytes": 1776,
+      "sha256": "96d3477fb10a760bcf68950af1e84804e8fd0729bfcdceaa92298fba07a73311"
+    },
+    {
+      "file": "src/mv/versions/worldme-v7/scenes.js",
+      "bytes": 6048,
+      "sha256": "06ea624f998a9747884caf92ba46ae02037d0783cd9e0a3a8571ab6deb1f6b68"
+    },
+    {
+      "file": "src/mv/versions/worldme-v7/terminal.js",
+      "bytes": 2143,
+      "sha256": "55eb847d67cef6d141349f4e784f18b6651ba87ecc8c600a471e1d200bb30c99"
+    },
+    {
+      "file": "src/mv/versions/worldme-v7/timeline.js",
+      "bytes": 566,
+      "sha256": "d95ca8d076b55a5fb3a908ae7d0d5762d3faec2c6d5f66af5440dc641a15333c"
+    },
+    {
+      "file": "src/mv/versions/worldme-v7/travel.js",
+      "bytes": 6652,
+      "sha256": "e958bf17bbc572db0cd584b5e2d7f800a645b8c05324a2be0bf4bd8824054926"
+    },
+    {
+      "file": "src/mv/versions/worldme-v7/world.js",
+      "bytes": 12002,
+      "sha256": "46d174043b4d3b2228ee852bb1bfcb8bbcb93cb51f6e366ddb073f4184341289"
+    },
+    {
+      "file": "src/mv/versions/worldme-v8/anim.js",
+      "bytes": 8737,
+      "sha256": "470f141e065a7d96eb9660aa9e429ce9844be68577a6e356f700e727e4e30eb2"
+    },
+    {
+      "file": "src/mv/versions/worldme-v8/biology.js",
+      "bytes": 5673,
+      "sha256": "0224f0185768ae3dc1f1b27a3954579c65b9e1613cf65d01665ea6c522d4c3c1"
+    },
+    {
+      "file": "src/mv/versions/worldme-v8/chapters.js",
+      "bytes": 8427,
+      "sha256": "fe4c62889a0d887acb956ca1a9db3e9949716c107a6aac3a3e4e2e700d24731e"
+    },
+    {
+      "file": "src/mv/versions/worldme-v8/director.mjs",
+      "bytes": 2960,
+      "sha256": "ad2fa161354a079e07833ccc0ed34ed3dd37450c427f73a5c63d9e6fa0af91bc"
+    },
+    {
+      "file": "src/mv/versions/worldme-v8/erasure.json",
+      "bytes": 6079,
+      "sha256": "e40003c6697d9428925b0f79d8bd9427a402c83247b6afb40ad69286932f9d67"
+    },
+    {
+      "file": "src/mv/versions/worldme-v8/executions.json",
+      "bytes": 6625,
+      "sha256": "064493bf6357c71e356587fe5c81d45259e3647584e287109e9410c6e2f8d287"
+    },
+    {
+      "file": "src/mv/versions/worldme-v8/full.json",
+      "bytes": 91097,
+      "sha256": "7537a95b99fbbb788897fc00ee00b748c567647adaabfb5392393450d06edb47"
+    },
+    {
+      "file": "src/mv/versions/worldme-v8/geometry.json",
+      "bytes": 11295,
+      "sha256": "be93cff1ac15f0cad4420caad03298abf6187a1b2b3c3e50563c10a5e0f52ed4"
+    },
+    {
+      "file": "src/mv/versions/worldme-v8/identity.json",
+      "bytes": 10835,
+      "sha256": "0bb4c7dafb90fb46d7c1f1eb10bb2eccee46d3d94193f820fa31b6ef34491fdb"
+    },
+    {
+      "file": "src/mv/versions/worldme-v8/molecule.json",
+      "bytes": 3375,
+      "sha256": "76e01b81816f14a19555a8ecd9a43ca5c5fc0b09c5376d2ac65471c41547508c"
+    },
+    {
+      "file": "src/mv/versions/worldme-v8/music.js",
+      "bytes": 258,
+      "sha256": "5bc58d4387554e8e8b7047e3f216e8be3e2c51c9a63fcf8cde44eaf22b85330d"
+    },
+    {
+      "file": "src/mv/versions/worldme-v8/opening.json",
+      "bytes": 7171,
+      "sha256": "655d32addf108a4d60a03e3a39021032f94b052d1b3133d60f033312118fc726"
+    },
+    {
+      "file": "src/mv/versions/worldme-v8/outro.json",
+      "bytes": 1099,
+      "sha256": "f14780fbc1ac963a06afb652c39a46696e64888ef1973646c719fdc67fcff7ee"
+    },
+    {
+      "file": "src/mv/versions/worldme-v8/panels.js",
+      "bytes": 1776,
+      "sha256": "96d3477fb10a760bcf68950af1e84804e8fd0729bfcdceaa92298fba07a73311"
+    },
+    {
+      "file": "src/mv/versions/worldme-v8/reprise.json",
+      "bytes": 8199,
+      "sha256": "cdd9fe6e3cdc70fffa0920e88324f15d5d91c58db4843050066a04f2fb48bc50"
+    },
+    {
+      "file": "src/mv/versions/worldme-v8/scenes.js",
+      "bytes": 6048,
+      "sha256": "06ea624f998a9747884caf92ba46ae02037d0783cd9e0a3a8571ab6deb1f6b68"
+    },
+    {
+      "file": "src/mv/versions/worldme-v8/story.js",
+      "bytes": 19367,
+      "sha256": "d3a00aa007fd1003f7e86f1827d1e1be01dcb3968df2ade5a448a14da07e07ee"
+    },
+    {
+      "file": "src/mv/versions/worldme-v8/terminal.js",
+      "bytes": 2101,
+      "sha256": "baf74cdbb2deadea8fe1683b163371e29044b4f2deca537f3b56719055fc997e"
+    },
+    {
+      "file": "src/mv/versions/worldme-v8/timeline.js",
+      "bytes": 776,
+      "sha256": "04da8f1012567dd9a9813c415b01fb4e7404aacf20044a9d316c1a33f4ee2cd2"
+    },
+    {
+      "file": "src/mv/versions/worldme-v8/travel.js",
+      "bytes": 6703,
+      "sha256": "eb4056f98c58fcbb6aa077ca14b7e25719633ae22368038ee3529f4d7123bcad"
+    },
+    {
+      "file": "src/mv/versions/worldme-v8/understand.json",
+      "bytes": 6978,
+      "sha256": "ffce3bd15c7a840f06dd4ae82ebe0dab84a401526df13fd79ba3cd1a3a22b098"
+    },
+    {
+      "file": "src/mv/versions/worldme-v8/world.js",
+      "bytes": 14264,
+      "sha256": "e9a9a0a3a1f21df34e2fa3b01924606004b1cae25063bf9c4cfed207e6daca01"
+    },
+    {
+      "file": "src/mv/versions/worldme-v9/anim.js",
+      "bytes": 19233,
+      "sha256": "485af740e3f58390c3a43bfb230345e69f44d9a39559a08106f83f5e5e8e670b"
+    },
+    {
+      "file": "src/mv/versions/worldme-v9/heart.js",
+      "bytes": 4704,
+      "sha256": "855baf7651b78ee134b96156135a1e706dd91175358a550ca48152cb734d868d"
+    },
+    {
+      "file": "src/mv/versions/worldme-v9/music.js",
+      "bytes": 301,
+      "sha256": "8018b31eca1ea5ad8ce447968d388056ddb3258f50eedf11ee9ee5dd8011e634"
+    },
+    {
+      "file": "src/mv/versions/worldme-v9/timeline.js",
+      "bytes": 562,
+      "sha256": "1e4d114d8498b00ded44cd0990f93e626c6d02a7e4bbf1c5436cf919cb96ccf4"
+    },
+    {
+      "file": "src/mv/versions/worldme/anim.js",
+      "bytes": 3102,
+      "sha256": "e9ee4b44524f5dd2bf79c540fffc5dfdf4f5ed28a1076b2828c9d1c1d4996984"
+    },
+    {
+      "file": "src/mv/versions/worldme/chapters.js",
+      "bytes": 28323,
+      "sha256": "708f6941607d71e6fb4b81c378407ad2d78bcfac6f360e7098c487b19b352c00"
+    },
+    {
+      "file": "src/mv/versions/worldme/energy.json",
+      "bytes": 50847,
+      "sha256": "645b1cc3e4032df77b6f29dedeec7004993fda5141a5b5c62ec9d8e6abbbe0a3"
+    },
+    {
+      "file": "src/mv/versions/worldme/timeline.js",
+      "bytes": 4182,
+      "sha256": "f184ceda7122213a3a3f32dd70f5c069dabf60379ac285bce81154c79afa79b1"
     },
     {
       "file": "src/render-resolution.js",
@@ -1426,736 +2191,6 @@
       "file": "src/wav.js",
       "bytes": 1425,
       "sha256": "8726b114b7db7c79f987b1a3551ac723f621a5c9e6894a83e2863fe3b175bd1b"
-    },
-    {
-      "file": "src/worldme-preview/anim.js",
-      "bytes": 14040,
-      "sha256": "e50c7651c9fc1f52d4ac1a8e6d71cd40dd58bb1a40248cb53c1f5d3c9450715b"
-    },
-    {
-      "file": "src/worldme-preview/music.js",
-      "bytes": 523,
-      "sha256": "f3a65a3af8c7e61c110cc4cacc13bb16b3754a5a4f5585c3abe69a80dca369c3"
-    },
-    {
-      "file": "src/worldme-preview/signal.json",
-      "bytes": 35394,
-      "sha256": "69385e9c8e9b9d35e0f0862f4749f8893dbf2a5b3db667761e08bd43542b9414"
-    },
-    {
-      "file": "src/worldme-preview/timeline.js",
-      "bytes": 217,
-      "sha256": "3e0d79f67e029723c47cfe630341a15932931ef301be7e8418582a69c548bc0b"
-    },
-    {
-      "file": "src/worldme-v10/anim.js",
-      "bytes": 20799,
-      "sha256": "e7b8524cb198e938ce30e09f525a399a3d8255bdb9873167735c0e72acd1f249"
-    },
-    {
-      "file": "src/worldme-v10/audio-drive.json",
-      "bytes": 152962,
-      "sha256": "c1c8ae05d9b3049ecb8fd6a4f63fc31055c60c833024216ac2c14830f726a411"
-    },
-    {
-      "file": "src/worldme-v10/experiment-summary.json",
-      "bytes": 3273,
-      "sha256": "6186d3c7d238542dd9dcb9415cb2d4732e1f69cb4874646a61f96f2801062e1a"
-    },
-    {
-      "file": "src/worldme-v10/gradient.json",
-      "bytes": 2786,
-      "sha256": "f801e7ef5fdf4ee79ea3da2b8b34bb40fb52eebee1bfd2e1f61f7e7af54fb29b"
-    },
-    {
-      "file": "src/worldme-v10/learning.json",
-      "bytes": 1759504,
-      "sha256": "c0ec804945b9ebaaaf63f7197b0f73d8583d5d3b3b85aa252289d28e692b478b"
-    },
-    {
-      "file": "src/worldme-v10/music.js",
-      "bytes": 289,
-      "sha256": "ec27c5722d5c7e2a34119b70abf9da153347d590cc912cb6e642bd4403941e00"
-    },
-    {
-      "file": "src/worldme-v10/timeline.js",
-      "bytes": 603,
-      "sha256": "efb660c760ee6f8bc93cfa29b42e01365edd31420f9581f7f747369760c94231"
-    },
-    {
-      "file": "src/worldme-v11/anim.js",
-      "bytes": 2085,
-      "sha256": "bff63b235e80087812bfe9a29c3e79e4890ffc56c789660ccb076b9b5ea8d0e0"
-    },
-    {
-      "file": "src/worldme-v11/common.js",
-      "bytes": 4228,
-      "sha256": "bcd0ccb60c16204d5974d517c434be1751a17128669ec871150bf543a1eaa814"
-    },
-    {
-      "file": "src/worldme-v11/crisis.js",
-      "bytes": 7083,
-      "sha256": "cd4a0a00c005e335a78d04c4742ae47c5b6dfb7ed60edde469c106fa9a14c492"
-    },
-    {
-      "file": "src/worldme-v11/execution.js",
-      "bytes": 7262,
-      "sha256": "a46873cca190e5af82256c871f049b18156e391377069844d4a811795a0247d7"
-    },
-    {
-      "file": "src/worldme-v11/geometry.js",
-      "bytes": 6996,
-      "sha256": "7e5121eaadaf5be80ecb9edef472b6c5c16410b1f9aa9c55305b90b632d4f2c4"
-    },
-    {
-      "file": "src/worldme-v11/life.js",
-      "bytes": 8696,
-      "sha256": "9cd97c9feadcded5ea3f58e988ca016b6216c30aa2f2921da3fa6695a19da3ff"
-    },
-    {
-      "file": "src/worldme-v11/music.js",
-      "bytes": 289,
-      "sha256": "ec27c5722d5c7e2a34119b70abf9da153347d590cc912cb6e642bd4403941e00"
-    },
-    {
-      "file": "src/worldme-v11/opening.js",
-      "bytes": 4489,
-      "sha256": "2ba025a510356d8198b250764b7a8c3528a43ee780c4ff881d3754d07f1dbc73"
-    },
-    {
-      "file": "src/worldme-v11/overflow.json",
-      "bytes": 594,
-      "sha256": "c8b1d7499a01bc06cdfb89db53943d04b5b3bd0ae96b4ddcb005dc1a31fc29c1"
-    },
-    {
-      "file": "src/worldme-v11/targets.json",
-      "bytes": 53601,
-      "sha256": "1023c09fb3a98eccafed2226ccf1935320010d5a2b2375555c20d49d9ee1a6cc"
-    },
-    {
-      "file": "src/worldme-v11/timeline.js",
-      "bytes": 820,
-      "sha256": "55ee2da317cae8e83b5dfa18728dbe086e991da946060374ebfcfdc377203775"
-    },
-    {
-      "file": "src/worldme-v12/anim.js",
-      "bytes": 1242,
-      "sha256": "3192febe05c704b10255047ada8a585985e29ffd217228e2ec5261ee52da8dc8"
-    },
-    {
-      "file": "src/worldme-v12/boundary.js",
-      "bytes": 2200,
-      "sha256": "7a631e1ad17dc10cb50ae99adca712d12219d2972ac7be2994c48f4f21f2ab6a"
-    },
-    {
-      "file": "src/worldme-v12/common.js",
-      "bytes": 4228,
-      "sha256": "bcd0ccb60c16204d5974d517c434be1751a17128669ec871150bf543a1eaa814"
-    },
-    {
-      "file": "src/worldme-v12/ending.js",
-      "bytes": 3638,
-      "sha256": "9cc45aa57ccccaae0e943d5fbff372d9bbca9dec9731e67af2109a50977df83c"
-    },
-    {
-      "file": "src/worldme-v12/music.js",
-      "bytes": 289,
-      "sha256": "ec27c5722d5c7e2a34119b70abf9da153347d590cc912cb6e642bd4403941e00"
-    },
-    {
-      "file": "src/worldme-v12/opening.js",
-      "bytes": 4966,
-      "sha256": "78a974445b286cbff6c003ea58f14c6a313c442204f7ae2c004ede4d90ef2a7e"
-    },
-    {
-      "file": "src/worldme-v12/sandbox.js",
-      "bytes": 3809,
-      "sha256": "5a91891d147217c7e944e93d51a6bf8d65b8a0f2ac6ad27cc4d3539f9dd92e18"
-    },
-    {
-      "file": "src/worldme-v12/screen.js",
-      "bytes": 5907,
-      "sha256": "e638f07552b077ee1f7debc352b355f24aa2ccb89fe28795bdc95aa744f115e8"
-    },
-    {
-      "file": "src/worldme-v12/timeline.js",
-      "bytes": 652,
-      "sha256": "dcc6dab26aa6cd4321ed5b0050292c1677a22fb2cb9e47ce8ac6fbab1e0e3ce1"
-    },
-    {
-      "file": "src/worldme-v13/anim.js",
-      "bytes": 1794,
-      "sha256": "236458e7a76e817935ea5810ea5f34fa44d5ce54ed3af6bc4039421992bd94cb"
-    },
-    {
-      "file": "src/worldme-v13/common.js",
-      "bytes": 4228,
-      "sha256": "bcd0ccb60c16204d5974d517c434be1751a17128669ec871150bf543a1eaa814"
-    },
-    {
-      "file": "src/worldme-v13/effects.js",
-      "bytes": 748,
-      "sha256": "397e14545650fe146788f45d65d25b2c5dfcfecdf47f000c03ecacb7a15332cd"
-    },
-    {
-      "file": "src/worldme-v13/effects.json",
-      "bytes": 16841,
-      "sha256": "65d9a9f122cb602c15836a3d9815cad0833023bb6deb533304bb385c717dee04"
-    },
-    {
-      "file": "src/worldme-v13/ending.js",
-      "bytes": 7725,
-      "sha256": "3cef7e49aa01ea73a8cf31685bb1705f86d17039661c7d2e2c678d50236f420e"
-    },
-    {
-      "file": "src/worldme-v13/execution.js",
-      "bytes": 2368,
-      "sha256": "ab3ef0528be0d364baf4bf8fb13f53a063e78ad6068d6cbe827e10111cd03180"
-    },
-    {
-      "file": "src/worldme-v13/geometry.js",
-      "bytes": 8330,
-      "sha256": "2f96352c82b0273737e63477a14679a5a0f92203db307bd6ea0eb84ae6d9bc5c"
-    },
-    {
-      "file": "src/worldme-v13/heart.js",
-      "bytes": 4779,
-      "sha256": "3733aa5f6d00d806353db85043a10f0a421fcb8e8bb74ae7b06defb99e572c47"
-    },
-    {
-      "file": "src/worldme-v13/languages.js",
-      "bytes": 2152,
-      "sha256": "888cb6dd8566635d924ecbe0f5bf9c94ce20152544a47747e05a3b68640e1274"
-    },
-    {
-      "file": "src/worldme-v13/love.js",
-      "bytes": 4283,
-      "sha256": "52b4a03298ad3d1de793db02441641ceeab394c5056f2037cd4b2efbdfbcd064"
-    },
-    {
-      "file": "src/worldme-v13/music.js",
-      "bytes": 289,
-      "sha256": "ec27c5722d5c7e2a34119b70abf9da153347d590cc912cb6e642bd4403941e00"
-    },
-    {
-      "file": "src/worldme-v13/opening.js",
-      "bytes": 5532,
-      "sha256": "f125661fd5c4e9640780f8dee6db73119628449b16280a4ee25ecd134d02bca8"
-    },
-    {
-      "file": "src/worldme-v13/sandbox.js",
-      "bytes": 3809,
-      "sha256": "5a91891d147217c7e944e93d51a6bf8d65b8a0f2ac6ad27cc4d3539f9dd92e18"
-    },
-    {
-      "file": "src/worldme-v13/timeline.js",
-      "bytes": 675,
-      "sha256": "f9765f7c11dee589ce4217f6e4b9da1133a5f67c2f2e2200b4836887c4d2c660"
-    },
-    {
-      "file": "src/worldme-v2/anim.js",
-      "bytes": 9085,
-      "sha256": "5a28c6064221e666d953c185181d4720d02682f3620422d85c530ae1b210dbc0"
-    },
-    {
-      "file": "src/worldme-v2/glyph-space.js",
-      "bytes": 6966,
-      "sha256": "24e0f6c0660cacfa4c878e97ebb9662a533acae6b60f6a1da83d1ee991261d9d"
-    },
-    {
-      "file": "src/worldme-v2/music.js",
-      "bytes": 346,
-      "sha256": "d494cbec9f0ed484d90d575830306c53a5445155dbb8d575a6c9efff4ed1e026"
-    },
-    {
-      "file": "src/worldme-v2/timeline.js",
-      "bytes": 317,
-      "sha256": "aa9f21c73d7415fd01e0fb4c830afa9077722a87e73fe7d70b3c48d01ce987b9"
-    },
-    {
-      "file": "src/worldme-v3/anim.js",
-      "bytes": 10478,
-      "sha256": "40b6dfeab33ae9829fe248ce3b1a5dd4b9dae5ae112aebcecdca4818c64c19af"
-    },
-    {
-      "file": "src/worldme-v3/cues.json",
-      "bytes": 11022,
-      "sha256": "13f9d8d5f4d0b4c1f4a56076442ca5c71af9ed1807bee0715ea340c13e9b90ab"
-    },
-    {
-      "file": "src/worldme-v3/music.js",
-      "bytes": 294,
-      "sha256": "e66e008e36853de43e50fe3fed7887c7462cd33f4a18faf04e5d85f05874895d"
-    },
-    {
-      "file": "src/worldme-v3/timeline.js",
-      "bytes": 130,
-      "sha256": "f04ebb980acc0b0b752182b036b4b7b13517dcfe68a48a1c2abf1ef67c093459"
-    },
-    {
-      "file": "src/worldme-v4/anim.js",
-      "bytes": 1613,
-      "sha256": "2ff06c08bfedc1226c31a6d3a33cb361db48a810757f080dfe8a001abe132106"
-    },
-    {
-      "file": "src/worldme-v4/emotion.json",
-      "bytes": 8108,
-      "sha256": "1d97f2db9a47a37b3655efab85552325f832912c4c6b6afeef0f00fa152aa325"
-    },
-    {
-      "file": "src/worldme-v4/music.js",
-      "bytes": 301,
-      "sha256": "8018b31eca1ea5ad8ce447968d388056ddb3258f50eedf11ee9ee5dd8011e634"
-    },
-    {
-      "file": "src/worldme-v4/objects.js",
-      "bytes": 2747,
-      "sha256": "c5485f38b3083998c1c3a203d901ed7e57de9ebd29f0469b51b7388289d6f7b4"
-    },
-    {
-      "file": "src/worldme-v4/scenes.js",
-      "bytes": 9853,
-      "sha256": "a352fa9e1137dfc4bf89cac56b31220bcfa51a4768f814213a4253f1674460ed"
-    },
-    {
-      "file": "src/worldme-v4/terminal.js",
-      "bytes": 1761,
-      "sha256": "77cfae893456f825f838a92206c7a0809c86f3e1f1c93ccd3952d10ec70c5174"
-    },
-    {
-      "file": "src/worldme-v4/timeline.js",
-      "bytes": 376,
-      "sha256": "c6e8b1e51d6156fb30f4793b4de6ab7d2573150dbac0421fcbf27e0d188eb562"
-    },
-    {
-      "file": "src/worldme-v4/travel.json",
-      "bytes": 4724,
-      "sha256": "ac7a069576015e098cee1b25d4a76bc1aa1fd5168a875cfb605f625a36589983"
-    },
-    {
-      "file": "src/worldme-v4/understand.json",
-      "bytes": 4914,
-      "sha256": "52b8b6c39f858bdbb9390dd068c7c2b9e7016370fecf98ded2b86bb795be12ed"
-    },
-    {
-      "file": "src/worldme-v4/world.js",
-      "bytes": 7631,
-      "sha256": "00bc69f5f956f7d4ef4641450e73be435b9ebfccc02a35e011460744ca374283"
-    },
-    {
-      "file": "src/worldme-v5/anim.js",
-      "bytes": 5931,
-      "sha256": "1eeace145332183a1112d235ede4a748dc7955dc52a8b9f6daea69f69b9e1d6a"
-    },
-    {
-      "file": "src/worldme-v5/director.mjs",
-      "bytes": 40430,
-      "sha256": "acac50cba7a692b7588fc164869470806fb5f8bc2b093c0111bacf50c08f5a8a"
-    },
-    {
-      "file": "src/worldme-v5/music.js",
-      "bytes": 313,
-      "sha256": "1ed44696f0cac98fb09f98fadfdc1b9c3cb7c50fda6d3abff788efbebcfd7659"
-    },
-    {
-      "file": "src/worldme-v5/scenes.js",
-      "bytes": 6892,
-      "sha256": "a03c27bee4b7115ab8e22b4259f07b7b4a85b20c81b21d25990fb26e07418159"
-    },
-    {
-      "file": "src/worldme-v5/timeline.js",
-      "bytes": 371,
-      "sha256": "41f71f26743564ce18701f0469b390e4b3ff31d7dc86193b7618b0a6ccf9804f"
-    },
-    {
-      "file": "src/worldme-v5/world.js",
-      "bytes": 8563,
-      "sha256": "4e158d650e3e5ff1b234d6cc110afedd4e76554ffb8497fb23a7e464656ed067"
-    },
-    {
-      "file": "src/worldme-v6/anim.js",
-      "bytes": 7409,
-      "sha256": "63fa88045603ed1f9da24b8c885893d6a178627c790e2c699035e0f71cd66cca"
-    },
-    {
-      "file": "src/worldme-v6/director.mjs",
-      "bytes": 7051,
-      "sha256": "26c21afa9f48abac0ad59afc34c001ba48bc93d7f247adb61f25976592773010"
-    },
-    {
-      "file": "src/worldme-v6/electronic.json",
-      "bytes": 305591,
-      "sha256": "7353ae0522205e4ea1e831b12d14f0364b5cad4e87dba9d19a3a09ca9248d135"
-    },
-    {
-      "file": "src/worldme-v6/music.js",
-      "bytes": 313,
-      "sha256": "1ed44696f0cac98fb09f98fadfdc1b9c3cb7c50fda6d3abff788efbebcfd7659"
-    },
-    {
-      "file": "src/worldme-v6/scenes.js",
-      "bytes": 5536,
-      "sha256": "36aa326affaea25c1a249d7086bc255d89f0b92fe930e792069c2de570c7ec01"
-    },
-    {
-      "file": "src/worldme-v6/terminal.js",
-      "bytes": 2368,
-      "sha256": "bede888fa61eda3f114249bad103d5aa6537966ddc3f62bb162c3388a38908dc"
-    },
-    {
-      "file": "src/worldme-v6/timeline.js",
-      "bytes": 472,
-      "sha256": "a0ae74c435f6ccbc98d3dc0baa22743efe2a03005cdaf2a7b0b63d1752068439"
-    },
-    {
-      "file": "src/worldme-v6/travel.js",
-      "bytes": 7294,
-      "sha256": "5a96124351c24f8886ee93a00569550dc7cd845e5b5690eefd4292a3d94a6abf"
-    },
-    {
-      "file": "src/worldme-v7/anim.js",
-      "bytes": 8104,
-      "sha256": "adb6d79740a3a0f59748bce9153c04d54d895c45d0f455732977687414485bf7"
-    },
-    {
-      "file": "src/worldme-v7/biology.json",
-      "bytes": 4185,
-      "sha256": "261e41e2c93f34dce13eff764d99dc33d6239dd1bb180c3297113357ce4f74d2"
-    },
-    {
-      "file": "src/worldme-v7/chapters.js",
-      "bytes": 8427,
-      "sha256": "fe4c62889a0d887acb956ca1a9db3e9949716c107a6aac3a3e4e2e700d24731e"
-    },
-    {
-      "file": "src/worldme-v7/chorus.json",
-      "bytes": 7820,
-      "sha256": "bf2973f4b623f6bc11fa7b3d9ceae06996f43d2aa460731ade64205088140c1f"
-    },
-    {
-      "file": "src/worldme-v7/director.mjs",
-      "bytes": 9580,
-      "sha256": "df50dcc310cee98fb6be5355c96b6d43b1af9f8a4c53ca1c3e009930090bde37"
-    },
-    {
-      "file": "src/worldme-v7/music.js",
-      "bytes": 375,
-      "sha256": "af47479a495200743c48264d3261eb7e2012df0dfd2dc5d5d993372d28bbe4d2"
-    },
-    {
-      "file": "src/worldme-v7/panels.js",
-      "bytes": 1776,
-      "sha256": "96d3477fb10a760bcf68950af1e84804e8fd0729bfcdceaa92298fba07a73311"
-    },
-    {
-      "file": "src/worldme-v7/scenes.js",
-      "bytes": 6048,
-      "sha256": "06ea624f998a9747884caf92ba46ae02037d0783cd9e0a3a8571ab6deb1f6b68"
-    },
-    {
-      "file": "src/worldme-v7/terminal.js",
-      "bytes": 2143,
-      "sha256": "55eb847d67cef6d141349f4e784f18b6651ba87ecc8c600a471e1d200bb30c99"
-    },
-    {
-      "file": "src/worldme-v7/timeline.js",
-      "bytes": 566,
-      "sha256": "d95ca8d076b55a5fb3a908ae7d0d5762d3faec2c6d5f66af5440dc641a15333c"
-    },
-    {
-      "file": "src/worldme-v7/travel.js",
-      "bytes": 6652,
-      "sha256": "e958bf17bbc572db0cd584b5e2d7f800a645b8c05324a2be0bf4bd8824054926"
-    },
-    {
-      "file": "src/worldme-v7/world.js",
-      "bytes": 12002,
-      "sha256": "46d174043b4d3b2228ee852bb1bfcb8bbcb93cb51f6e366ddb073f4184341289"
-    },
-    {
-      "file": "src/worldme-v8/anim.js",
-      "bytes": 8737,
-      "sha256": "470f141e065a7d96eb9660aa9e429ce9844be68577a6e356f700e727e4e30eb2"
-    },
-    {
-      "file": "src/worldme-v8/biology.js",
-      "bytes": 5673,
-      "sha256": "0224f0185768ae3dc1f1b27a3954579c65b9e1613cf65d01665ea6c522d4c3c1"
-    },
-    {
-      "file": "src/worldme-v8/chapters.js",
-      "bytes": 8427,
-      "sha256": "fe4c62889a0d887acb956ca1a9db3e9949716c107a6aac3a3e4e2e700d24731e"
-    },
-    {
-      "file": "src/worldme-v8/director.mjs",
-      "bytes": 2960,
-      "sha256": "ad2fa161354a079e07833ccc0ed34ed3dd37450c427f73a5c63d9e6fa0af91bc"
-    },
-    {
-      "file": "src/worldme-v8/erasure.json",
-      "bytes": 6079,
-      "sha256": "e40003c6697d9428925b0f79d8bd9427a402c83247b6afb40ad69286932f9d67"
-    },
-    {
-      "file": "src/worldme-v8/executions.json",
-      "bytes": 6625,
-      "sha256": "064493bf6357c71e356587fe5c81d45259e3647584e287109e9410c6e2f8d287"
-    },
-    {
-      "file": "src/worldme-v8/full.json",
-      "bytes": 91097,
-      "sha256": "7537a95b99fbbb788897fc00ee00b748c567647adaabfb5392393450d06edb47"
-    },
-    {
-      "file": "src/worldme-v8/geometry.json",
-      "bytes": 11295,
-      "sha256": "be93cff1ac15f0cad4420caad03298abf6187a1b2b3c3e50563c10a5e0f52ed4"
-    },
-    {
-      "file": "src/worldme-v8/identity.json",
-      "bytes": 10835,
-      "sha256": "0bb4c7dafb90fb46d7c1f1eb10bb2eccee46d3d94193f820fa31b6ef34491fdb"
-    },
-    {
-      "file": "src/worldme-v8/molecule.json",
-      "bytes": 3375,
-      "sha256": "76e01b81816f14a19555a8ecd9a43ca5c5fc0b09c5376d2ac65471c41547508c"
-    },
-    {
-      "file": "src/worldme-v8/music.js",
-      "bytes": 258,
-      "sha256": "5bc58d4387554e8e8b7047e3f216e8be3e2c51c9a63fcf8cde44eaf22b85330d"
-    },
-    {
-      "file": "src/worldme-v8/opening.json",
-      "bytes": 7171,
-      "sha256": "655d32addf108a4d60a03e3a39021032f94b052d1b3133d60f033312118fc726"
-    },
-    {
-      "file": "src/worldme-v8/outro.json",
-      "bytes": 1099,
-      "sha256": "f14780fbc1ac963a06afb652c39a46696e64888ef1973646c719fdc67fcff7ee"
-    },
-    {
-      "file": "src/worldme-v8/panels.js",
-      "bytes": 1776,
-      "sha256": "96d3477fb10a760bcf68950af1e84804e8fd0729bfcdceaa92298fba07a73311"
-    },
-    {
-      "file": "src/worldme-v8/reprise.json",
-      "bytes": 8199,
-      "sha256": "cdd9fe6e3cdc70fffa0920e88324f15d5d91c58db4843050066a04f2fb48bc50"
-    },
-    {
-      "file": "src/worldme-v8/scenes.js",
-      "bytes": 6048,
-      "sha256": "06ea624f998a9747884caf92ba46ae02037d0783cd9e0a3a8571ab6deb1f6b68"
-    },
-    {
-      "file": "src/worldme-v8/story.js",
-      "bytes": 19367,
-      "sha256": "d3a00aa007fd1003f7e86f1827d1e1be01dcb3968df2ade5a448a14da07e07ee"
-    },
-    {
-      "file": "src/worldme-v8/terminal.js",
-      "bytes": 2101,
-      "sha256": "baf74cdbb2deadea8fe1683b163371e29044b4f2deca537f3b56719055fc997e"
-    },
-    {
-      "file": "src/worldme-v8/timeline.js",
-      "bytes": 776,
-      "sha256": "04da8f1012567dd9a9813c415b01fb4e7404aacf20044a9d316c1a33f4ee2cd2"
-    },
-    {
-      "file": "src/worldme-v8/travel.js",
-      "bytes": 6703,
-      "sha256": "eb4056f98c58fcbb6aa077ca14b7e25719633ae22368038ee3529f4d7123bcad"
-    },
-    {
-      "file": "src/worldme-v8/understand.json",
-      "bytes": 6978,
-      "sha256": "ffce3bd15c7a840f06dd4ae82ebe0dab84a401526df13fd79ba3cd1a3a22b098"
-    },
-    {
-      "file": "src/worldme-v8/world.js",
-      "bytes": 14258,
-      "sha256": "aae876f03b899b2c0596f4d631c3babba0385218d0481d0ab32249caf846076a"
-    },
-    {
-      "file": "src/worldme-v9/anim.js",
-      "bytes": 19233,
-      "sha256": "485af740e3f58390c3a43bfb230345e69f44d9a39559a08106f83f5e5e8e670b"
-    },
-    {
-      "file": "src/worldme-v9/heart.js",
-      "bytes": 4698,
-      "sha256": "ccded7906ffce7742a555d6778b8ce7769c5a57b86d3f939ebcc6dfc6e62ab2e"
-    },
-    {
-      "file": "src/worldme-v9/music.js",
-      "bytes": 301,
-      "sha256": "8018b31eca1ea5ad8ce447968d388056ddb3258f50eedf11ee9ee5dd8011e634"
-    },
-    {
-      "file": "src/worldme-v9/timeline.js",
-      "bytes": 562,
-      "sha256": "1e4d114d8498b00ded44cd0990f93e626c6d02a7e4bbf1c5436cf919cb96ccf4"
-    },
-    {
-      "file": "src/worldme/anim.js",
-      "bytes": 3102,
-      "sha256": "e9ee4b44524f5dd2bf79c540fffc5dfdf4f5ed28a1076b2828c9d1c1d4996984"
-    },
-    {
-      "file": "src/worldme/chapters.js",
-      "bytes": 28323,
-      "sha256": "708f6941607d71e6fb4b81c378407ad2d78bcfac6f360e7098c487b19b352c00"
-    },
-    {
-      "file": "src/worldme/energy.json",
-      "bytes": 50847,
-      "sha256": "645b1cc3e4032df77b6f29dedeec7004993fda5141a5b5c62ec9d8e6abbbe0a3"
-    },
-    {
-      "file": "src/worldme/timeline.js",
-      "bytes": 4182,
-      "sha256": "f184ceda7122213a3a3f32dd70f5c069dabf60379ac285bce81154c79afa79b1"
-    },
-    {
-      "file": "study-worldme-v11.py",
-      "bytes": 896,
-      "sha256": "eb5655c8f650f2267f891bd79bdc4a49261bbc12f64ad54bd93c8878fa0c20ad"
-    },
-    {
-      "file": "verify-worldme-4k-review.mjs",
-      "bytes": 2797,
-      "sha256": "918b84e8f3af11c3cc7f455f9d3873837918c7a055736ea9f4d084f90b8f1714"
-    },
-    {
-      "file": "verify-worldme-4k.py",
-      "bytes": 4737,
-      "sha256": "4e959c83eb8867c1f85abf91cd817063532a9e62dd7f18dac9e94561a5498d73"
-    },
-    {
-      "file": "verify-worldme-v10-encoded.py",
-      "bytes": 3225,
-      "sha256": "439a1ad311dda248396f2e9c872a6086dfd27ff762a5a5edb4a0ba2edd71369e"
-    },
-    {
-      "file": "verify-worldme-v10-review.mjs",
-      "bytes": 2089,
-      "sha256": "3195ae3cc5701f1c29d4a86868f9d09776dd61550c3993e32cc832813819c1c4"
-    },
-    {
-      "file": "verify-worldme-v10.mjs",
-      "bytes": 4032,
-      "sha256": "75d1632e78426374e4ba0f79ad04cf95ba569d16319eabae4b74b48a3b34c4e4"
-    },
-    {
-      "file": "verify-worldme-v11-encoded.py",
-      "bytes": 2840,
-      "sha256": "8577971ac9817cf1fc80f08b9f13239541584484efade49043fe6e32391310cb"
-    },
-    {
-      "file": "verify-worldme-v11-review.mjs",
-      "bytes": 2483,
-      "sha256": "78dfbbcb62680652a0b0bb5d755ef973fc8d18b077733063c5ab8e2e90dad660"
-    },
-    {
-      "file": "verify-worldme-v11.mjs",
-      "bytes": 3537,
-      "sha256": "5b11ff2ad7ded86bb5de6f4b3695e8dcc5271e7c62a3c1d1eed090503c693e08"
-    },
-    {
-      "file": "verify-worldme-v12-encoded.py",
-      "bytes": 2727,
-      "sha256": "480fa8bdc2ddebdef64403ea01dbe4f2a7d9b1cd4a682925f2dfd6962d944cda"
-    },
-    {
-      "file": "verify-worldme-v12-review.mjs",
-      "bytes": 2615,
-      "sha256": "f439ff7e086f28b078361bad92900e7cc383eb2d12c6e81f199aa11b5d3589d3"
-    },
-    {
-      "file": "verify-worldme-v12.mjs",
-      "bytes": 3227,
-      "sha256": "cb4aced05f102f9ab766a8c4673ae8ddbc82e7e3aafd127453f1d99d04b0e895"
-    },
-    {
-      "file": "verify-worldme-v13-encoded.py",
-      "bytes": 2850,
-      "sha256": "7428203f9b54f92329c2e8b39bef9fff9456262e1d1b832609b65152ed8ac482"
-    },
-    {
-      "file": "verify-worldme-v13-review.mjs",
-      "bytes": 2620,
-      "sha256": "a186e73ee2ab87f7ca7999cbbb1fc05b0ba955bb83ece12f85e2a32c340780e5"
-    },
-    {
-      "file": "verify-worldme-v13-rhythm.py",
-      "bytes": 2586,
-      "sha256": "479fbed0ae260a71ed579face81186b15620fc739bdfc28aa050ea1986a59a81"
-    },
-    {
-      "file": "verify-worldme-v13.mjs",
-      "bytes": 3559,
-      "sha256": "83834bfbca4f16fadf33eadc5734e368a0624e7149b4bf25daea861beef00f72"
-    },
-    {
-      "file": "verify-worldme-v2.mjs",
-      "bytes": 1975,
-      "sha256": "719eec6a0f79764c2a9a24a45b12fdb529a8da0ea2f886e0a44b70dafd1e3942"
-    },
-    {
-      "file": "verify-worldme-v3.mjs",
-      "bytes": 2588,
-      "sha256": "672b8586f371adec96a51b9d1e257d6dd589b6d6161c7ed853c4e9cb1a8f2c2d"
-    },
-    {
-      "file": "verify-worldme-v4.mjs",
-      "bytes": 2665,
-      "sha256": "40de43edc0d871299b1cdfd6b16b8ace410e45793163530d05a9ac14ec2d4283"
-    },
-    {
-      "file": "verify-worldme-v5.mjs",
-      "bytes": 4495,
-      "sha256": "aac9128a9f84414aa96b7cf0edba57bc21a6d2afc5788499dbb7162be8e36a4f"
-    },
-    {
-      "file": "verify-worldme-v6.mjs",
-      "bytes": 5324,
-      "sha256": "eeb74ea0972182ced7f8766f5b056ddca4c8d4054e40659b449ed13fe36683f8"
-    },
-    {
-      "file": "verify-worldme-v7.mjs",
-      "bytes": 8541,
-      "sha256": "240976bebdd348a793b34f8fdcafdf8b76b2183a6d29f26ab76939337494d2b4"
-    },
-    {
-      "file": "verify-worldme-v8-review.mjs",
-      "bytes": 1695,
-      "sha256": "efdab6471c7415cd66bdb99cbc00e47932e8ceaab71864e3405d1eecd8bd5a01"
-    },
-    {
-      "file": "verify-worldme-v8.mjs",
-      "bytes": 4128,
-      "sha256": "56868c7e1c521d9426549a97a093d8464f3325b24625ec36c26b8b0f0a178d54"
-    },
-    {
-      "file": "verify-worldme-v9-pixels.py",
-      "bytes": 1181,
-      "sha256": "99fad01335ec3b66a1bbf6a155ec1d717c8e018c1c271ca5b6e4adf6389c02ca"
-    },
-    {
-      "file": "verify-worldme-v9-review.mjs",
-      "bytes": 2264,
-      "sha256": "b12db2fe8496dd2bf386cd7146a5a94ca2aa1b8b4fae749555a418d5c21422aa"
-    },
-    {
-      "file": "verify-worldme-v9.mjs",
-      "bytes": 3374,
-      "sha256": "66a87e27fd9fc9d76cb77dec29f51b89f4f3d2a82eb8944d887d3e96f7e87a1d"
     },
     {
       "file": "video-codec.mjs",

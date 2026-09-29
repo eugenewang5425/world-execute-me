@@ -33,7 +33,7 @@
 
 ## 音乐、文字与设备
 
-字幕沿用 `src/worldme-v8/full.json` 的词级对齐与流式输出，单行 PowerShell 提示符和光标。关键词反色作用于整帧，字幕随背景改变对比度。普通文字和粒子不启用景深模糊。
+字幕沿用 `src/mv/versions/worldme-v8/full.json` 的词级对齐与流式输出，单行 PowerShell 提示符和光标。关键词反色作用于整帧，字幕随背景改变对比度。普通文字和粒子不启用景深模糊。
 
 本轮从原始 WAV 提取逐帧 RMS 与高频起音，用于局部亮度和抖动。主要动作按唱词段落安排；器乐分为前向、反向、解除裁剪、更新后果四阶段。当前仍未宣称所有词起点已经逐字人工听校。
 
@@ -55,13 +55,13 @@
 需要项目现有 Node/Puppeteer/Chrome/FFmpeg、包含 NumPy 的 Python 环境；编码帧对照检查另需 Pillow。本轮实际使用 NumPy 2.5.2、Pillow 12.3.0。
 
 ```powershell
-python build-worldme-v10.py
-node verify-worldme-v10.mjs
+python scripts/archive/v10/build-worldme-v10.py
+node scripts/archive/v10/verify-worldme-v10.mjs
 node render.mjs --film worldme-v10-sensation --frames=0:444 --frames-dir=frames-worldme-v10-sensation-r1 --workers=3 --encoder=h264_nvenc --require-gpu=5070 --out=output/worldme-v10-sensation.mp4
 node render.mjs --film worldme-v10-collapse --frames=0:1761 --frames-dir=frames-worldme-v10-collapse-r1 --workers=3 --encoder=h264_nvenc --require-gpu=5070 --out=output/worldme-v10-collapse.mp4
 node render.mjs --film worldme-v10-learning --frames=0:231 --frames-dir=frames-worldme-v10-learning-r1 --workers=3 --encoder=h264_nvenc --require-gpu=5070 --out=output/worldme-v10-learning.mp4
-node package-worldme-v10.mjs
-python verify-worldme-v10-encoded.py
+node scripts/archive/v10/package-worldme-v10.mjs
+python scripts/archive/v10/verify-worldme-v10-encoded.py
 ```
 
 改过画面后必须使用新的帧目录，避免断点续渲复用旧帧；同步更新编码对照脚本的源帧目录。`edit-decisions.json` 保存接入区间、帧数与源文件摘要。视频、音频和逐帧缓存继续留在本地，不加入 Git。

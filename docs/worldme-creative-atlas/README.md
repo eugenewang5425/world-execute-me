@@ -31,7 +31,7 @@
 
 - 全曲已实现版本：[V8 导演稿](../worldme-v8/FULL-SCRIPT.md)、[V8 审阅页](../worldme-v8/review.html)。
 - 学习修订：[V9 审查](../worldme-v9/AUDIT.md)、[V9 对照页](../worldme-v9/review.html)、[V9 验证记录](../worldme-v9/DELIVERY.md)。
-- 本地时轴：`src/worldme-v8/full.json`；216.9 秒，自动对齐，不等于逐字听校。本文时间是定位范围，不是最终剪辑锁定点。
+- 本地时轴：`src/mv/versions/worldme-v8/full.json`；216.9 秒，自动对齐，不等于逐字听校。本文时间是定位范围，不是最终剪辑锁定点。
 - 用户已经参与打磨的螺旋年代、目录记忆、双源干涉、离开段配色仍作为设计资产。备选方案是供比较，不默默覆盖这些决定。
 
 ## 如何使用

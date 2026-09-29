@@ -158,7 +158,7 @@ eye / target / FOV / roll 的变化：
 | S6 | [Pascanu、Mikolov、Bengio：On the difficulty of training RNNs](https://arxiv.org/abs/1211.5063) | 梯度消失、爆炸与范数裁剪的机制依据；不声称所有模型行为相同 |
 | S7 | [Google 机器学习课程：过拟合](https://developers.google.com/machine-learning/crash-course/overfitting/overfitting) | 训练、验证与泛化的区别；情感映射是本片创作 |
 | S8 | [Hodgkin 与 Huxley，1952 原论文](https://isn.ucsd.edu/courses/beng207/reading/Hodgkin_Huxley_1952_jp.pdf) | 膜电流、通道与电位的模型依据；非完整亲密体验或性反应模型 |
-| S9 | 本地 `src/worldme-v8/full.json` | 216.9 秒时轴、自动词对齐与拍点估计；尚非完整人工听校 |
+| S9 | 本地 `src/mv/versions/worldme-v8/full.json` | 216.9 秒时轴、自动词对齐与拍点估计；尚非完整人工听校 |
 | S10 | [V9 交付记录](../worldme-v9/DELIVERY.md) | 已完成的局部学习与实测检查；不把它等同于整曲质量定稿 |
 
 本轮没有依赖粉丝百科解释作为技术依据，也没有把评论里的历史轶事升级为事实。官方视频网页本次未能直接取回完整内容，因此不把第三方转录表述为已逐帧核对官方代码。

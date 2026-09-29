@@ -73,8 +73,8 @@ ME 是白色字符，YOU 是亮黄色字符，WORLD 是它们共同占据的版�
 - 本轮检查为技术检查与抽帧视觉检查，最终审美判断以成片观看为准。
 
 ```powershell
-node verify-worldme-v2.mjs
+node scripts/archive/v2/verify-worldme-v2.mjs
 node render.mjs --film worldme-v2 --frames=0:900 --workers=2 --out=output/worldme-v2.mp4
 ```
 
-源文件为 `src/worldme-v2/`。修改画面后用新的 `--frames-dir`，避免断点渲染复用旧帧。本地预览入口：`/index.html?film=worldme-v2`。
+源文件为 `src/mv/versions/worldme-v2/`。修改画面后用新的 `--frames-dir`，避免断点渲染复用旧帧。本地预览入口：`/index.html?film=worldme-v2`。

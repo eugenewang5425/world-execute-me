@@ -6,8 +6,12 @@
   "description": "Code-rendered world.execute(me); MV: Canvas 2D, WebGL2 and GLSL, native 4K at 60 fps.",
   "scripts": {
     "preview": "node serve.mjs",
-    "render": "node render-worldme-4k.mjs",
-    "prepare:audio": "node prepare-audio.mjs"
+    "render": "node scripts/render/full.mjs",
+    "render:frames": "node render.mjs",
+    "render:studies": "node scripts/render/studies.mjs",
+    "verify:browser": "node scripts/verify/verify.mjs",
+    "verify:layout": "node scripts/verify/layout.mjs",
+    "prepare:audio": "node scripts/build/prepare-audio.mjs"
   },
   "dependencies": {
     "ffmpeg-static": "^5.2.0",

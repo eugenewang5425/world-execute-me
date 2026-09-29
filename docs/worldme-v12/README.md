@@ -45,16 +45,16 @@
 
 ## 复现
 
-需要本地原音轨 `src/worldme-v8/full.wav` 和上一版成片 `output/worldme-v11-full.mp4`。媒体与逐帧缓存沿用仓库的忽略规则；代码、分镜与验收记录纳入 Git。
+需要本地原音轨 `src/mv/versions/worldme-v8/full.wav` 和上一版成片 `output/worldme-v11-full.mp4`。媒体与逐帧缓存沿用仓库的忽略规则；代码、分镜与验收记录纳入 Git。
 
 ```powershell
-& 'python' build-worldme-v12.py
-node verify-worldme-v12.mjs
-node render-worldme-v12.mjs
-node package-worldme-v12.mjs
-& 'python' verify-worldme-v12-encoded.py
-node verify-worldme-v12-review.mjs
-node finalize-worldme-v12.mjs
+& 'python' scripts/archive/v12/build-worldme-v12.py
+node scripts/archive/v12/verify-worldme-v12.mjs
+node scripts/archive/v12/render-worldme-v12.mjs
+node scripts/archive/v12/package-worldme-v12.mjs
+& 'python' scripts/archive/v12/verify-worldme-v12-encoded.py
+node scripts/archive/v12/verify-worldme-v12-review.mjs
+node scripts/archive/v12/finalize-worldme-v12.mjs
 ```
 
 渲染入口要求实际 WebGL 设备包含 `5070`，编码使用 `h264_nvenc`。`r1` 帧目录用于这一版固定源码；修改动画后须改成新的缓存目录，避免续渲复用旧画面。

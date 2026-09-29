@@ -4,7 +4,7 @@
 
 ## 原生渲染路径
 
-`render-worldme-4k.mjs` 递归读取 V10–V13 剪接记录，把最终整曲解析为 17 段源码和帧区间。画面均来自浏览器内重新执行的动画代码，不读取旧 MP4 作为画面素材。`source-map.json` 记录每段的源码版本、本地帧和整曲帧。
+`scripts/render/full.mjs` 递归读取 V10–V13 剪接记录，把最终整曲解析为 17 段源码和帧区间。画面均来自浏览器内重新执行的动画代码，不读取旧 MP4 作为画面素材。`source-map.json` 记录每段的源码版本、本地帧和整曲帧。
 
 `src/render-resolution.js` 通过 `?scale=2` 将场景的 1920×1080 设计坐标映射至 3840×2160 实际画布。二维文字、描边、阴影、模糊滤镜、裁切纹理和多层合成都在相应物理分辨率绘制。默认 `scale=1` 保留原画布行为。主画布、内部场景画布、结尾碎片纹理及旧镜头的过渡画布都纳入适配。
 
@@ -18,15 +18,15 @@ WebGL 颜色缓冲、深度缓冲及心形隐式曲面着色器直接以 3840×2
 - PNG 逐帧通过有界队列直接送入 FFmpeg，使用 H.264 NVENC p6 / HQ / CQ18 / yuv420p；不建立整曲 PNG 帧缓存。
 - 每段编码成功且分辨率、帧率、帧数通过核对后，才把 `.partial.mp4` 更名为正式片段。
 - 源码、时间表、剪接记录和编码设置共同形成指纹。重启时仅复用指纹及视频元数据均一致的完整片段。
-- 整曲视频按帧拼接，不再次压缩；音轨从 `src/worldme-v8/full.wav` 连续编码为 AAC 320 kb/s，不进行时间伸缩或分段拼接。
+- 整曲视频按帧拼接，不再次压缩；音轨从 `src/mv/versions/worldme-v8/full.wav` 连续编码为 AAC 320 kb/s，不进行时间伸缩或分段拼接。
 
 ## 复现
 
 ```powershell
-node render-worldme-4k.mjs --qa
-node render-worldme-4k.mjs
-& 'python' verify-worldme-4k.py
-node verify-worldme-4k-review.mjs
+node scripts/render/full.mjs --qa
+node scripts/render/full.mjs
+& 'python' scripts/verify/encoded-4k.py
+node scripts/verify/review-4k.mjs
 ```
 
 渲染并发默认三页，可用环境变量 `MV_WORKERS` 调整。单个场景仍可用通用入口输出 4K 静帧，例如：

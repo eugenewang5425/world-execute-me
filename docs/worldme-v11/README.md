@@ -1,6 +1,6 @@
 # V11：状态变化先于特效
 
-交付为 216.9 秒整曲修订及 129.13 秒本轮改动合集，1920×1080 / 60 fps。六个替换区间对应 `src/worldme-v11/`，完整逐段设计见 [SHOT-PLAN.md](SHOT-PLAN.md)。未重做区间来自已交付 V10，包含先前校正的年代隧道、deeply、双源干涉、left 和单一心形边界。
+交付为 216.9 秒整曲修订及 129.13 秒本轮改动合集，1920×1080 / 60 fps。六个替换区间对应 `src/mv/versions/worldme-v11/`，完整逐段设计见 [SHOT-PLAN.md](SHOT-PLAN.md)。未重做区间来自已交付 V10，包含先前校正的年代隧道、deeply、双源干涉、left 和单一心形边界。
 
 ## 本轮可复用的特效分类
 
@@ -48,12 +48,12 @@
 在本项目 PowerShell 中运行：
 
 ```powershell
-& 'python' build-worldme-v11.py
-node verify-worldme-v11.mjs
-node render-worldme-v11.mjs
-node package-worldme-v11.mjs
-& 'python' verify-worldme-v11-encoded.py
-node verify-worldme-v11-review.mjs
+& 'python' scripts/archive/v11/build-worldme-v11.py
+node scripts/archive/v11/verify-worldme-v11.mjs
+node scripts/archive/v11/render-worldme-v11.mjs
+node scripts/archive/v11/package-worldme-v11.mjs
+& 'python' scripts/archive/v11/verify-worldme-v11-encoded.py
+node scripts/archive/v11/verify-worldme-v11-review.mjs
 ```
 
 渲染明确要求 RTX 5070 / ANGLE D3D11，并用 h264_nvenc 编码。帧缓存用于中断续渲；修改画面后必须使用新缓存目录，避免混入旧帧。音频、源视频及生成视频保持本地忽略，Git 跟踪源码、分镜、参数数据与验证记录。

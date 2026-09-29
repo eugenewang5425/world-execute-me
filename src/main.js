@@ -1,14 +1,9 @@
 import {frameCanvas} from './render-resolution.js';
+import {DEFAULT_FILM,loadFilm} from './mv/index.js';
 const params = new URLSearchParams(location.search);
-const FILM = params.get('film') || 'worldme-v13-opening';
+const FILM = params.get('film') || DEFAULT_FILM;
 if (!params.has('film')) { params.set('film', FILM); history.replaceState(null, '', '?' + params); }
-const folder = FILM.replace(/^(worldme-v\d+)-.+$/, '$1');
-if (!/^worldme(?:-preview|-v(?:[2-9]|1[0-3]))?$/.test(folder)) throw Error('Unknown MV scene');
-const mod = {
-  tl: await import('./' + folder + '/timeline.js'),
-  draw: (await import('./' + folder + '/anim.js')).drawFrame,
-  audio: folder === 'worldme' ? async () => '' : () => import('./' + folder + '/music.js').then(m => m.renderAudioWav()),
-};
+const mod = await loadFilm(FILM);
 const { tl, draw } = mod;
 const { FPS, FRAMES, W, H } = tl;
 

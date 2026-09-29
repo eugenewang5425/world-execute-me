@@ -30,9 +30,9 @@
 
 - 分镜入口：`README.md`、`FULL-SCRIPT.md`、`review.html`；S12、S23、S24 有独立文件。
 - 用户提供的评论解读：`CREATIVE-NOTES.md`，暂存供后续片段参考。
-- 生成音频特征：`analyse-worldme-v6-audio.py`。
-- 浏览器与逐段检查：`verify-worldme-v6.mjs`；报告 `output/worldme-v6-qa.json`。
+- 生成音频特征：`scripts/archive/v6/analyse-worldme-v6-audio.py`。
+- 浏览器与逐段检查：`scripts/archive/v6/verify-worldme-v6.mjs`；报告 `output/worldme-v6-qa.json`。
 - 渲染：`node render.mjs --film worldme-v6-travel` 或 `--film worldme-v6-emotion`。修改后使用新的 `--frames-dir`，避免误用旧帧。
-- 合并与完整解码：`node finalize-worldme-v6.mjs`。
+- 合并与完整解码：`node scripts/archive/v6/finalize-worldme-v6.mjs`。
 
 歌词仍使用 v4 的局部声学估计时轴，未宣称经过人耳逐词校准。
