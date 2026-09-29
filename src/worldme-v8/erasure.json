@@ -1,0 +1,335 @@
+{
+  "id": "erasure",
+  "start": 123.55,
+  "duration": 14.85,
+  "lines": [
+    {
+      "id": 0,
+      "text": "If I can",
+      "firstWord": 0,
+      "lastWord": 3,
+      "start": 0.01,
+      "end": 0.79
+    },
+    {
+      "id": 1,
+      "text": "If I can erase all the pointless fragments",
+      "firstWord": 3,
+      "lastWord": 11,
+      "start": 0.79,
+      "end": 3.67
+    },
+    {
+      "id": 2,
+      "text": "Then maybe",
+      "firstWord": 11,
+      "lastWord": 13,
+      "start": 3.67,
+      "end": 4.45
+    },
+    {
+      "id": 3,
+      "text": "Then maybe you won't leave me so disheartened",
+      "firstWord": 13,
+      "lastWord": 21,
+      "start": 4.45,
+      "end": 7.81
+    },
+    {
+      "id": 4,
+      "text": "Challenging your god",
+      "firstWord": 21,
+      "lastWord": 24,
+      "start": 7.81,
+      "end": 10.33
+    },
+    {
+      "id": 5,
+      "text": "You have made some illegal arguments",
+      "firstWord": 24,
+      "lastWord": 30,
+      "start": 10.33,
+      "end": 14.85
+    }
+  ],
+  "sourceStart": 123.55,
+  "fps": 60,
+  "bpm": 130.1,
+  "beats": [
+    0.362,
+    0.8232,
+    1.2844,
+    1.7456,
+    2.2067,
+    2.6679,
+    3.1291,
+    3.5903,
+    4.0515,
+    4.5127,
+    4.9738,
+    5.435,
+    5.8962,
+    6.3574,
+    6.8186,
+    7.2798,
+    7.7409,
+    8.2021,
+    8.6633,
+    9.1245,
+    9.5857,
+    10.0469,
+    10.508,
+    10.9692,
+    11.4304,
+    11.8916,
+    12.3528,
+    12.814,
+    13.2751,
+    13.7363,
+    14.1975,
+    14.6587
+  ],
+  "words": [
+    {
+      "word": "If",
+      "ctcStart": 0.09,
+      "ctcEnd": 0.15,
+      "confidence": 0.0001,
+      "time": 0.01,
+      "end": 0.25
+    },
+    {
+      "word": "I",
+      "ctcStart": 0.33,
+      "ctcEnd": 0.39,
+      "confidence": 0.0001,
+      "time": 0.25,
+      "end": 0.43
+    },
+    {
+      "word": "can",
+      "ctcStart": 0.51,
+      "ctcEnd": 0.57,
+      "confidence": 0.7282,
+      "time": 0.43,
+      "end": 0.79
+    },
+    {
+      "word": "If",
+      "ctcStart": 0.87,
+      "ctcEnd": 0.93,
+      "confidence": 0.0,
+      "time": 0.79,
+      "end": 1.21
+    },
+    {
+      "word": "I",
+      "ctcStart": 1.29,
+      "ctcEnd": 1.35,
+      "confidence": 0.0003,
+      "time": 1.21,
+      "end": 1.39
+    },
+    {
+      "word": "can",
+      "ctcStart": 1.47,
+      "ctcEnd": 1.53,
+      "confidence": 0.9119,
+      "time": 1.39,
+      "end": 1.69
+    },
+    {
+      "word": "erase",
+      "ctcStart": 1.77,
+      "ctcEnd": 2.19,
+      "confidence": 0.0709,
+      "time": 1.69,
+      "end": 2.17
+    },
+    {
+      "word": "all",
+      "ctcStart": 2.25,
+      "ctcEnd": 2.31,
+      "confidence": 0.0002,
+      "time": 2.17,
+      "end": 2.35
+    },
+    {
+      "word": "the",
+      "ctcStart": 2.43,
+      "ctcEnd": 2.49,
+      "confidence": 0.6673,
+      "time": 2.35,
+      "end": 2.65
+    },
+    {
+      "word": "pointless",
+      "ctcStart": 2.73,
+      "ctcEnd": 3.03,
+      "confidence": 0.0006,
+      "time": 2.65,
+      "end": 3.07
+    },
+    {
+      "word": "fragments",
+      "ctcStart": 3.15,
+      "ctcEnd": 3.63,
+      "confidence": 0.0698,
+      "time": 3.07,
+      "end": 3.67
+    },
+    {
+      "word": "Then",
+      "ctcStart": 3.75,
+      "ctcEnd": 3.81,
+      "confidence": 0.0,
+      "time": 3.67,
+      "end": 3.97
+    },
+    {
+      "word": "maybe",
+      "ctcStart": 4.05,
+      "ctcEnd": 4.11,
+      "confidence": 0.6254,
+      "time": 3.97,
+      "end": 4.45
+    },
+    {
+      "word": "Then",
+      "ctcStart": 4.53,
+      "ctcEnd": 4.59,
+      "confidence": 0.0001,
+      "time": 4.45,
+      "end": 4.93
+    },
+    {
+      "word": "maybe",
+      "ctcStart": 5.01,
+      "ctcEnd": 5.07,
+      "confidence": 0.7832,
+      "time": 4.93,
+      "end": 5.29
+    },
+    {
+      "word": "you",
+      "ctcStart": 5.37,
+      "ctcEnd": 5.43,
+      "confidence": 0.8678,
+      "time": 5.29,
+      "end": 5.59
+    },
+    {
+      "word": "won't",
+      "ctcStart": 5.67,
+      "ctcEnd": 5.91,
+      "confidence": 0.001,
+      "time": 5.59,
+      "end": 5.89
+    },
+    {
+      "word": "leave",
+      "ctcStart": 5.97,
+      "ctcEnd": 6.03,
+      "confidence": 0.0177,
+      "time": 5.89,
+      "end": 6.07
+    },
+    {
+      "word": "me",
+      "ctcStart": 6.15,
+      "ctcEnd": 6.21,
+      "confidence": 0.3113,
+      "time": 6.07,
+      "end": 6.31
+    },
+    {
+      "word": "so",
+      "ctcStart": 6.39,
+      "ctcEnd": 6.45,
+      "confidence": 0.179,
+      "time": 6.31,
+      "end": 6.49
+    },
+    {
+      "word": "disheartened",
+      "ctcStart": 6.57,
+      "ctcEnd": 7.35,
+      "confidence": 0.0,
+      "time": 6.49,
+      "end": 7.81
+    },
+    {
+      "word": "Challenging",
+      "ctcStart": 7.89,
+      "ctcEnd": 8.49,
+      "confidence": 0.0001,
+      "time": 7.81,
+      "end": 8.65
+    },
+    {
+      "word": "your",
+      "ctcStart": 8.73,
+      "ctcEnd": 8.79,
+      "confidence": 0.8192,
+      "time": 8.65,
+      "end": 9.19
+    },
+    {
+      "word": "god",
+      "ctcStart": 9.27,
+      "ctcEnd": 9.33,
+      "confidence": 0.2607,
+      "time": 9.19,
+      "end": 10.33
+    },
+    {
+      "word": "You",
+      "ctcStart": 10.41,
+      "ctcEnd": 10.47,
+      "confidence": 0.0007,
+      "time": 10.33,
+      "end": 10.69
+    },
+    {
+      "word": "have",
+      "ctcStart": 10.77,
+      "ctcEnd": 10.83,
+      "confidence": 0.2823,
+      "time": 10.69,
+      "end": 11.11
+    },
+    {
+      "word": "made",
+      "ctcStart": 11.19,
+      "ctcEnd": 11.25,
+      "confidence": 0.1853,
+      "time": 11.11,
+      "end": 11.89
+    },
+    {
+      "word": "some",
+      "ctcStart": 11.97,
+      "ctcEnd": 12.03,
+      "confidence": 0.2255,
+      "time": 11.89,
+      "end": 12.97
+    },
+    {
+      "word": "illegal",
+      "ctcStart": 13.05,
+      "ctcEnd": 13.11,
+      "confidence": 0.0004,
+      "time": 12.97,
+      "end": 13.99
+    },
+    {
+      "word": "arguments",
+      "ctcStart": 14.07,
+      "ctcEnd": 14.13,
+      "confidence": 0.0097,
+      "time": 13.99,
+      "end": 14.85
+    }
+  ],
+  "timingNote": "Local SenseVoice CTC, 60 ms resolution, 80 ms emission lead; singing onset estimates, no human listening certification."
+}

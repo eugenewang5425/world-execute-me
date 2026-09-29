@@ -1,0 +1,512 @@
+{
+  "sourceStart": 64.3,
+  "duration": 14.8,
+  "fps": 60,
+  "alignmentResolutionMs": 60,
+  "alignmentNote": "CTC-derived vocal onset estimates; corrected long keywords. Not human listening certified.",
+  "tempoMethod": "HPSS percussive spectral flux grid fit, 128-132 BPM search",
+  "bpm": 130.1,
+  "beats": [
+    0.07,
+    0.5312,
+    0.9924,
+    1.4536,
+    1.9147,
+    2.3759,
+    2.8371,
+    3.2983,
+    3.7595,
+    4.2207,
+    4.6818,
+    5.143,
+    5.6042,
+    6.0654,
+    6.5266,
+    6.9878,
+    7.4489,
+    7.9101,
+    8.3713,
+    8.8325,
+    9.2937,
+    9.7549,
+    10.216,
+    10.6772,
+    11.1384,
+    11.5996,
+    12.0608,
+    12.522,
+    12.9831,
+    13.4443,
+    13.9055,
+    14.3667
+  ],
+  "words": [
+    {
+      "word": "If",
+      "sourceTime": 64.37,
+      "time": 0.07,
+      "ctcTime": 64.45,
+      "confidence": 0.0,
+      "review": "CTC emission minus 80 ms onset lead",
+      "end": 0.37
+    },
+    {
+      "word": "I",
+      "sourceTime": 64.67,
+      "time": 0.37,
+      "ctcTime": 64.75,
+      "confidence": 0.0,
+      "review": "CTC emission minus 80 ms onset lead",
+      "end": 0.61
+    },
+    {
+      "word": "can",
+      "sourceTime": 64.91,
+      "time": 0.61,
+      "ctcTime": 64.99,
+      "confidence": 0.692,
+      "review": "CTC emission minus 80 ms onset lead",
+      "end": 0.97
+    },
+    {
+      "word": "If",
+      "sourceTime": 65.27,
+      "time": 0.97,
+      "ctcTime": 65.35,
+      "confidence": 0.0001,
+      "review": "CTC emission minus 80 ms onset lead",
+      "end": 1.33
+    },
+    {
+      "word": "I",
+      "sourceTime": 65.63,
+      "time": 1.33,
+      "ctcTime": 65.71,
+      "confidence": 0.0001,
+      "review": "CTC emission minus 80 ms onset lead",
+      "end": 1.51
+    },
+    {
+      "word": "can",
+      "sourceTime": 65.81,
+      "time": 1.51,
+      "ctcTime": 65.89,
+      "confidence": 0.6232,
+      "review": "CTC emission minus 80 ms onset lead",
+      "end": 1.87
+    },
+    {
+      "word": "give",
+      "sourceTime": 66.17,
+      "time": 1.87,
+      "ctcTime": 66.25,
+      "confidence": 0.4287,
+      "review": "CTC emission minus 80 ms onset lead",
+      "end": 2.11
+    },
+    {
+      "word": "you",
+      "sourceTime": 66.41,
+      "time": 2.11,
+      "ctcTime": 66.49,
+      "confidence": 0.4984,
+      "review": "CTC emission minus 80 ms onset lead",
+      "end": 2.35
+    },
+    {
+      "word": "all",
+      "sourceTime": 66.65,
+      "time": 2.35,
+      "ctcTime": 66.73,
+      "confidence": 0.2594,
+      "review": "CTC emission minus 80 ms onset lead",
+      "end": 2.53
+    },
+    {
+      "word": "the",
+      "sourceTime": 66.83,
+      "time": 2.53,
+      "ctcTime": 66.91,
+      "confidence": 0.1688,
+      "review": "CTC emission minus 80 ms onset lead",
+      "end": 2.77
+    },
+    {
+      "word": "stimulations",
+      "sourceTime": 67.07,
+      "time": 2.77,
+      "ctcTime": 67.21,
+      "confidence": 0.0151,
+      "review": "keyword onset correction",
+      "end": 3.79
+    },
+    {
+      "word": "Then",
+      "sourceTime": 68.09,
+      "time": 3.79,
+      "ctcTime": 68.17,
+      "confidence": 0.0,
+      "review": "CTC emission minus 80 ms onset lead",
+      "end": 4.15
+    },
+    {
+      "word": "I",
+      "sourceTime": 68.45,
+      "time": 4.15,
+      "ctcTime": 68.53,
+      "confidence": 0.0001,
+      "review": "CTC emission minus 80 ms onset lead",
+      "end": 4.39
+    },
+    {
+      "word": "can",
+      "sourceTime": 68.69,
+      "time": 4.39,
+      "ctcTime": 68.77,
+      "confidence": 0.4147,
+      "review": "CTC emission minus 80 ms onset lead",
+      "end": 4.69
+    },
+    {
+      "word": "Then",
+      "sourceTime": 68.99,
+      "time": 4.69,
+      "ctcTime": 69.07,
+      "confidence": 0.0005,
+      "review": "CTC emission minus 80 ms onset lead",
+      "end": 5.05
+    },
+    {
+      "word": "I",
+      "sourceTime": 69.35,
+      "time": 5.05,
+      "ctcTime": 69.43,
+      "confidence": 0.0001,
+      "review": "CTC emission minus 80 ms onset lead",
+      "end": 5.29
+    },
+    {
+      "word": "can",
+      "sourceTime": 69.59,
+      "time": 5.29,
+      "ctcTime": 69.67,
+      "confidence": 0.4657,
+      "review": "CTC emission minus 80 ms onset lead",
+      "end": 5.53
+    },
+    {
+      "word": "be",
+      "sourceTime": 69.83,
+      "time": 5.53,
+      "ctcTime": 69.91,
+      "confidence": 0.5907,
+      "review": "CTC emission minus 80 ms onset lead",
+      "end": 5.83
+    },
+    {
+      "word": "your",
+      "sourceTime": 70.13,
+      "time": 5.83,
+      "ctcTime": 70.21,
+      "confidence": 0.2403,
+      "review": "CTC emission minus 80 ms onset lead",
+      "end": 6.13
+    },
+    {
+      "word": "only",
+      "sourceTime": 70.43,
+      "time": 6.13,
+      "ctcTime": 70.51,
+      "confidence": 0.0379,
+      "review": "CTC emission minus 80 ms onset lead",
+      "end": 6.44
+    },
+    {
+      "word": "satisfaction",
+      "sourceTime": 70.74,
+      "time": 6.44,
+      "ctcTime": 71.35,
+      "confidence": 0.005,
+      "review": "keyword onset correction",
+      "end": 7.39
+    },
+    {
+      "word": "If",
+      "sourceTime": 71.69,
+      "time": 7.39,
+      "ctcTime": 71.77,
+      "confidence": 0.0,
+      "review": "CTC emission minus 80 ms onset lead",
+      "end": 7.81
+    },
+    {
+      "word": "I",
+      "sourceTime": 72.11,
+      "time": 7.81,
+      "ctcTime": 72.19,
+      "confidence": 0.0002,
+      "review": "CTC emission minus 80 ms onset lead",
+      "end": 8.05
+    },
+    {
+      "word": "can",
+      "sourceTime": 72.35,
+      "time": 8.05,
+      "ctcTime": 72.43,
+      "confidence": 0.8908,
+      "review": "CTC emission minus 80 ms onset lead",
+      "end": 8.35
+    },
+    {
+      "word": "make",
+      "sourceTime": 72.65,
+      "time": 8.35,
+      "ctcTime": 72.73,
+      "confidence": 0.5946,
+      "review": "CTC emission minus 80 ms onset lead",
+      "end": 8.53
+    },
+    {
+      "word": "you",
+      "sourceTime": 72.83,
+      "time": 8.53,
+      "ctcTime": 72.91,
+      "confidence": 0.9239,
+      "review": "CTC emission minus 80 ms onset lead",
+      "end": 8.77
+    },
+    {
+      "word": "happy",
+      "sourceTime": 73.07,
+      "time": 8.77,
+      "ctcTime": 73.15,
+      "confidence": 0.8711,
+      "review": "CTC emission minus 80 ms onset lead",
+      "end": 9.25
+    },
+    {
+      "word": "I",
+      "sourceTime": 73.55,
+      "time": 9.25,
+      "ctcTime": 73.63,
+      "confidence": 0.0004,
+      "review": "CTC emission minus 80 ms onset lead",
+      "end": 9.49
+    },
+    {
+      "word": "will",
+      "sourceTime": 73.79,
+      "time": 9.49,
+      "ctcTime": 73.87,
+      "confidence": 0.0037,
+      "review": "CTC emission minus 80 ms onset lead",
+      "end": 9.73
+    },
+    {
+      "word": "run",
+      "sourceTime": 74.03,
+      "time": 9.73,
+      "ctcTime": 74.11,
+      "confidence": 0.0017,
+      "review": "CTC emission minus 80 ms onset lead",
+      "end": 9.97
+    },
+    {
+      "word": "the",
+      "sourceTime": 74.27,
+      "time": 9.97,
+      "ctcTime": 74.35,
+      "confidence": 0.0025,
+      "review": "CTC emission minus 80 ms onset lead",
+      "end": 10.13
+    },
+    {
+      "word": "execution",
+      "sourceTime": 74.43,
+      "time": 10.13,
+      "ctcTime": 74.65,
+      "confidence": 0.1931,
+      "review": "keyword onset correction",
+      "end": 11.23
+    },
+    {
+      "word": "Though",
+      "sourceTime": 75.53,
+      "time": 11.23,
+      "ctcTime": 75.61,
+      "confidence": 0.0,
+      "review": "CTC emission minus 80 ms onset lead",
+      "end": 11.53
+    },
+    {
+      "word": "we",
+      "sourceTime": 75.83,
+      "time": 11.53,
+      "ctcTime": 75.91,
+      "confidence": 0.561,
+      "review": "CTC emission minus 80 ms onset lead",
+      "end": 11.77
+    },
+    {
+      "word": "are",
+      "sourceTime": 76.07,
+      "time": 11.77,
+      "ctcTime": 76.15,
+      "confidence": 0.6356,
+      "review": "CTC emission minus 80 ms onset lead",
+      "end": 12.07
+    },
+    {
+      "word": "trapped",
+      "sourceTime": 76.37,
+      "time": 12.07,
+      "ctcTime": 76.45,
+      "confidence": 0.2016,
+      "review": "CTC emission minus 80 ms onset lead",
+      "end": 12.49
+    },
+    {
+      "word": "In",
+      "sourceTime": 76.79,
+      "time": 12.49,
+      "ctcTime": 76.87,
+      "confidence": 0.0,
+      "review": "CTC emission minus 80 ms onset lead",
+      "end": 12.67
+    },
+    {
+      "word": "this",
+      "sourceTime": 76.97,
+      "time": 12.67,
+      "ctcTime": 77.05,
+      "confidence": 0.2831,
+      "review": "CTC emission minus 80 ms onset lead",
+      "end": 12.97
+    },
+    {
+      "word": "strange",
+      "sourceTime": 77.27,
+      "time": 12.97,
+      "ctcTime": 77.35,
+      "confidence": 0.1806,
+      "review": "CTC emission minus 80 ms onset lead",
+      "end": 13.45
+    },
+    {
+      "word": "strange",
+      "sourceTime": 77.75,
+      "time": 13.45,
+      "ctcTime": 77.83,
+      "confidence": 0.1957,
+      "review": "CTC emission minus 80 ms onset lead",
+      "end": 13.9
+    },
+    {
+      "word": "simulation",
+      "sourceTime": 78.2,
+      "time": 13.9,
+      "ctcTime": 78.31,
+      "confidence": 0.3181,
+      "review": "keyword onset correction",
+      "end": 14.8
+    }
+  ],
+  "lines": [
+    {
+      "id": "if_a",
+      "start": 0.07,
+      "end": 0.97,
+      "firstWord": 0,
+      "lastWord": 3,
+      "text": "If I can"
+    },
+    {
+      "id": "give",
+      "start": 0.97,
+      "end": 2.77,
+      "firstWord": 3,
+      "lastWord": 10,
+      "text": "If I can give you all the"
+    },
+    {
+      "id": "stimulations",
+      "start": 2.77,
+      "end": 3.79,
+      "firstWord": 10,
+      "lastWord": 11,
+      "text": "stimulations"
+    },
+    {
+      "id": "then_a",
+      "start": 3.79,
+      "end": 4.69,
+      "firstWord": 11,
+      "lastWord": 14,
+      "text": "Then I can"
+    },
+    {
+      "id": "only",
+      "start": 4.69,
+      "end": 6.44,
+      "firstWord": 14,
+      "lastWord": 20,
+      "text": "Then I can be your only"
+    },
+    {
+      "id": "satisfaction",
+      "start": 6.44,
+      "end": 7.39,
+      "firstWord": 20,
+      "lastWord": 21,
+      "text": "satisfaction"
+    },
+    {
+      "id": "happy",
+      "start": 7.39,
+      "end": 9.25,
+      "firstWord": 21,
+      "lastWord": 27,
+      "text": "If I can make you happy"
+    },
+    {
+      "id": "run",
+      "start": 9.25,
+      "end": 10.13,
+      "firstWord": 27,
+      "lastWord": 31,
+      "text": "I will run the"
+    },
+    {
+      "id": "execution",
+      "start": 10.13,
+      "end": 11.23,
+      "firstWord": 31,
+      "lastWord": 32,
+      "text": "execution"
+    },
+    {
+      "id": "trapped",
+      "start": 11.23,
+      "end": 12.49,
+      "firstWord": 32,
+      "lastWord": 36,
+      "text": "Though we are trapped"
+    },
+    {
+      "id": "strange",
+      "start": 12.49,
+      "end": 13.9,
+      "firstWord": 36,
+      "lastWord": 40,
+      "text": "In this strange strange"
+    },
+    {
+      "id": "simulation",
+      "start": 13.9,
+      "end": 14.8,
+      "firstWord": 40,
+      "lastWord": 41,
+      "text": "simulation"
+    }
+  ]
+}

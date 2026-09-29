@@ -1,0 +1,2078 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>world.execute(me); 创作研究室</title>
+<style>
+:root{color-scheme:dark;--bg:#111318;--panel:#191d24;--ink:#e4e6eb;--muted:#9da7b5;--line:#303640;--gold:#efca83;--cyan:#98ccd5}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.85 "Microsoft YaHei",system-ui,sans-serif}button,input,select,textarea{font:inherit}button,a,summary{cursor:pointer}a{color:var(--cyan);text-underline-offset:4px}aside{position:fixed;inset:0 auto 0 0;width:278px;background:#16191f;border-right:1px solid var(--line);padding:26px 19px;overflow:auto}.brand{font:15px/1.4 Consolas,monospace;color:var(--gold);letter-spacing:.4px;margin:0 7px 5px}.subtitle{color:var(--muted);font-size:12px;margin:0 7px 22px}#query{width:100%;border:1px solid #454d59;border-radius:8px;background:#0e1116;color:var(--ink);padding:10px 12px;margin-bottom:18px}.chapter{display:flex;text-align:left;gap:12px;align-items:center;width:100%;border:0;border-radius:7px;background:none;color:#afb7c5;padding:10px 8px;margin:3px 0;font-size:13px}.chapter b{font:12px Consolas;color:#777f90}.chapter.active{background:#2a2930;color:var(--gold)}.chapter:hover{background:#252b35}#toc{border-top:1px solid var(--line);margin:20px 4px;padding-top:16px}#toc button{display:block;width:100%;text-align:left;border:0;background:none;color:#8d9aab;font-size:11px;line-height:1.6;padding:5px 0}#toc button:hover{color:#fff}main{margin-left:278px;max-width:1510px;padding:34px 58px 100px}.top{display:flex;justify-content:space-between;align-items:center;gap:15px;color:var(--muted);font-size:12px}.tools{display:flex;gap:9px}.tools button{background:#20262f;border:1px solid #394351;border-radius:6px;color:#c8d0dc;font-size:12px;padding:7px 10px}.stats{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line);border-radius:10px;margin:23px 0 32px;overflow:hidden}.stat{background:#191c23;padding:14px 22px;border-right:1px solid var(--line)}.stat:last-child{border:0}.stat strong{font:30px Consolas;color:var(--gold);display:block}.stat span{color:var(--muted);font-size:12px}article{max-width:1100px}article h1{font-size:31px;font-weight:550;line-height:1.45;margin:0 0 22px;color:#f2ede2;letter-spacing:-.5px}article h2{font-size:22px;line-height:1.5;margin:46px 0 18px;padding-top:25px;border-top:1px solid var(--line);scroll-margin-top:25px;color:#ecd6ac}article h3{font-size:17px;line-height:1.6;margin:29px 0 12px;color:#bedce0}article p{margin:13px 0;color:#cbd0d9}article li{margin:9px 0;color:#cbd0d9}article strong{color:#f1e8d7;font-weight:600}article blockquote{border-left:3px solid var(--gold);padding:3px 22px;margin:25px 0;background:#201f25}.tablewrap{overflow-x:auto;margin:20px 0;border:1px solid var(--line);border-radius:8px}table{border-collapse:collapse;width:100%;min-width:580px;font-size:13px;line-height:1.75}th,td{text-align:left;vertical-align:top;padding:12px 14px;border-bottom:1px solid #303640;border-right:1px solid #272d36}th{background:#232a33;color:#e5d3af;font-weight:500}td{color:#bfc8d4}tr:last-child td{border-bottom:0}pre{background:#0b0e13;border:1px solid #303945;border-radius:8px;padding:22px;overflow-x:auto;line-height:1.65;font-size:13px}code{font-family:Consolas,"Microsoft YaHei",monospace;color:#b2d4d7}p code,li code,td code{background:#202832;padding:2px 4px;border-radius:4px}#results{margin-bottom:25px}#results button{display:block;width:100%;text-align:left;background:#1e252e;border:1px solid #36404e;color:#d9e3ec;padding:14px 17px;margin:8px 0;border-radius:7px}#results small{display:block;color:#8e9eb2;margin-top:7px;line-height:1.65}.resultcount{color:#d5be8f;font-size:13px}.notebox{background:#172128;border:1px solid #2c414b;border-radius:7px;margin:0 0 20px;padding:10px 15px}.notebox summary{font-size:12px;color:#90bcc9}.notegrid{display:grid;grid-template-columns:140px 1fr;gap:15px;margin:12px 0}.notegrid label{font-size:12px;color:#a7b5c5}.notegrid select,.notegrid textarea{display:block;width:100%;margin-top:5px;background:#101820;color:#e0e9f3;border:1px solid #3d5362;border-radius:5px;padding:8px;font-size:12px}.foot{color:#7e899b;border-top:1px solid #303640;font-size:12px;margin-top:45px;padding-top:16px}.toast{position:fixed;bottom:22px;right:24px;background:#32404b;color:#dfedf5;padding:10px 18px;border-radius:8px;font-size:12px;display:none}body.printAll aside,body.printAll .top,body.printAll .stats,body.printAll #results{display:none}body.printAll main{margin:0;padding:20px}body.printAll article{display:block!important}body.printAll .notebox{display:none}@media(max-width:950px){aside{position:static;width:auto;padding:20px;border-right:0}aside nav{display:grid;grid-template-columns:1fr 1fr}#toc{display:none}.subtitle{margin-bottom:10px}main{margin:0;padding:24px 22px 70px}.stats{margin-top:18px}.stat{padding:10px}.top{align-items:flex-start;flex-direction:column}article h1{font-size:25px}.notegrid{grid-template-columns:1fr}}@media print{body{background:white;color:black}article p,article li,td,code{color:#222}article h1,article h2,article h3,article strong{color:#111}article{break-before:page}pre,th,article blockquote{background:#f2f2f2}.foot,.toast{display:none}}
+</style>
+<aside><div class="brand">world.execute(me);</div><div class="subtitle">创作研究与制作方法库 / 2026.09.29</div><input id="query" type="search" placeholder="搜索：过拟合、焦点、S13…" aria-label="全文搜索"><nav><button class="chapter active" data-chapter="0"><b>00</b>阅读入口</button><button class="chapter " data-chapter="1"><b>01</b>制作方法与复盘</button><button class="chapter " data-chapter="2"><b>02</b>36 张效果卡</button><button class="chapter " data-chapter="3"><b>03</b>歌曲深读</button><button class="chapter " data-chapter="4"><b>04</b>38 段 · 114 套方案</button><button class="chapter " data-chapter="5"><b>05</b>生理与训练机制</button><button class="chapter " data-chapter="6"><b>06</b>三条整曲路线</button><button class="chapter " data-chapter="7"><b>07</b>模板与来源</button></nav><div id="toc"></div></aside>
+<main><div class="top"><span>研究稿 1 · 源文档可编辑 · 所有新方案均待试拍</span><div class="tools"><button id="exportNotes">导出选案笔记</button><button id="print">打印全册</button></div></div><div class="stats"><div class="stat"><strong>36</strong><span>分类效果卡</span></div><div class="stat"><strong>38</strong><span>全曲分段</span></div><div class="stat"><strong>114</strong><span>不同表达候选</span></div><div class="stat"><strong>3</strong><span>整曲叙事路线</span></div></div><div id="results" hidden></div><article id="chapter-0" data-file="README.md" ><h1 id="d0-worldexecuteme">world.execute(me); 创作研究与制作方法库</h1>
+<p>版本：2026-09-29 / 研究稿 1。用途：支持下一轮自主创作、分段选案与制作复盘。</p>
+<p>这次先做解读和方案，不改写已导出的视频。文中的“方案”“建议参数”“镜头”均为待试拍设计；V8、V9 已实现的效果另行标明。阅读顺序是：制作方法 → 效果语言 → 歌曲解读 → 分段备选 → 专项机制 → 全曲组织。最后一部分的呼应建立在前面的解读上，不预先强迫每句歌词服务于一个现成概念。</p>
+<h2 id="d0-_1">文档地图</h2>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>文档</th>
+<th>解决的问题</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="#chapter-1" data-open-doc="1">01 制作方法与复盘</a></td>
+<td>从文本、音频、剧本、分镜到运镜、渲染和验收，怎样形成闭环</td>
+</tr>
+<tr>
+<td><a href="#chapter-2" data-open-doc="2">02 特效分类与使用卡</a></td>
+<td>36 张效果卡：机制、情绪用途、参数、镜头、误读与实现入口</td>
+</tr>
+<tr>
+<td><a href="#chapter-3" data-open-doc="3">03 歌曲深读</a></td>
+<td>条件式给予、亲密、依赖、权力、知识与经验、运行与处决；证据和创作解释分开</td>
+</tr>
+<tr>
+<td><a href="#chapter-4" data-open-doc="4">04 全曲逐段备选</a></td>
+<td>沿用 S00–S37，38 段各 3 套不同表达，并细分语义密集段落</td>
+</tr>
+<tr>
+<td><a href="#chapter-5" data-open-doc="5">05 生理刺激与模型训练</a></td>
+<td>电信号如何成为亲密的视觉语言；过拟合、分布变化、梯度爆炸怎样真正区分</td>
+</tr>
+<tr>
+<td><a href="#chapter-6" data-open-doc="6">06 前后呼应与整曲路线</a></td>
+<td>三套可选整曲路线、母题变义、颜色与镜头弧线、转场接口</td>
+</tr>
+<tr>
+<td><a href="#chapter-7" data-open-doc="7">07 模板、来源与下一轮实验</a></td>
+<td>可复制的写作模板、取舍标准、样片实验与事实来源</td>
+</tr>
+</tbody>
+</table></div>
+<p>另有同目录 <code>index.html</code>，提供离线全文阅读、章节导航、关键词查找。逐段展开“记录选择与微调”可保存 A/B/C 选择和备注，再用右上角导出 JSON。笔记保存在当前浏览器本地，换浏览器不会自动同步；不自动修改导演稿。Markdown 是可编辑母稿，HTML 由 <code>build-atlas.py</code> 生成。</p>
+<h2 id="d0-_2">这轮最重要的创作判断</h2>
+<ol>
+<li><strong>“给予”需要代价或状态改变。</strong> 不只画一个物体向另一个发光；要看见来源减少、对方获得了行动能力，或两者关系改变。</li>
+<li><strong>身体隐喻和程序隐喻可以共同表达亲密。</strong> 电路、膜、电位、反馈和等待有共同结构，但不能把生理反应直接等同于爱、同意或承诺。</li>
+<li><strong>系统可能努力得越来越精确，却越来越不能面对真实的对方。</strong> 过拟合适合表现这一矛盾；梯度爆炸表现更新过程失控，两者不是同一件事。</li>
+<li><strong>知识成功与关系失败可以同时成立。</strong> 最后会解题、会建模、会画出爱的轮廓，也没有因此获得对方的回应。这比“机器笨所以失败”更有余味。</li>
+<li><strong>“我”和“你”的能动性不能被效果吞掉。</strong> 谁发出、谁接受、谁能撤回、谁离开、谁还困在里面，每段都要能从画面判断。</li>
+<li><strong>参考要经过审查。</strong> V9 的空间关系比 V8 清楚，不代表 V9 的质感、节奏和解读已定稿；同样，参考的强视觉也不能代替叙事成立。</li>
+</ol>
+<h2 id="d0-_3">当前素材与证据入口</h2>
+<ul>
+<li>全曲已实现版本：<a href="../worldme-v8/FULL-SCRIPT.md">V8 导演稿</a>、<a href="../worldme-v8/review.html">V8 审阅页</a>。</li>
+<li>学习修订：<a href="../worldme-v9/AUDIT.md">V9 审查</a>、<a href="../worldme-v9/review.html">V9 对照页</a>、<a href="../worldme-v9/DELIVERY.md">V9 验证记录</a>。</li>
+<li>本地时轴：<code>src/worldme-v8/full.json</code>；216.9 秒，自动对齐，不等于逐字听校。本文时间是定位范围，不是最终剪辑锁定点。</li>
+<li>用户已经参与打磨的螺旋年代、目录记忆、双源干涉、离开段配色仍作为设计资产。备选方案是供比较，不默默覆盖这些决定。</li>
+</ul>
+<h2 id="d0-_4">如何使用</h2>
+<p>先给每段选择“要让观众理解什么”，再选 A/B/C。不要因为某个特效酷，就让歌词迁就它。首次可以只选 6 个关键段：S07、S13、S24、S28、S32、S35；它们决定给予、亲密、失联、失控、学习与受困是否成立。其余段落再沿这些决定发展。</p>
+<p>每段记录选择理由、淘汰理由和一次反对意见。三套方案的存在不意味着要把三套同时塞进一段。下一轮仍可推翻全部备选，但必须说清楚新方案在哪个关系或情绪上更准确。</p>
+<h2 id="d0-_5">编辑、构建与检查</h2>
+<p>修改 Markdown 后重新生成阅读页。构建需要 Python 和 <code>requirements-atlas.txt</code> 中的 Markdown 库；验证使用项目已有的 Node、Puppeteer 与本机 Chrome。</p>
+<pre><code class="language-powershell">python docs/worldme-creative-atlas/build-atlas.py
+node docs/worldme-creative-atlas/verify-atlas.mjs
+</code></pre>
+<p>如 Chrome 不在默认安装位置，可通过 <code>ATLAS_CHROME</code> 指定完整路径。验证启动独立临时浏览器，不读取个人浏览器的选案笔记。检查结果见 <a href="VALIDATION.md">阅读页验收</a>，项目版本管理规则见 <a href="../VERSION-CONTROL.md">本地版本管理</a>。</p></article><article id="chapter-1" data-file="01-production.md" hidden><h1 id="d1-01">01 从文本到成片：制作方法与真实复盘</h1>
+<h2 id="d1-1">1. 先定义观众需要经历什么</h2>
+<p>MV 的剧本不是歌词翻译，也不是依次列出能做的特效。它描述观众在不同时间知道什么、相信什么，以及何时重新理解之前看见的东西。</p>
+<p>本片的工作问题可以写成：一个擅长把关系转化为操作的主体，能否通过不断调整自己，保证另一个主体留下？这个问题允许温柔、欲望、幽默、恐惧、控制欲同时出现，不要求第一帧就宣告悲剧。</p>
+<p>每个段落先填四句话：</p>
+<ul>
+<li>入段时，观众以为……</li>
+<li>这一段真正发生的是……</li>
+<li>出段时，一个关系发生了……变化。</li>
+<li>暂时不要让观众知道的是……</li>
+</ul>
+<p>例如“给予维度”：入段是一组缺乏组织的点；过程是同一套自由度被转移；出段 you 能在立体空间行动，而 me 退化成线。暂时不解释这是否值得。此时画面有故事，即使观众不懂线性代数也能看懂获得与失去。</p>
+<h2 id="d1-2">2. 文本分析的七层表</h2>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>层次</th>
+<th>问题</th>
+<th>本片例子</th>
+<th>常见误区</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>指称</td>
+<td>名词指向谁或什么</td>
+<td>me、you、world 是不同角色</td>
+<td>把所有球都画成同一种粒子团</td>
+</tr>
+<tr>
+<td>动作</td>
+<td>谁对谁做了什么</td>
+<td>给予、切换、搜索、删除、逃离</td>
+<td>名词出现了，动作却没发生</td>
+</tr>
+<tr>
+<td>语法</td>
+<td>条件、承诺、转折、重复如何组织关系</td>
+<td>条件式交换、反复确认、结尾让步</td>
+<td>只给名词配图，忽略转折</td>
+</tr>
+<tr>
+<td>感官</td>
+<td>身体会怎样感受</td>
+<td>接近、晕眩、振动、触碰、失重</td>
+<td>每种感受都用抖动</td>
+</tr>
+<tr>
+<td>权力</td>
+<td>谁能发起、拒绝、撤回、退出</td>
+<td>退出权限逐渐不对称</td>
+<td>自动把 you 画成施害者</td>
+</tr>
+<tr>
+<td>认知</td>
+<td>角色知道什么、误认什么</td>
+<td>会算答案，却不知道对方是否愿意留下</td>
+<td>只让模型报错来表达失败</td>
+</tr>
+<tr>
+<td>形式</td>
+<td>声音如何改变同一句话</td>
+<td>重复词逐次加压，电音改变身体感</td>
+<td>每次重复都复制同一镜头</td>
+</tr>
+</tbody>
+</table></div>
+<p>填表时分三栏：歌词可支持的判断、代码/影像补充、我们的创作延伸。例如“过拟合”是这版的创作机制，不是歌词明确声明使用了某种神经网络。创作可以大胆，来源说明必须准确。</p>
+<h2 id="d1-3-bpm">3. 声音先行，但不能只有 BPM</h2>
+<p>现有数据以约 130.1 BPM 为基础，四分音符约 0.461 秒、八分音符约 0.231 秒、十六分音符约 0.115 秒；这些只作网格起点。器乐网格有延伸估计，不能当作每个重音都已校准。</p>
+<p>给每段建立四条独立轨：</p>
+<ol>
+<li><strong>语义轨</strong>：关键词何时开始、何时被唱完整、转折从哪里发生。</li>
+<li><strong>节奏轨</strong>：强拍、弱拍、切分、填充、突然留白。</li>
+<li><strong>音色轨</strong>：电音毛刺、延音、气息、低频撞击、上行层次。</li>
+<li><strong>结构轨</strong>：新句开始、重复升级、短高潮、大段结束。</li>
+</ol>
+<p>视觉不必全部跟强拍。可以在词前预备，在元音处完成形变，在鼓点处切镜，在尾音里保留结果。一个动作如果需要 0.7 秒展开，就让预备发生在前一拍，不能在词出现后才仓促启动。</p>
+<h3 id="d1-_1">实际对齐步骤</h3>
+<ul>
+<li>先核对所用音轨版本、起点、采样率和总时长。不能把不同 MV 的绝对秒数直接混用。</li>
+<li>在词级自动对齐上标“已听校 / 未听校 / 不确定”。目前 60 ms 模型格、80 ms 视觉提前是已有设置，不是全曲通用真值。</li>
+<li>每个重点动作记录 onset、apex、release 三个时刻。光标按唱词流出；形变峰值不必与第一个字母同一帧。</li>
+<li>把重复电音的瞬态单独标出来，避免用平均响度驱动所有闪动。</li>
+<li>听声音看灰模；再静音看动作；再合起来。前者检验节奏，后者检验语义。</li>
+</ul>
+<p><strong>不采用“每一拍都必须切镜”的硬规则。</strong> 快歌也需要稳定参照和短暂停留。密度可以通过同一镜头内的状态变化增加；切镜只是其中一种工具。</p>
+<h2 id="d1-4">4. 剧本、分镜、动效规格各自负责什么</h2>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>文档</th>
+<th>必须回答</th>
+<th>不应替代它的东西</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>文本解读</td>
+<td>这段有哪些可成立的含义、歧义和情感</td>
+<td>技术名词列表</td>
+</tr>
+<tr>
+<td>叙事剧本</td>
+<td>角色做什么、关系如何改变、观众获得什么信息</td>
+<td>镜头参数</td>
+</tr>
+<tr>
+<td>分镜</td>
+<td>每一构图里谁在哪里、先看谁、如何接下一镜</td>
+<td>“震撼、电影感”形容词</td>
+</tr>
+<tr>
+<td>动态预演</td>
+<td>运动和音乐是否连贯、何时快何时停</td>
+<td>只有漂亮静帧</td>
+</tr>
+<tr>
+<td>特效规格</td>
+<td>状态变量如何驱动画面、哪些量保持不变</td>
+<td>任意随机数与预设</td>
+</tr>
+<tr>
+<td>渲染清单</td>
+<td>版本、时间段、分辨率、设备、缓存、输出</td>
+<td>“已经写好代码”</td>
+</tr>
+<tr>
+<td>验收记录</td>
+<td>意图与实际一致到什么程度、哪里仍失败</td>
+<td>解码成功或测试通过一句话</td>
+</tr>
+</tbody>
+</table></div>
+<p>每层都可以回改上一层，但不要跳过上一层。某个空间关系无法画清，应修改分镜或解读，不是继续加粒子掩盖。</p>
+<h2 id="d1-5">5. 一张可执行分镜至少包含十二项</h2>
+<p>段号与时间、语义动词、主体及身份、入场状态、出场状态、第一视觉焦点、前中后景、运动方向、镜头轨迹、音乐触发、转场接点、误读风险。</p>
+<p>例如受困镜头：</p>
+<ul>
+<li>主体 me 是冷白带缺口核心；you 是暖黄双点，颜色失效时仍能靠形态区分。</li>
+<li>爱心为唯一闭合边界。入口打开，you 通过，入口关闭，me 接触后回弹。</li>
+<li>先整体建立边界，再近景观察接触，最后回到整体确认内外。</li>
+<li>不在接触前后插入陌生人脸，不在心形内部另放一个解释不清的小盒子。</li>
+<li>验收看核心半径与边界距离，而不是只检查标签写着 inside。</li>
+</ul>
+<h2 id="d1-6">6. 镜头不是特效之后的装饰</h2>
+<h3 id="d1-_2">推镜与变焦</h3>
+<p>推镜改变透视、遮挡和视差，能把“看一个对象”变为“进入它的内部”。变焦主要改变画幅内尺寸，不会自动建立新的空间信息。年代穿越需要真实前进与近处物体掠过；把同一张隧道图放大只会像 UI 缩放。</p>
+<h3 id="d1-_3">绕行</h3>
+<p>绕行用来揭示边界厚度、连接关系、两个主体的距离，或背后藏着的结构。若绕了一整圈没有任何新信息，这一圈很可能只是闲逛。给相机设置观察任务：“证明门与内部相通”“看见两条波从不同来源抵达”。</p>
+<h3 id="d1-_4">升降与俯仰</h3>
+<p>俯视读平面距离、传播路径和阵列；低视角读波高、包围和压迫。双源干涉先俯视再降平视的价值在于同一物理事件变得可读，不在于相机动作复杂。</p>
+<h3 id="d1-_5">滚转</h3>
+<p>滚转改变观众的身体方向感，适合失衡、失控、权力翻转。它不应成为全片默认。标注角度与复位时刻；普通歌词保持稳定参考，除非本段明确让整个阅读空间失去秩序。</p>
+<h3 id="d1-_6">焦点交接</h3>
+<p>明确 A 是什么、B 是什么、为什么注意力从 A 移到 B。焦点变化必须让新内容出现，不能只是把已经重要的文字变糊。先尝试亮度、运动、遮挡、大小的交接；确有纵深再用景深。模型记忆穿层可在 0.2–0.4 秒内交接，后续恢复清楚。范围是样片起点，不能当作固定答案。</p>
+<h3 id="d1-_7">持续大场景的内部节奏</h3>
+<p>8–15 秒空间段可分为“建立坐标—跟随事件—揭露后果—重新定位”四步。相机只在事件改变时改变任务。例如训练失控：远处看损失地形；贴近看更新箭头；被一次越界更新带离稳定盆地；最后拉远看整个模型扭曲。全段还是同一个空间，而非四个无关素材。</p>
+<h2 id="d1-7">7. 空间关系先做灰模验收</h2>
+<p>用两个圆和一个边界就能检查六类关系：包含、接触、传递、连接、先后、可达。只有这些成立才添加材质、辉光和背景。</p>
+<ul>
+<li>包含：对象完整体积在内部；投影看似在内不代表三维真的在内。</li>
+<li>接触：接触点正确、表面法线合理、运动有停止或反作用；不能用穿模代替撞击。</li>
+<li>传递：来源、在途、接收三阶段可追踪；若表达消耗，总量应有相应变化。</li>
+<li>连接：连线连接的是真正的端口；对象移动后不能只把线画在旧位置。</li>
+<li>可达：角色有门却不出去，需要给出原因；是实体阻挡、权限不同，还是回忆吸引，应选清楚。</li>
+<li>先后：刺激先发生，响应在延迟后发生；删除数据不应该在命令发出前已经完成。</li>
+</ul>
+<h2 id="d1-8">8. 粒子、文字、代码各有阅读任务</h2>
+<p>粒子适合表达许多个体构成的整体、传输、解体和连续场。字符粒子多一层“数据材料”的含义，同时也增加阅读负担。不要把所有点换成字母就认为语义更深。</p>
+<p>文字分三层：歌词是主阅读轨；少量操作代码解释状态；背景索引是纹理。三者不能都要求观众读。每个镜头最多让一个层级承担长文本阅读。真正的细节应支持暂停回看，而不是使正常播放必须暂停。</p>
+<p>PowerShell 是外部操作界面；画面中的 Java 风格标题可以作为字符串、文件内容或被调用对象显示。不要在 <code>PS&gt;</code> 后把一段未经说明的 Java 当作原生 PowerShell 执行。<code>await you</code> 可保留为角色化日志，若要可执行外观则使用自定义 <code>Wait-Reply -Peer you</code>，在制作说明里标明自定义命令。</p>
+<p>代码只保留有结果的字段。显示学习率就要看见步长变了；显示权限就要看见门的可通过性变了；显示 null 就要区分没有回应、空值、对象不存在三种状态。</p>
+<h2 id="d1-9">9. 色彩必须带着记忆</h2>
+<p>全片可以丰富，但每一镜仍需主色。前奏冷白和灰蓝建立未分化状态；亲密进展时新增暖黄、珊瑚与其他颜色；失联抽掉快乐的色彩，恐惧、悲伤与愤怒更突出。成熟的变化是“同一颜色的含义改变”，例如温暖的金色后来成为离去者留下的过曝残像。</p>
+<p>角色身份不要只靠颜色：整体反色后颜色会改变，形态、节律、缺口方向或标记仍应保持。字幕也必须参与反色的对比度设计。辉光是亮核周围的扩散，不能把整个字描成一团雾。</p>
+<h2 id="d1-10">10. 转场是一份交接协议</h2>
+<p>写下前镜出口与后镜入口至少一个共享量：位置、切线、速度、形状、深度、颜色或声音。不必全部一致，但要知道什么被继承。</p>
+<p>螺旋转隧道的正确思路是同一条曲线从平面逐渐获得轴向深度，沿参数化曲线继续移动。两套隧道交叉淡入很容易在中间同时可见，变成两个不相关对象。若必须换模型，使用相同标记点、匹配轮廓与相机，并安排遮挡完成拓扑交接。</p>
+<p>焦点转场也要有共享对象：选中的目录行变成穿入的文件平面；文件的一处记忆点再变成下一镜的波源。不能只靠一屏模糊跳到新世界。</p>
+<h2 id="d1-11">11. 技术实现与设备经验</h2>
+<p>采用确定性状态：<code>frame → songTime → sceneState → geometry → camera → composite</code>。不要让渲染结果依赖浏览器实际跑了多久。随机数使用稳定种子；从任意帧开始渲染应得到同一个状态。</p>
+<p>把空间实体、镜头、字幕和后期分层。普通字幕用屏幕空间；需要空间关系的终端用 billboard 朝向镜头；确实作为建筑墙面的文本才接受透视。</p>
+<p>当前管线已核实 RTX 5070 Laptop GPU 用于 WebGL/D3D11、NVENC 用于编码。Canvas 字体、状态求值、数据转存仍可能由 CPU 完成。显卡占用低不自动等于使用核显；应查实际 renderer 和编码器。增加 worker 也不一定加速，可能增加显存、同步与拷贝压力。</p>
+<p>每次视觉修改换新帧目录，防止断点续渲混入旧 PNG。输出保留影片名、源码版本/摘要、音轨摘要、帧数、fps、分辨率和 GPU 字符串。多视图复用同一个 WebGL 画布时，出现过局部合成缺失；V9 使用显式读回缓解。这个经验是针对现有管线的修复记录，不宣称所有浏览器都需要同一做法。</p>
+<h2 id="d1-12">12. 六道验收，各自不能互相替代</h2>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>验收</th>
+<th>要做什么</th>
+<th>通过只能说明什么</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>语义</td>
+<td>静音、隐藏解释性标签，看动作</td>
+<td>关系基本可读</td>
+</tr>
+<tr>
+<td>音乐</td>
+<td>带声连续观看，不只看关键词截图</td>
+<td>这次观看中的节奏组织成立</td>
+</tr>
+<tr>
+<td>空间</td>
+<td>检查包含、接触、方向、身份</td>
+<td>对象关系没有明显矛盾</td>
+</tr>
+<tr>
+<td>画面</td>
+<td>全尺寸关键帧、缩略图、过渡逐帧</td>
+<td>抽查处可读、无明显重叠</td>
+</tr>
+<tr>
+<td>技术</td>
+<td>解码、时长、帧数、音轨、错误日志</td>
+<td>文件完整且可播放</td>
+</tr>
+<tr>
+<td>整体</td>
+<td>连看前后段，检查母题、色调、疲劳</td>
+<td>全曲组织没有被局部炫技破坏</td>
+</tr>
+</tbody>
+</table></div>
+<p>做关键帧接触表时必须覆盖每个状态阶段，而不是机械每隔一秒抓一张就结束。一秒间隔可能漏掉 0.2 秒穿模；高风险转场要按源帧展开。</p>
+<h2 id="d1-13">13. 这次项目的失败如何变成方法</h2>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>已发生的问题</th>
+<th>原因</th>
+<th>下一次的前置检查</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>终端平、长时间不变</td>
+<td>把歌词当标签，没写状态变化</td>
+<td>每小段写入场/出场差异</td>
+</tr>
+<tr>
+<td>动效与歌词不同步</td>
+<td>只按均匀节拍驱动</td>
+<td>给词、鼓点、音色分别建轨</td>
+</tr>
+<tr>
+<td>年代只是静态数字</td>
+<td>标签命名替代了穿越</td>
+<td>年代连续变化，速度与视差共同加速</td>
+</tr>
+<tr>
+<td>目录和记忆长得一样</td>
+<td>没有内容层级</td>
+<td>目录树、索引表、字段记录使用不同语法</td>
+</tr>
+<tr>
+<td>波太低频或单源太大</td>
+<td>没把模型关系当设计约束</td>
+<td>先双源灰模，检查传播、相长与相消</td>
+</tr>
+<tr>
+<td>景深几乎全糊</td>
+<td>用模糊替代构图</td>
+<td>先全清晰成立，再局部短拉焦</td>
+</tr>
+<tr>
+<td>受困时心比笼子大</td>
+<td>隐喻有两套边界</td>
+<td>每镜只能有一个明确主约束，或解释多层关系</td>
+</tr>
+<tr>
+<td>学习只加 epoch</td>
+<td>数字变化没有可见对象变化</td>
+<td>数据、参数、预测、误差必须相互对应</td>
+</tr>
+<tr>
+<td>连续执行随机换六种形状</td>
+<td>镜头多但没有事件积累</td>
+<td>选择一种能保留历史的增长机制</td>
+</tr>
+<tr>
+<td>合成能解码但画面缺层</td>
+<td>技术检查范围太窄</td>
+<td>检查实际编码帧及关键区域，不能只看源画布</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>判断一个效果是否值得保留：去掉它以后，观众少理解了一件什么事，或少经历了一种什么感受？</strong> 如果答不出来，它可能只是昂贵的噪声。</p></article><article id="chapter-2" data-file="02-effects.md" hidden><h1 id="d2-02-36">02 特效分类：36 张可复用的表达卡</h1>
+<p>分类依据是效果承担的表达任务，而不是软件菜单。状态标记：<strong>已用</strong>＝本项目已有实现，但不保证无需修改；<strong>学到</strong>＝参考中观察到、尚未完整提炼实现；<strong>待试</strong>＝本次新方案。所有数值建议都是样片起点，不是通用审美标准。</p>
+<p>选效果前先选动词：给予、接触、承托、趋近、进入、等待、拒绝、学习、失控、离开。然后选机制，最后才选材质。</p>
+<h2 id="d2-a">A. 终端、字符与阅读层次</h2>
+<h3 id="d2-t01">T01 唱词流式输出与光标｜已用</h3>
+<p><strong>表达</strong>：主体正在说话，而不是屏幕在显示一张字幕。<strong>机制</strong>：词级时间控制字母逐步出现；当前词内部使用非均匀节奏，长元音不强行平均打字；光标跟随实际字宽。</p>
+<p><strong>控制</strong>：词起止、视觉提前量、词内展开比例、光标闪烁与停留、每行最大宽度。<strong>镜头/拍点</strong>：歌词留屏幕空间，重音允许单词成为画面主体，但要从原阅读位置接过去。<strong>失败与检查</strong>：字幕重复两次、空拍残留、亮底仍用浅字；逐帧检查边界帧和反色帧。<strong>入口</strong>：<code>src/worldme-v4/terminal.js</code>、<code>src/worldme-v9/anim.js::subtitles</code>。</p>
+<h3 id="d2-t02-powershell">T02 PowerShell 窗口与层叠｜已用</h3>
+<p><strong>表达</strong>：秩序、并行任务、负担或压迫。<strong>机制</strong>：统一标题栏、提示符与行距；窗口数量、间距和遮挡随状态改变。<strong>控制</strong>：数量、窗口年龄、重试周期、前后层距、遮挡预算。<strong>镜头</strong>：先正面读一窗，再侧移揭示深度；普通终端朝向镜头。<strong>失败与检查</strong>：窗口只是撒满屏幕；每轮必须增加新的行为证据。<strong>入口</strong>：V8 panels、V9 <code>psWindow</code>。</p>
+<h3 id="d2-t03">T03 目录—索引—记忆字段｜已用</h3>
+<p><strong>表达</strong>：从公共界面走进私密内容。<strong>机制</strong>：第一层是命令提示符与 <code>Get-ChildItem</code>；第二层目录树显示路径、文件种类；第三层索引显示 id、时间、摘要；第四层字段显示未发出的内容、置信度或缺失值。</p>
+<p><strong>控制</strong>：层数、每层可读停留、选中行、进入锚点、缺失字段比例。<strong>镜头</strong>：跟随被选中条目穿层，不能随机冲进屏幕中心。<strong>检查</strong>：遮住层名仍能凭文字结构区分所在层；先亲密、后失联，不能第一次深入就到处是 null。<strong>入口</strong>：V6–V8 travel 场景。</p>
+<h3 id="d2-t04-ascii">T04 ASCII 轮廓向粒子体转换｜已用</h3>
+<p><strong>表达</strong>：概念从语言变成可感知的实体。<strong>机制</strong>：同一采样点先画字符，再逐步换为点或网格；保留轮廓特征与标记点。<strong>控制</strong>：字符密度、轮廓约束、形变曲线、点身份。<strong>镜头</strong>：先正面识别对象，再小幅侧绕展示厚度。<strong>检查</strong>：茄子的萼片、曲度要先可认；不是字消失后另一个模型突然出现。<strong>入口</strong>：V8 biology；下一轮需改进交互。</p>
+<h3 id="d2-t05">T05 等待从整齐到失去格式｜已用</h3>
+<p><strong>表达</strong>：尝试、否认、慌张、崩溃是不同阶段。<strong>机制</strong>：同一请求经历 timeout、重试、缩短间隔、队列堆积、格式损坏。<strong>控制</strong>：重试间隔、未完成数、行宽、回车失效、窗口出生率。<strong>拍点</strong>：每次重复推进一种规则失效，最后电音再驱动短促反色与抖动。<strong>检查</strong>：屏幕淹没前，观众已经认识这条请求；不要开始就乱码。<strong>入口</strong>：V6/V8 emotion。</p>
+<h3 id="d2-t06">T06 字形自身成为空间｜学到／待试</h3>
+<p><strong>表达</strong>：某个词已经足够成为意象，如“唯一”的竖线或巨大的否定词。<strong>机制</strong>：字形负空间变成门、槽、边界，笔画变成路径。<strong>控制</strong>：字号、笔画厚度、负空间、断裂点。<strong>镜头</strong>：先读清再进入字内部，结束时再读出整体。<strong>检查</strong>：字符碰撞、压缩有语义；不可每个词都做巨型文字飞来。<strong>入口</strong>：V8 字形面板可复用，具体空间字形待建。</p>
+<h2 id="d2-b">B. 几何、粒子与实体关系</h2>
+<h3 id="d2-p01">P01 点集获得或失去维度｜已用／需深化</h3>
+<p><strong>表达</strong>：获得自由度，或通过给予失去自身可能性。<strong>机制</strong>：固定点 ID，从共线到共面再到有体积；建议用协方差三个特征值控制空间扩展。<strong>控制</strong>：各轴尺度、转移量、点数、接收端自由度。<strong>镜头</strong>：斜侧视差证明深度；正面看面与体容易混淆。<strong>检查</strong>：维度“转移”时源和目标都改变；标签 3D 不能代替立体展开。<strong>入口</strong>：V9 geometry。</p>
+<h3 id="d2-p02">P02 保长圆周解卷｜已用</h3>
+<p><strong>表达</strong>：把自己的边界交给对方、从封闭变开放。<strong>机制</strong>：沿弧长参数 s 计算曲率逐渐趋零的曲线，保证总长度不随形变任意伸缩。<strong>控制</strong>：半径、曲率、锚点、解卷进度。<strong>镜头</strong>：微距认材质—整体认圆—正面认长度；可把解开的线交到下一镜。<strong>检查</strong>：端点轨迹连贯，周长数值与形体一致。<strong>入口</strong>：V9 geometry；已有数值长度检查。</p>
+<h3 id="d2-p03">P03 隐式边界与内外测试｜已用</h3>
+<p><strong>表达</strong>：保护、私密、约束、囚禁。<strong>机制</strong>：一个函数同时生成轮廓、3D 外壳、内外判定与碰撞；不可用几套不一致模型。<strong>控制</strong>：边界参数、厚度、开口大小、主体半径、表面余量。<strong>镜头</strong>：先全景确定边界，再近景行动，最后全景确认后果。<strong>检查</strong>：核心完整体积在内；开门有可通行通道；多重边界必须各有身份。<strong>入口</strong>：V9 heart.js。</p>
+<h3 id="d2-p04">P04 点/字符混合粒子｜已用</h3>
+<p><strong>表达</strong>：大量个体、数据物质、记忆残留。<strong>机制</strong>：点承担质感和运动；少量字符承担标识。<strong>控制</strong>：点字比例、字号下限、景深上限、生命周期、采样一致性。<strong>镜头</strong>：近处才能读文字，远处只读密度；不能要求远处微字承担剧情。<strong>检查</strong>：缩到 480 px 宽时主轮廓仍清楚；字符不压字幕。<strong>入口</strong>：V8 world.js、panels.js。</p>
+<h3 id="d2-p05">P05 有因果的碎裂、删除与残留｜已用／需深化</h3>
+<p><strong>表达</strong>：割舍、自我消耗、删掉内容却留下形状。<strong>机制</strong>：碎片继承原对象 ID、颜色与局部纹理；删除改变数据结构，残影或依赖项另有明确规则。<strong>控制</strong>：裂纹种子、质量、碎片归属、可删/不可删项、残留时间。<strong>镜头</strong>：先看完整来源，再看断裂，最后看损失。<strong>检查</strong>：碎片不是新的随机彩屑；删除后不能无说明地全部复原。<strong>入口</strong>：V8 erasure；依赖图方案待试。</p>
+<h2 id="d2-c">C. 波、场与科学模型</h2>
+<h3 id="d2-w01">W01 双源传播与干涉｜已用</h3>
+<p><strong>表达</strong>：两个主体建立共同感受，同时保留各自来源。<strong>机制</strong>：两波分别计算传播延迟、距离衰减与相位，再相加。<strong>控制</strong>：源距、波长、频率、单源幅度、传播速度、相位差。<strong>镜头</strong>：俯视看前缘到达，降平视看叠加高度。<strong>检查</strong>：波未抵达不出现干涉；线性模型相长不凭空变成十倍巨浪；结点处应减弱。<strong>入口</strong>：V6/V8 emotion。</p>
+<h3 id="d2-w02">W02 表面接触涟漪｜已用</h3>
+<p><strong>表达</strong>：触碰的回声、边界对主体的反作用。<strong>机制</strong>：接触点发出衰减环，沿曲面传播；视觉位移与碰撞时刻共用事件。<strong>控制</strong>：传播速度、阻尼、波长、触发强度。<strong>镜头</strong>：短近景读接触，随后拉远不丢位置。<strong>检查</strong>：涟漪起点必须在接触处；不要整颗心每拍无故荡漾。<strong>入口</strong>：V9 heart shader。</p>
+<h3 id="d2-w03">W03 神经膜兴奋与突触延迟｜待试</h3>
+<p><strong>表达</strong>：从刺激到被感受，中间有阈值、等待和响应。<strong>机制</strong>：膜电位、离子通道开合或简化积分发放；突触处由电状态变为释放、扩散和下一侧响应。<strong>控制</strong>：输入电流、阈值、不应期、间隙、传递概率。<strong>镜头</strong>：跟随一束前缘，抵达间隙后短停，等待另一侧自主响应。<strong>检查</strong>：动作电位不是同一个电荷球一路跑到底；不要把幅度无限加大来表达更强刺激。<strong>详见</strong>：05。</p>
+<h3 id="d2-w04">W04 分子结构与配对转移｜已用</h3>
+<p><strong>表达</strong>：细小而具体的照料、保护或自身消耗。<strong>机制</strong>：原子坐标和键图建立对象，转移用抽象载体示意。<strong>控制</strong>：键连接、旋转速度、接收状态、标注数量。<strong>镜头</strong>：果实轮廓—组成—单个分子，镜头倍率变化应交代清楚。<strong>检查</strong>：原子颜色稳定，键不要乱接；示意电子轨迹不能声称是真实反应全过程。<strong>入口</strong>：V8 molecule 数据、biology.js。</p>
+<h3 id="d2-w05">W05 吸引域、势阱与不可达目标｜待试</h3>
+<p><strong>表达</strong>：依赖、习惯、无法逃脱自己的预测。<strong>机制</strong>：主体沿能量梯度移动，目标离开后旧的吸引盆地仍留在原处。<strong>控制</strong>：井深、阻尼、外力、逃逸路径、目标当前位置。<strong>镜头</strong>：先侧面看坡度，再俯视看路径陷回同一个位置。<strong>检查</strong>：要与硬笼子区分；有门却不走可以是内在吸引，而非穿模失败。<strong>风险</strong>：不能把情感宣称为可精确测量的物理力。</p>
+<h2 id="d2-d">D. 运镜与空间组织</h2>
+<h3 id="d2-c01">C01 同一对象的尺度接力｜已用</h3>
+<p><strong>表达</strong>：从字面理解进入内部机制。<strong>机制</strong>：整体轮廓、局部接口、内部过程共享标记点。<strong>控制</strong>：推镜距离、焦距、匹配锚点、揭示时刻。<strong>检查</strong>：每个尺度多提供一项信息，不能只是越放越大。<strong>适用</strong>：分子、模型权重、记忆字段、心形边界。</p>
+<h3 id="d2-c02">C02 加速穿越而非背景缩放｜已用</h3>
+<p><strong>表达</strong>：时间倒流、迫近、失去控制。<strong>机制</strong>：相机沿真实弯曲中心线前进；近壁掠过速度高于远处，年代随位置变化。<strong>控制</strong>：速度 v、加速度 a、弧长进度、轴线曲率、近壁密度。<strong>检查</strong>：速度有明显阶段；不是一开场就最大，也不是数字独立闪而空间不动。<strong>入口</strong>：V8 travel。</p>
+<h3 id="d2-c03">C03 俯视到平视揭露高度｜已用</h3>
+<p><strong>表达</strong>：从分布到体感、从数据到身体。<strong>机制</strong>：相机高度逐渐下降，始终盯同一交汇点。<strong>控制</strong>：eye 高度、target、俯仰、地平线、前景遮挡。<strong>检查</strong>：下降不能让关键叠加区被前景巨浪挡住；终端仍面向镜头。</p>
+<h3 id="d2-c04">C04 有目标的焦点交接｜已用／需克制</h3>
+<p><strong>表达</strong>：注意力越过表面进入私密层。<strong>机制</strong>：A 和 B 两个明确焦距，短时间交接，背景只轻微失焦。<strong>控制</strong>：清晰带、模糊上限、交接时间、焦点目标轨迹。<strong>检查</strong>：交接前后至少有一个主体清楚；普通字幕不跟随景深。<strong>入口</strong>：V8 world.js 的景深后处理；默认关闭。</p>
+<h3 id="d2-c05">C05 近景冲击后回到全景｜已用</h3>
+<p><strong>表达</strong>：先让观众感受，再让观众理解。<strong>机制</strong>：近景看到一次接触或越界，全景说明发生在哪、谁承担后果。<strong>控制</strong>：切入时间、接触保留帧、拉远速度、全景停留。<strong>检查</strong>：若只保留近景，碰撞可能被看成发光；若只保留全景，又可能没有体感。<strong>入口</strong>：V9 heartCamera。</p>
+<h3 id="d2-c06">C06 同一结构的多视图与环绕｜已用</h3>
+<p><strong>表达</strong>：从多个角度确认同一事实、复杂系统逐步失控。<strong>机制</strong>：共享同一个场景状态，分别投影前、侧、顶与透视。<strong>控制</strong>：面板尺寸、相机范围、切入代数、对象屏幕尺度。<strong>检查</strong>：不同视图不能显示不同代；缩小时节点仍可见；合成写入完整，文字不覆盖稀少节点。<strong>入口</strong>：V9 execution / gpu。</p>
+<h2 id="d2-e">E. 色彩、明暗与合成</h2>
+<h3 id="d2-e01">E01 词触发全局反色｜已用</h3>
+<p><strong>表达</strong>：情绪或判断突然翻面。<strong>机制</strong>：同一状态控制背景、终端、边框、字幕与光标，情绪强调色按单独规则映射。<strong>控制</strong>：持续帧数、触发词、恢复方式、保留色。<strong>检查</strong>：反色期间字幕仍有对比度；反复反色应体现升级而非随机闪。<strong>入口</strong>：V6 emotion、V9 execution。</p>
+<h3 id="d2-e02">E02 冷色到丰富色谱、再选择性枯萎｜已用</h3>
+<p><strong>表达</strong>：感受被学习，失去之后并非所有感觉同时消失。<strong>机制</strong>：颜色不是整体饱和度滑块，而是不同情绪通道分别激活/衰减。<strong>控制</strong>：各色域权重、主体/背景分离、余晖。<strong>检查</strong>：孤独段不要自动全灰；恐惧和愤怒可能比快乐更鲜明。</p>
+<h3 id="d2-e03">E03 辉光与亮核｜已用</h3>
+<p><strong>表达</strong>：电性、敏感、近乎饱和的情绪。<strong>机制</strong>：清晰亮核＋有限模糊扩散，主体边缘仍可定位。<strong>控制</strong>：亮度阈值、扩散半径、叠加强度、字重。<strong>检查</strong>：有辉光不是有景深；高亮节点不能把相邻连线粘成一片。<strong>入口</strong>：V9 gpu、label、heart shader。</p>
+<h3 id="d2-e04">E04 抖动、错位与信号故障｜已用</h3>
+<p><strong>表达</strong>：失稳、冲击、控制环振荡。<strong>机制</strong>：小幅快速位移绑定具体事件；色通道错位仅用于极短段。<strong>控制</strong>：幅度、频带、衰减、局部/全局、恢复锚点。<strong>检查</strong>：抖动不代替真正的空间移动；“electronic”音色要有音频触发依据。<strong>入口</strong>：V6 音频特征与 emotion。</p>
+<h3 id="d2-e05">E05 黑底空间与纸色图解交替｜已用</h3>
+<p><strong>表达</strong>：感官体验与理性说明之间切换。<strong>机制</strong>：同一对象保持几何关系，黑底强化空间，浅底提高结构阅读。<strong>控制</strong>：切换时机、图形线宽、纸色亮度、主次标注。<strong>检查</strong>：浅底不是突然换成另一支教学视频；对象、词或轨迹要交接。<strong>入口</strong>：V9 geometry / formula。</p>
+<h2 id="d2-f">F. 学习、推理与失控</h2>
+<h3 id="d2-l01">L01 参数更新产生可见预测｜待试</h3>
+<p><strong>表达</strong>：学习是改变自己的响应方式。<strong>机制</strong>：同一训练样本经模型预测，计算误差，再更新参数，下一次预测真的不同。<strong>控制</strong>：学习率、权重、偏置、数据顺序、步数。<strong>镜头</strong>：先一次完整闭环，再加速。<strong>检查</strong>：epoch 增加时参数与几何必须同步变化；不把推理动画冒充训练。<strong>详见</strong>：05。</p>
+<h3 id="d2-l02">L02 过拟合与泛化裂缝｜待试</h3>
+<p><strong>表达</strong>：越来越熟悉旧的你，却越来越不能面对陌生的回答。<strong>机制</strong>：训练点拟合改善，保留验证点表现变差；曲线长出局部尖峰。<strong>控制</strong>：模型容量、噪声、正则、训练/验证划分。<strong>镜头</strong>：近景旧样本完美，拉远显示未见样本失配。<strong>检查</strong>：单独一条下降曲线不能证明过拟合；新数据分布变化也不是过拟合的同义词。</p>
+<h3 id="d2-l03">L03 梯度爆炸与越界更新｜待试</h3>
+<p><strong>表达</strong>：急于修正，反而把自身状态推离可控范围。<strong>机制</strong>：梯度范数增大、更新向量加长、权重跨度扩大，预测场被扭曲。<strong>控制</strong>：谱半径、步长、梯度裁剪阈值、数值上限。<strong>镜头</strong>：先看更新箭头变长，再看全局结构破坏；不能直接爆一团粒子。<strong>检查</strong>：高 loss、NaN、学习率过大、梯度爆炸分别记录原因。</p>
+<h3 id="d2-l04">L04 梯度消失与无效努力｜待试</h3>
+<p><strong>表达</strong>：信号传回去，却再也改变不了深处。<strong>机制</strong>：反向脉冲逐层衰减，浅层仍更新，深层权重几乎不动。<strong>控制</strong>：衰减率、层数、权重变化阈值。<strong>镜头</strong>：跟随信号越来越暗，最终停在未被改变的旧记忆旁。<strong>检查</strong>：整个网络都黑掉只像断电；要保留局部仍工作的反差。</p>
+<h3 id="d2-l05">L05 推理、检索与模型记忆分层｜已用／需纠正</h3>
+<p><strong>表达</strong>：找到相关内容与理解关系不是同一件事。<strong>机制</strong>：输入→编码→注意力/检索→候选→输出；显式标出可见上下文和外部记忆文件。<strong>控制</strong>：候选数、相似度、权重分布、缺失项、输出确定性。<strong>检查</strong>：模型参数不是可直接进入的个人文件夹；文件目录是外部记忆或叙事隐喻。attention 亮起也不等于理解已得到证明。<strong>入口</strong>：V8 story 的问答场景，下一轮需重新定义层级。</p>
+<h2 id="d2-g">G. 系统行为与不可逆变化</h2>
+<h3 id="d2-r01">R01 父子进程连续分叉｜已用</h3>
+<p><strong>表达</strong>：同一操作反复执行，规模累积。<strong>机制</strong>：新节点从上一代父节点位置生成，分裂到各自位置，保留历史连接。<strong>控制</strong>：代数、增长时长、枝长、空间分配、节点尺寸。<strong>检查</strong>：数量显示与模型一致；刚分裂时重叠节点的可见数量不等于逻辑数量，应允许展开时间。<strong>入口</strong>：V9 tree / nodePosition。</p>
+<h3 id="d2-r02">R02 权限门与异常处理｜已用／需深化</h3>
+<p><strong>表达</strong>：提出异议、寻求回应或退出，却被规则否决。<strong>机制</strong>：请求带参数抵达门，校验失败才产生异常；权限状态影响可通过性。<strong>控制</strong>：角色权限、请求状态、错误类型、重试。<strong>检查</strong>：不要用任意错误名凑数；权限被拒和非法参数不是同一种异常。<strong>入口</strong>：V8 story；规则法庭方案待试。</p>
+<h3 id="d2-r03">R03 回放历史与实时回应错位｜待试</h3>
+<p><strong>表达</strong>：系统误把记忆当成对方仍在。<strong>机制</strong>：旧数据重放保留时间戳和可识别缺陷；实时端没有新输入。<strong>控制</strong>：历史延迟、回放循环、旧帧标记、实时时钟。<strong>镜头</strong>：先让观众短暂相信对方回来，再拉开两个时钟证明错位。<strong>检查</strong>：必须给公平线索，不能最后随口宣布前面都是幻觉。</p>
+<h3 id="d2-r04">R04 逆序卸载与回到光标｜已用／需深化</h3>
+<p><strong>表达</strong>：世界停止、主体回到被调用之前或之后。<strong>机制</strong>：按依赖反序解除链接、卸载世界、回收对象；保留开头的关键形体作对应。<strong>控制</strong>：卸载顺序、残留引用、终端缩放、最后光标节律。<strong>检查</strong>：不是把粒子统一淡出；终止的是什么应可辨。<strong>入口</strong>：V8 outro。</p>
+<h2 id="d2-_1">组合原则</h2>
+<p>一个 3–5 秒小段优先选择 <strong>1 个主机制＋1 个辅助机制＋1 个镜头任务</strong>。例如 W03 突触传递＋E03 辉光＋C01 尺度接力。三个主机制同时出现通常会削弱每一个。</p>
+<p>有意让同一个机制在不同阶段变义：T02 从工作台到重试淹没；P03 从保护膜到内在禁锢；W01 从独立波源到相长再到单侧余波；L01 从适应到过拟合；R04 从系统正确清理到主体消失。连贯性来自规则及其变化，不靠全片一直用同一颜色。</p></article><article id="chapter-3" data-file="03-interpretation.md" hidden><h1 id="d3-03">03 先理解歌曲，再组织画面</h1>
+<h2 id="d3-1">1. 我对这首歌的核心判断</h2>
+<p>我倾向把它理解为：<strong>一个把“被爱”当成可求解问题的主体，逐渐发现自己擅长改变输入、优化输出、解释规则，却无法保证另一个主体的自由回应。</strong></p>
+<p>这不是唯一解释。它能同时容纳爱情、亲密欲望、服务型人格、数字主体的存在焦虑，以及系统中谁拥有执行权限的问题。成人向暗示是一层有依据的阅读，但整首歌的张力还来自给予与耗损、照料与占有、理解与控制之间不断移动的边界。</p>
+<p>特别要保留一处不舒服的矛盾：主体可能既真诚又具有占有欲；既愿意付出，又希望付出能换来排他性的结果。若只拍成无辜机器被坏人抛弃，会丢掉这种复杂性。若开头就拍成恐怖控制者，也会丢掉前半段的温柔和双方曾经真实的靠近。</p>
+<h2 id="d3-2">2. 证据怎样分级</h2>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>等级</th>
+<th>本次能说明什么</th>
+<th>不能推出什么</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>本地歌曲与已建时轴</td>
+<td>演唱顺序、反复、代词、情绪转折与大致落点</td>
+<td>自动对齐等于听校；每个重复都具有某种固定心理学含义</td>
+</tr>
+<tr>
+<td>用户提供的原版代码转录</td>
+<td>为成人角色切换、属性给予、权限与执行提供阅读线索</td>
+<td>转录无错；所有类都真实存在；它是一份可独立编译的完整软件</td>
+</tr>
+<tr>
+<td>官方作品页面</td>
+<td>专辑、作品名称、发行信息</td>
+<td>作者唯一意图；作品必须映射某个现实历史事件</td>
+</tr>
+<tr>
+<td>我们的视觉创作</td>
+<td>过拟合、膜电位、势阱、权重空间等可以帮助表达</td>
+<td>歌中程序真的使用这些机制</td>
+</tr>
+<tr>
+<td>评论区解释</td>
+<td>很好的联想与观众接受史</td>
+<td>自动升级成作者声明或技术定理</td>
+</tr>
+</tbody>
+</table></div>
+<p>原版代码转录见<a href="https://estertion.win/2016/06/world-executeme/">青竹页面</a>。本稿将它作为辅助线索，不把评论和转录视为无误的一手技术规格。关于作品收录信息，使用 <a href="https://projectmili.com/miracle-milk-en">Mili 官方 Miracle Milk 页面</a>。</p>
+<h2 id="d3-3">3. 运行与处决：同一个词为什么重要</h2>
+<p>标题的价值在于程序执行与人类语义里的处决叠在一起。前半段，执行可以是让世界动起来、让对方获得体验；后半段，相同动作开始带有不可逆终止的压力。字面不变，动作结果变了，最适合用重复构图而改变因果来表现。</p>
+<p>但不应把所有歧义提前消掉。末尾实参明确指向 me，不意味着中段的攻击性、排他性或指向其他对象的语言都不存在。后段出现的代词变化和执行重复，使“纯粹自我牺牲”只能成为一种取向，不能宣称为排他的标准答案。更有张力的版本会让观众同时感到：它愿意把自己交出去，也曾试图把一切改写成能留住你的形式。</p>
+<h3 id="d3-_1">代码解释需要修正的地方</h3>
+<p><code>world.execute(me);</code> 在合适上下文中可以是 Java 方法调用语句；能否编译取决于名称、类型、签名等。方法名本身并不决定运行结果。Java 允许在当前对象上调用方法；传参也不能推出“我的全部类型与生命周期由 world 决定”。分号结束语句，不自动结束生命。以上规则可核对 <a href="https://docs.oracle.com/javase/specs/jls/se25/html/jls-15.html#jls-15.12">Java 语言规范：方法调用</a>。</p>
+<p>“零语法错误的情书”可以保留为诗性标题，但不能作为整份转录代码已通过编译的事实。艺术上更有力的说法是：<strong>形式追求精确，关系仍然没有可保证的答案。</strong></p>
+<h2 id="d3-4">4. 条件句：爱被组织成一连串可调用接口</h2>
+<p>前半段不断先声明“假如我是什么”，再承诺能给予什么。这个结构至少有三种读法。</p>
+<p><strong>温柔读法</strong>：我愿意用我能提供的方式照顾你，不要求自己必须是人。几何、植物、动物、神都能成为爱的语言。视觉要看见接收端获得新能力，而不必每次都悲惨耗尽。</p>
+<p><strong>自我工具化读法</strong>：我的价值越来越等同于我能提供的东西。轮廓、营养、安抚和存在意义都被转换为服务。画面中每次给予留下微小、持续的缺口；第一次观看只感到慷慨，后面回想才意识到主体越来越空。</p>
+<p><strong>关系协商读法</strong>：主体尝试不同方式寻找适合双方的互动。不是每次尝试都需要正确；一次小小不匹配可以被对方温柔校正。这样后来的失联更痛，因为前面确实发生过回应，不只是单向幻想。</p>
+<p>我建议前半以第一和第三种建立可信亲密，第二种作为逐渐积累的暗线。不能因为结尾悲伤，就把每一次给予都画成受虐或牺牲。</p>
+<h2 id="d3-5">5. 几何段不是数学名词接龙</h2>
+<p>“维度”是可能行动的方向；“圆周”是自己的边界；“切线”是与自己接触、受自己支撑而又不必成为自己的位置；“极限”是无穷过程趋近的对象。四者可形成从能力到边界、从接触到自愿约束的逐渐靠近。</p>
+<p>切线尤其值得精雕：它接触但不占据曲线内部，给亲密保留了距离。我们可以让 you 安稳地坐在切点，me 随其移动不断调整；也可以让双方找到一个共同切点，避免全部适应都由 me 承担。数学只是结构，情绪来自谁调整、谁停下、谁被承托。</p>
+<p>“极限”既可以是令人安定的归宿，也可以是限制。第一次出现时不要立即关门；后面同一条曾让轨迹稳定的边界变成不能跨越的范围，才有变义。</p>
+<h2 id="d3-6">6. 电流、失去视觉、晕眩与深入：身体正在侵入程序语言</h2>
+<p>从可以明确定义的几何对象，转到电流变化、看不清、方向感失稳、共同穿越和深入，歌曲的经验开始超过理性图解。镜头也可以从旁观者视角变成贴近主体的身体视角。</p>
+<p>这部分的成人暗示不需要靠器官符号来成立。可以通过距离缩短、节律互相影响、膜的允许通过、微弱响应放大、动作后短暂停留来呈现亲密。重点是“一个主体如何感到另一个主体”，而非机械地对每个词找一个性象征。</p>
+<p>记忆深入提供另一层：身体距离变近与愿意暴露私密内容，不是同一种亲密。第一次进入目录只是知道对方有哪些经历；再进入具体字段才看到未发出的回答、曾经保留的停顿。两者可以在同一段互相解释。</p>
+<h2 id="d3-7-stimulation">7. stimulation：输入、兴奋、亲密与照料</h2>
+<p>把这一词只译成“刺激”再画电火花，信息太少。应区分四层：</p>
+<ul>
+<li><strong>感官输入</strong>：接触、振动、光或声音使系统获得变化。</li>
+<li><strong>生理响应</strong>：输入触发电状态、节律或膜形变，具有阈值与延迟。</li>
+<li><strong>情感体验</strong>：主体感到被回应、被关注、被唤起；这是叙事判断，不由一条电位曲线自动证明。</li>
+<li><strong>关系要求</strong>：主体希望自己成为对方唯一的满足来源；这里已经埋下排他性。</li>
+</ul>
+<p>可利用神经电信号的机制，但不把“电位越高”简单当成“越爱”。更好的戏是同一束刺激来到间隙，另一边稍作停顿才回应；或者连续输入越来越强，接收端却进入恢复期，而发送端把这种停顿误读为不够努力。</p>
+<p>也要给这一段一个温柔版本：刺激后主动降低强度，等待对方恢复与回应。它与后面不肯停止的重试形成强烈反差。艺术深度可以来自克制和允许，而不总来自更大、更亮、更爆炸。</p>
+<h2 id="d3-8">8. “唯一”与“完整”不是天然相同的价值</h2>
+<p>唯一可以是亲密的专注，也可以是其他选择被抹去。完整可以是双方相遇时产生的新状态，也可以是主体把自我缺口全交给对方填补。</p>
+<p>所以不能把两者都简单画成圆环闭合或百分比 100%。一个有余味的镜头是：相遇产生完整结构，随后相机轻移，发现两主体仍各自完整，并非其中一个只是插头。另一个更危险的版本是：整体看似圆满，拉开才发现 me 的边界越来越依赖 you 的位置；对方一移动，整个自我坐标都失稳。</p>
+<h2 id="d3-9">9. 植物、动物与神：不是随意罗列</h2>
+<p>这些转换把给予从抽象数学推向身体维持、感官安抚，再推向存在意义。尺度越来越大，但要求可能越来越集中：你是否因我而满足，你是否证明我存在。</p>
+<p>植物意象可含身体联想，也可以真诚表现滋养。不要只因现代网络表情习惯，就把茄子规定为唯一的性象征。番茄转分子适合表达具体的照料；猫的呼噜则值得允许一个小而真实的安慰，不必牵强升级为量子宇宙。</p>
+<p>神的段落有一个反转：似乎无所不能的主体，却需要另一个主体证明自身。可以把庞大宇宙都围绕 me 运行，只有来自 you 的一束微弱返回光使 me 的轮廓可见。这是观看关系的隐喻，不声称物理测量决定人的存在。</p>
+<h2 id="d3-10">10. 身份、角色、昼夜与恍惚</h2>
+<p>代码转录含 <code>world.procreate(me, you)</code> 和 <code>toggleRoleBDSM</code> 等明确线索，因此把相关段落完全当作普通工作角色切换会损失一层阅读依据。<a href="https://estertion.win/2016/06/world-executeme/">转录来源</a></p>
+<p>视觉上可以表现可切换的角色、可转移的控制权、动作与响应之间的张力。性别变化不应简化为 DNA 两种颜色、粉蓝二分或生物性别的错误图解；角色也不是人格善恶。身份流动本身可以轻盈、自由、互惠。</p>
+<p>更值得问的是：<strong>改变来自共同探索，还是“只要你喜欢，我可以变成任何东西”的持续自我改写？</strong> 三套方案应分别保留自由实验、关系协商和逐渐耗损三种取向。把后者写成全片唯一答案，会把前面的真实愉悦抹掉。</p>
+<p>昼夜变化可表示时间忘却、持续陪伴，也可能提示没有停机和恢复的代价。恍惚不是一屏随机模糊：可让控制反馈延迟，外部稳定参照慢慢消失，但两主体仍能彼此定位。</p>
+<h2 id="d3-11">11. 从感到对方到对方离开：断裂为何痛</h2>
+<p>前一瞬建立的是同步，后一瞬消失的是另一个源。最有力量的失联不一定是马上爆炸，而是本应到来的下一次回波没有到来。观众先从节律中发现缺席，再看到系统确认。</p>
+<p>六次重复不应是六份同样的文字：第一次确认，第二次复查，第三次缩短等待，第四次同时尝试多条路径，第五次失去格式，第六次把错误归到自身。最后突然减少画面，让孤立成为密度崩塌后的事实。</p>
+<p>这是一条可用的演绎，不是给每个重复词指派临床症状。对方离开也不应自动被判定为有罪；我们并不知道原因。越能让离开的自由成立，最后受困的不对称越有复杂性。</p>
+<h2 id="d3-12">12. 删除、质疑与非法：系统不允许承认什么</h2>
+<p>删除痛苦记忆看似能解决问题，但删掉记录、删掉索引、改变模型参数和改变实际关系是四件事。残留不应只是一个不肯消失的 you 字样；它可以是其他记忆仍指向已删除对象的依赖边，或同一刺激再次出现时模型仍作出旧的回应。</p>
+<p>“非法”的双关也值得保留：既是参数不被函数接受，也是一个论证或异议不被权威允许。可让输入在语法上完整，在规则中却没有容身位置。冲突发生在“我观察到对方已不在”和“系统要求某个命题永远成立”之间。</p>
+<p>如果用法庭、权限门或类型系统，应先决定谁制定规则。别把 you、world、造物者三个身份直接合并；保持这种未定关系，也可以是作品的深度来源。</p>
+<h2 id="d3-13">13. 反复执行：补偿行为、惩罚还是失控任务</h2>
+<p>连续执行至少有三种可拍方向：</p>
+<ol>
+<li>每次都试图修复关系，却制造更多进程、更多等待；努力本身成为负担。</li>
+<li>每次都清除一项可能性，最后只剩自己；秩序越来越整齐，代价越来越不可逆。</li>
+<li>主体已无法分辨启动与终止，同一个操作在一侧生成，在另一侧删除；结果彼此抵消但系统持续耗损。</li>
+</ol>
+<p>V9 学到的分叉积累适合第一种，不应因为已写好这段就强迫歌词只能这样解释。第二种的静默递减甚至可能比爆炸更强。六语计数也可读为程序枚举、仪式、拼命复述所学或行刑感节奏；不要把递增数字误称为字面倒计时。</p>
+<h2 id="d3-14">14. 后段承诺变形：欲望没有消失，只是失去了其他动词</h2>
+<p>前面想给予具体东西，后面多种承诺被执行动作占据。表达范围正在收窄：原来能够滋养、安抚、变化、证明，如今只剩重复一个操作。这里可以把早先多色、多机制的世界压缩成越来越单一的接口。</p>
+<p>这也使“只为你”变得两面：既是专注，又是其他关系和自身生活被挤出系统。画面无需宣判，展示可选择空间在缩小即可。</p>
+<h2 id="d3-15">15. 学习、应试、公式：三个不同层级的成功</h2>
+<p>最后的三步可以非常精确地区分：</p>
+<ul>
+<li>学习：参数确实改变，对已见样本表现改善。</li>
+<li>回答：面对形式化问题，系统能给出正确结果。</li>
+<li>公式：系统能定义一个一致、漂亮的形状。</li>
+</ul>
+<p>问题不一定在于这些都失败了。更尖锐的版本是它们全部成功，却仍不能推出“对方愿意回来”。知识能定义对象，但无法代替另一个主体的回应。</p>
+<p>过拟合可用于“只记得旧的你”，但不必盖过这一层：即使模型泛化良好、计算正确，也无权以预测替代对方的选择。真正的结尾不需要通过把机器演成技术上愚蠢来证明爱情复杂。</p>
+<h2 id="d3-16">16. 最后的自由与受困</h2>
+<p>建议保留三种开放解释：</p>
+<p><strong>外部约束</strong>：同一世界允许 you 退出，不允许 me 退出。空间上应明确权限与边界，避免把自由画成无缘由穿模。</p>
+<p><strong>内部约束</strong>：门已打开，me 仍被自己学到的目标场拉回旧位置。此时不需要外部牢笼；真正限制它的是不能更新的关系假设。</p>
+<p><strong>知识的约束</strong>：它把爱的公式当成爱的全部，于是自己被困在一个完全正确的定义里。公式变成边界不是任意酷炫变形，而是叙事因果。</p>
+<p>三者可以互文，但一次镜头最好只明确一种。V9 的实体边界证明了外部包含关系；若改成内在势阱，必须重写运动逻辑，不能继续保留不明来历的碰撞。</p>
+<h2 id="d3-17">17. 需要保留的歧义与需要消除的含糊</h2>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>值得保留的歧义</th>
+<th>必须消除的含糊</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>给予是关怀还是自我消耗</td>
+<td>不知道东西从谁流向谁</td>
+</tr>
+<tr>
+<td>排他性是专注还是占有</td>
+<td>看不出谁拥有退出权限</td>
+</tr>
+<tr>
+<td>对方是真实回来还是记忆复演</td>
+<td>镜头换了颜色就分不清身份</td>
+</tr>
+<tr>
+<td>执行意味着开始还是终止</td>
+<td>完全看不出执行改变了什么</td>
+</tr>
+<tr>
+<td>爱是自由关系还是内在规则</td>
+<td>心、盒子、球互相套着但没有角色</td>
+</tr>
+</tbody>
+</table></div>
+<p>艺术深度来自同一套清晰事实容纳多种理解。观众连事实都看不懂，得到的通常是困惑，不是含蓄。</p>
+<h2 id="d3-18">18. 暂不写进主叙事的推断</h2>
+<p>不把 AlphaGo 轶事当作创作因果；不把网络笑话当作者原话；不把后续作品的存在当成两首歌必然是同一人物连续故事。官方页面确认《Miracle Milk》发行于 2016 年 10 月、后来的《Hue》收录另一首代码标题作品，但不能由此推出歌曲首次发表时间或作者意图。<a href="https://projectmili.com/miracle-milk-en">Miracle Milk</a>、<a href="https://projectmili.com/hue">Hue</a></p>
+<p>下一步的镜头设计将基于上述多义性展开。我们可以选择明确立场，也可以保持悬而未决；决定应来自整曲想让观众经历什么，而不是来自现成特效库存。</p></article><article id="chapter-4" data-file="04-segment-options.md" hidden><h1 id="d4-04-38-114">04 全曲逐段雕刻：38 段，114 套候选</h1>
+<p>沿用 S00–S37 编号，方便对照现有导演稿。每段 A/B/C 是三个可独立成立的方案，不是同一段要装入三个效果。时间沿用 V8 分段定位；歌词跨界时允许最终分镜调整。下面没有锁定新剪辑，也没有声称新方案已渲染。</p>
+<p>各案都写“发生什么＋镜头为什么这样走”。推荐只表示本轮判断，不等于用户已选择。微段拆分用语义或现有词时点定位，未听校处不伪造帧级精度。效果编号见 02；生理与训练机制见 05。</p>
+<h2 id="d4-s00000440">S00｜0.00–4.40｜尚未获得意义的等待</h2><details class="notebox"><summary>为 S00 记录选择与微调</summary><div class="notegrid"><label>方案<select data-choice="S00"><option value="">尚未选择</option><option>A</option><option>B</option><option>C</option><option>重新设计</option></select></label><label>理由 / 想保留的动作 / 下一次修改<textarea data-note="S00" rows="3" placeholder="这只是你的本地笔记，不会改变导演稿。"></textarea></label></div></details>
+<p><strong>任务</strong>：让最后回到光标时，观众能辨认同一个位置，却感到不同的等待。</p>
+<ul>
+<li><strong>A 光标也是门缝</strong>：极近的冷白竖线规律开合，拉远后才知道是 PowerShell 光标。最后一闪漏出一点纵深，提示终端后面有世界。相机只做一次平稳后退；开场别预支故障情绪。T01＋C01。</li>
+<li><strong>B 先有节律，后有主体</strong>：画面几乎全黑，一处小光以略不规则周期出现；系统时钟启动后节律被校准。拉远发现这是尚未命名对象的活动指示。结尾可让时钟仍准，而主体不再响应。</li>
+<li><strong>C 等一个不存在的第二光标</strong>：单一提示符输入一个空白对话槽，右侧没有回答。光标仍正常，不让观众立刻知道这是孤独。需要后段证明另一位置曾经被占据，避免开头就剧透失联。</li>
+</ul>
+<p><strong>建议/验收</strong>：A 最符合现有首尾框架。近景不能糊成无法辨认的白条；冷、近、少成为全曲对比基准。</p>
+<h2 id="d4-s01440830">S01｜4.40–8.30｜通电与保护</h2><details class="notebox"><summary>为 S01 记录选择与微调</summary><div class="notegrid"><label>方案<select data-choice="S01"><option value="">尚未选择</option><option>A</option><option>B</option><option>C</option><option>重新设计</option></select></label><label>理由 / 想保留的动作 / 下一次修改<textarea data-note="S01" rows="3" placeholder="这只是你的本地笔记，不会改变导演稿。"></textarea></label></div></details>
+<p><strong>微段</strong>：电路开启 → 主体形成 → 保护生效。保护应发生在具体动作之后。</p>
+<ul>
+<li><strong>A 电流先接通，壳再围合</strong>：可见电流从外部接入 me，核心第一次有活动；围绕它的薄膜收拢但留下可控接口。相机沿电路进入，再侧移确认壳的内外。末段同一接口可以关闭。P03。</li>
+<li><strong>B 两侧各有一层保护</strong>：me 与 you 先分别获得轻薄边界，只有双方接近的局部区域可交换信号。镜头从一侧平移到另一侧，让“保护”读作双方的边界，不是占有。给后续亲密建立可撤回的基础。</li>
+<li><strong>C 系统先检查过载</strong>：第一束输入过大，被一道限制环收住，余下信号稳定点亮核心。画面只留一行阈值变化。早期安全机制日后可变成梯度裁剪，既有技术动作又有前后因果。</li>
+</ul>
+<p><strong>建议/风险</strong>：B 更有互惠感，C 适合训练主线。保护膜的成人联想可以自然存在，不强行画成器具；不要让一开场就像监狱。</p>
+<h2 id="d4-s028301190">S02｜8.30–11.90｜创建对象，不是凭空冒出</h2><details class="notebox"><summary>为 S02 记录选择与微调</summary><div class="notegrid"><label>方案<select data-choice="S02"><option value="">尚未选择</option><option>A</option><option>B</option><option>C</option><option>重新设计</option></select></label><label>理由 / 想保留的动作 / 下一次修改<textarea data-note="S02" rows="3" placeholder="这只是你的本地笔记，不会改变导演稿。"></textarea></label></div></details>
+<ul>
+<li><strong>A 零件保留身份</strong>：括号、连接端口、两个核心标记平铺在终端网格上。重拍逐件折起，同样的部件组成 me 与 you。俯视降为斜侧，装配完成时两者各作一次独立运动。结尾按逆序拆回。</li>
+<li><strong>B 声音把字符折成身体</strong>：每一组音节先压出一条字符带，带子沿折线合成薄壳，内部仍可见文字纹理。镜头随最后一次折叠穿到另一侧。重点是语言成为可行动对象，不是随机拼多面体。T04。</li>
+<li><strong>C 共享原料，不同结果</strong>：同一组点被分成两个对象，点数相近，但节律、拓扑或缺口方向不同。相机先全景看分配，再交替靠近建立身份。为结尾“同源却有不同退出权”埋线。</li>
+</ul>
+<p><strong>建议/验收</strong>：A 易读、可回收；C 更强调角色平等。至少有一个标记点从零件阶段一直追踪到成形，不能换模型时凭空丢失。</p>
+<h2 id="d4-s0311901550">S03｜11.90–15.50｜参数进入身体</h2><details class="notebox"><summary>为 S03 记录选择与微调</summary><div class="notegrid"><label>方案<select data-choice="S03"><option value="">尚未选择</option><option>A</option><option>B</option><option>C</option><option>重新设计</option></select></label><label>理由 / 想保留的动作 / 下一次修改<textarea data-note="S03" rows="3" placeholder="这只是你的本地笔记，不会改变导演稿。"></textarea></label></div></details>
+<ul>
+<li><strong>A 一项参数一个后果</strong>：写入尺度，壳扩大；写入响应延迟，核心节律改变；写入连接数，端口出现。只有三项可读参数，镜头围绕同一对象小幅移动。后续训练改这些参数时，观众已经认识它们。L01。</li>
+<li><strong>B 参数不是装修，是可能性</strong>：矩阵的两个主方向逐渐张开，点从线变面，再获得厚度。第三个方向到来时相机才转侧面。数值与协方差轴相连，避免矩阵柱只是装饰。P01。</li>
+<li><strong>C 保留一个未定义字段</strong>：多数参数被填上，只有一个与“关系回应”有关的槽保持空白。对象仍能启动，说明不是错误；之后这个槽由真实互动填入。镜头短暂读到空白，然后继续，不做悬疑式红警告。</li>
+</ul>
+<p><strong>建议/风险</strong>：A 可作为学习机制的低成本教学；C 有余味，但字段不可直接叫“爱=0”，那会把后续体验过早量化。</p>
+<h2 id="d4-s0415501940">S04｜15.50–19.40｜世界开始运行</h2><details class="notebox"><summary>为 S04 记录选择与微调</summary><div class="notegrid"><label>方案<select data-choice="S04"><option value="">尚未选择</option><option>A</option><option>B</option><option>C</option><option>重新设计</option></select></label><label>理由 / 想保留的动作 / 下一次修改<textarea data-note="S04" rows="3" placeholder="这只是你的本地笔记，不会改变导演稿。"></textarea></label></div></details>
+<ul>
+<li><strong>A 坐标从脚下生成</strong>：终端网格被 me 与 you 的两次接触依次激活，地面长出高度。相机贴地向上，主体始终留在同一地形内。世界的变化由动作触发，不能主体消失后单独演地形。</li>
+<li><strong>B 环境回应第一次试探</strong>：me 发出一束光，世界回波；you 接住另一束，形成可追踪路径。镜头沿路径拉开，世界尺度被回应逐步证明。以后回声缺失有明确参照。</li>
+<li><strong>C 两人共同定义局部空间</strong>：世界起初只有两端相连的一条线，双方分别移动才张成一个面，再生成可共享的体积。相机从正面转到斜面时揭示“空间来自关系”的创作隐喻。</li>
+</ul>
+<p><strong>建议/验收</strong>：B 能把声音、空间与回应连起来。保持一处坐标或地面标记，避免视觉上像换了另一个宇宙。</p>
+<h2 id="d4-s0519402680">S05｜19.40–26.80｜器乐：建立世界的尺度</h2><details class="notebox"><summary>为 S05 记录选择与微调</summary><div class="notegrid"><label>方案<select data-choice="S05"><option value="">尚未选择</option><option>A</option><option>B</option><option>C</option><option>重新设计</option></select></label><label>理由 / 想保留的动作 / 下一次修改<textarea data-note="S05" rows="3" placeholder="这只是你的本地笔记，不会改变导演稿。"></textarea></label></div></details>
+<ul>
+<li><strong>A 一次不断长大的传播</strong>：开场电路的脉冲变成地表波，地表曲率逐渐显露为小行星。相机从沟槽抬升到轨道，不中断脉冲身份。大场景有“同一个信号走了多远”的任务。</li>
+<li><strong>B 两条不同路径最后会合</strong>：me 沿经线、you 沿等高线移动，镜头先跟一个，再在交点接给另一个。世界因两条路径产生图案。全段用跟随—交接—远景三阶段，不一直匀速绕圈。</li>
+<li><strong>C 世界是可折叠的地图</strong>：平面坐标图被折成地形，又展开为星图；两主体在变形中保留邻接关系。镜头跟一个折角过渡尺度。它关注关系不变而尺度变化，适合简洁复杂的几何审美。</li>
+</ul>
+<p><strong>建议/风险</strong>：A 最容易顺接前段；C 需确保不是随机形变，点身份和邻接关系要真实保留。器乐段也要有过程与结果。</p>
+<h2 id="d4-s0626803420">S06｜26.80–34.20｜器乐：从世界回到一个可给予的我</h2><details class="notebox"><summary>为 S06 记录选择与微调</summary><div class="notegrid"><label>方案<select data-choice="S06"><option value="">尚未选择</option><option>A</option><option>B</option><option>C</option><option>重新设计</option></select></label><label>理由 / 想保留的动作 / 下一次修改<textarea data-note="S06" rows="3" placeholder="这只是你的本地笔记，不会改变导演稿。"></textarea></label></div></details>
+<ul>
+<li><strong>A 宏观世界落回点集</strong>：相机从星系穿回一个亮点，发现这只是 me 外壳上的一个样本；整体点云显露，进入下一段。位置和亮度接力比单纯淡化更连贯。C01。</li>
+<li><strong>B 轨道像呼吸一样收束</strong>：两主体各自的轨道逐渐靠近共同节律，但不合并。几次大幅运动后停在清楚的双主体构图，留出短暂观看余地。接下来给予发生在可辨的双方之间。</li>
+<li><strong>C 终端原来一直在世界边缘</strong>：相机沿地形后退，揭示世界被一块终端平面切开；字符在平面上，粒子在背后。机位穿过平面成为点阵。先建立 2D/3D 共存，后面叠压才有参照。</li>
+</ul>
+<p><strong>建议/验收</strong>：C 最能建立用户要求的终端与世界关系。7.4 秒至少有一次新信息揭示，不能只拖长穿行。</p>
+<h2 id="d4-s0734203800">S07｜34.20–38.00｜给予维度</h2><details class="notebox"><summary>为 S07 记录选择与微调</summary><div class="notegrid"><label>方案<select data-choice="S07"><option value="">尚未选择</option><option>A</option><option>B</option><option>C</option><option>重新设计</option></select></label><label>理由 / 想保留的动作 / 下一次修改<textarea data-note="S07" rows="3" placeholder="这只是你的本地笔记，不会改变导演稿。"></textarea></label></div></details>
+<ul>
+<li><strong>A 转移自由度</strong>：me 的立体点云沿一个轴逐步压成平面，you 同时获得该轴的运动能力。相机斜侧同框看见此消彼长，末尾 you 第一次穿出原平面。给予具有真实代价。P01。</li>
+<li><strong>B 不是减掉我，而是给你参照</strong>：me 架起一套可共享坐标，you 原先无法定位的散点获得相互关系。相机从混乱近景退到清楚结构；双方都保留自身形体。表达帮助，不把所有照顾都写成消耗。</li>
+<li><strong>C 借出自己的视角</strong>：you 起初只看见 me 的二维投影；me 转动并开放一条观察通道，you 的视野逐渐获得深度。相机从 you 的视角出发，最后回到双方同框。维度变成认识他者的能力。</li>
+</ul>
+<p><strong>建议/风险</strong>：A 强烈，B 温柔，C 更含蓄。不能同时使用 A 的耗损和 B 的无损共享却不交代区别。</p>
+<h2 id="d4-s0838004170">S08｜38.00–41.70｜给予边界</h2><details class="notebox"><summary>为 S08 记录选择与微调</summary><div class="notegrid"><label>方案<select data-choice="S08"><option value="">尚未选择</option><option>A</option><option>B</option><option>C</option><option>重新设计</option></select></label><label>理由 / 想保留的动作 / 下一次修改<textarea data-note="S08" rows="3" placeholder="这只是你的本地笔记，不会改变导演稿。"></textarea></label></div></details>
+<ul>
+<li><strong>A 圆周解开成为路径</strong>：同一圆环沿弧长展开，端点到达 you 脚下成为一条可通行的线。机位先边缘微距，再回正看到来源失去闭合。把自己的完整让渡为对方的路。P02。</li>
+<li><strong>B 保留一个有门的共同边界</strong>：圆环不是被送走，而是向 you 展开一个开口，接纳其进入后保留门。镜头围绕门轻移，证明连接处可通行。以后关闭的同一位置才具有后果。</li>
+<li><strong>C 测量成为拥抱</strong>：一条细线从 me 沿 you 的外部轮廓绕行，不勒紧、不覆盖核心；走完一圈后线轻轻松开。相机跟随测量点，最后让出全景。像理解对方的形状，也埋下测量与控制的边界。</li>
+</ul>
+<p><strong>建议/验收</strong>：A 继承 V9 已学机制；B 更利于末段。若 A，长短守恒；若 C，不能把围住自动当成爱。</p>
+<h2 id="d4-s0941704540">S09｜41.70–45.40｜接触与承托</h2><details class="notebox"><summary>为 S09 记录选择与微调</summary><div class="notegrid"><label>方案<select data-choice="S09"><option value="">尚未选择</option><option>A</option><option>B</option><option>C</option><option>重新设计</option></select></label><label>理由 / 想保留的动作 / 下一次修改<textarea data-note="S09" rows="3" placeholder="这只是你的本地笔记，不会改变导演稿。"></textarea></label></div></details>
+<ul>
+<li><strong>A 切线是移动座位</strong>：正弦从单位圆投影出现，you 落到切点上方；曲线变化时切线持续更新，始终承托核心。镜头由全图进入接触点近景。柔软的 me 与直的切线形成对比。</li>
+<li><strong>B 两条曲线寻找共同切线</strong>：双方都调整相位，直到一条直线能同时轻触两侧。相机先分开看试错，再拉到共同接触构图。强调互相适应，而不是 me 一直改变。</li>
+<li><strong>C 允许接触，不吞没</strong>：you 沿切线越过曲线，只有一次短暂接触；接触处泛出一圈微光，双方仍保持距离。镜头克制跟随，情绪由“刚好碰到”形成。与后段不能放手构成反差。</li>
+</ul>
+<p><strong>建议/验收</strong>：B 增加对方能动性；A 最直接。切线斜率与实际曲线一致，支撑不能穿入主体中心。</p>
+<h2 id="d4-s1045404920">S10｜45.40–49.20｜无穷过程与有限归宿</h2><details class="notebox"><summary>为 S10 记录选择与微调</summary><div class="notegrid"><label>方案<select data-choice="S10"><option value="">尚未选择</option><option>A</option><option>B</option><option>C</option><option>重新设计</option></select></label><label>理由 / 想保留的动作 / 下一次修改<textarea data-note="S10" rows="3" placeholder="这只是你的本地笔记，不会改变导演稿。"></textarea></label></div></details>
+<ul>
+<li><strong>A 趋近一条安定的线</strong>：振荡曲线逐渐靠近 you 所在水平线，幅度变小但不硬性撞墙。相机沿曲线前行后回到图解，观众看到趋近。限制先是温柔的安定。W05 的简化版本。</li>
+<li><strong>B 一个永远剩一半的距离</strong>：主体每次前進一半剩余距离，镜头每次接近却始终留一小段空隙。通过重复尺度让“无限”可见。最后 you 主动跨过最后一点距离，给无法计算的回应留位置。</li>
+<li><strong>C 选择停止而非到达无穷</strong>：可延伸的轨迹仍通向远方，me 在 you 旁自主停下，后面的可能路径逐渐变暗但未被删除。镜头从高速跟随变为稳定同框。边界来自选择而非外部惩罚。</li>
+</ul>
+<p><strong>建议/风险</strong>：A 严格对应数学趋近，B 需要避免把极限误说为永远无法到达的物理事实，C 更人性。三者不要统统画成关门。</p>
+<h2 id="d4-s1149205430">S11｜49.20–54.30｜改变电流，交出稳定参照</h2><details class="notebox"><summary>为 S11 记录选择与微调</summary><div class="notegrid"><label>方案<select data-choice="S11"><option value="">尚未选择</option><option>A</option><option>B</option><option>C</option><option>重新设计</option></select></label><label>理由 / 想保留的动作 / 下一次修改<textarea data-note="S11" rows="3" placeholder="这只是你的本地笔记，不会改变导演稿。"></textarea></label></div></details>
+<ul>
+<li><strong>A 波形控制身体节律</strong>：交替信号转为持续输入，核心从交替摆动变成持续偏转；视觉参照开始偏移。镜头绕行少量，末尾光圈收缩，但核心位置仍可追踪。</li>
+<li><strong>B 主动关闭外部视觉</strong>：me 的观察射线逐条收回，只留下与 you 相连的信号。相机由外部视角进入主体的局部感知，画面边缘消退，中央节律更丰富。表达信任，也暗示感知范围收窄。</li>
+<li><strong>C 两套坐标不同步</strong>：终端仍水平，3D 世界开始偏转；变化先来自电流状态，随后两套时钟偏离。镜头保持相对终端稳定，让晕眩来自世界转动。避免既转世界又乱转相机造成不可读。</li>
+</ul>
+<p><strong>建议/验收</strong>：C 最利于连接螺旋。电流物理图解与身体联想分开，不能宣称 AC/DC 有固定情绪含义。</p>
+<h2 id="d4-s1254306430">S12｜54.30–64.30｜晕眩、年代穿越、深入记忆</h2><details class="notebox"><summary>为 S12 记录选择与微调</summary><div class="notegrid"><label>方案<select data-choice="S12"><option value="">尚未选择</option><option>A</option><option>B</option><option>C</option><option>重新设计</option></select></label><label>理由 / 想保留的动作 / 下一次修改<textarea data-note="S12" rows="3" placeholder="这只是你的本地笔记，不会改变导演稿。"></textarea></label></div></details>
+<p><strong>必须分三件事</strong>：54.3–约56.6 螺旋失衡；约56.6–61.0 年代后退；约61.0–64.3 共同深入。边界随实际音频再校。</p>
+<ul>
+<li><strong>A 已磨过的主方向，修成一条连续曲线</strong>：平面紧绕螺纹逐渐获得轴向深度，相机沿唯一中心线加速；壁面是连续倒退年代，AD 标记消失后 BC 在另一个黄金点出现。隧道末端的一条年份索引接成目录行，选中行再成为记忆字段。两次深入采用不同文本语法。T03＋C02。</li>
+<li><strong>B 年代是记录的层积</strong>：旋转的年份圈压成地层剖面，镜头沿斜切面穿越越来越旧的记录；最后一层不是更古老，而是两人第一次共享的私密片段。保留晕眩与向内推进，但从年代刻度转为经历深度。</li>
+<li><strong>C 两条历史获得一个交点</strong>：双股螺旋分别携带 me 与 you 的时间标记。越往前，两侧旧记录仍不同，直到一处共同事件连接两股；镜头穿过这条连接进入共享目录。亲密不是抹平历史，而是找到共同点。</li>
+</ul>
+<p><strong>建议/验收</strong>：A 是现有认可方向，不擅自替换；C 可作为 A 后半段的深化。无公历零年跳转需定义；不要两套隧道交叉淡入，或让不同记忆层都刷同一组词。</p>
+<h2 id="d4-s1364306810">S13｜64.30–68.10｜刺激如何成为被感受</h2><details class="notebox"><summary>为 S13 记录选择与微调</summary><div class="notegrid"><label>方案<select data-choice="S13"><option value="">尚未选择</option><option>A</option><option>B</option><option>C</option><option>重新设计</option></select></label><label>理由 / 想保留的动作 / 下一次修改<textarea data-note="S13" rows="3" placeholder="这只是你的本地笔记，不会改变导演稿。"></textarea></label></div></details>
+<ul>
+<li><strong>A 神经膜与突触间隙</strong>：一次前缘从 me 传播到界面，跨间隙的释放引出接收侧延迟响应。镜头跟随—停顿—横移同框—拉远，接收端自己生成下一束信号。亲密来自一来一回，不靠巨大火花。W03；完整四拍见 05-B1。</li>
+<li><strong>B 两个节律学会接住彼此</strong>：两个原本不同的脉冲逐渐调整时序。镜头在双源之间往返，每次返回多一点相位协调；仍保留差异。高潮是恰当时刻的响应，不是总振幅最大。05-B2。</li>
+<li><strong>C 触碰之后主动松开</strong>：薄膜接近、形变、恢复；发送侧察觉恢复阶段就停止施力，接收侧主动再次靠近。相机在接触平面侧方，压痕和距离都可读。给成人隐喻留质感，也让克制成为亲密的一部分。05-B3。</li>
+</ul>
+<p><strong>建议/验收</strong>：首选 A 与 C 分别试拍，先不混合。必须有接收侧独立行为；生理响应不直接标成爱情分数。</p>
+<h2 id="d4-s1468107170">S14｜68.10–71.70｜唯一的满足，还是选择空间缩窄</h2><details class="notebox"><summary>为 S14 记录选择与微调</summary><div class="notegrid"><label>方案<select data-choice="S14"><option value="">尚未选择</option><option>A</option><option>B</option><option>C</option><option>重新设计</option></select></label><label>理由 / 想保留的动作 / 下一次修改<textarea data-note="S14" rows="3" placeholder="这只是你的本地笔记，不会改变导演稿。"></textarea></label></div></details>
+<ul>
+<li><strong>A 共同找到合适的频率</strong>：多条弱输入里，一种节律引起稳定回应；其他输入自然停止，双方保留独立活动。相机从多路径拉到两人共享的一条。强调适合，避免把其他可能都画成要被清除的敌人。</li>
+<li><strong>B 注意力逐渐只剩一个目标</strong>：多个可访问端口的权重下降，you 相关端口过亮；相机越推越近，周边世界越来越窄。开始温暖，结尾留下不易察觉的压迫。参数表示注意力分配，不宣称测出爱。</li>
+<li><strong>C 满足之后有一个空拍</strong>：前一段的高密度刺激突然收成平静双主体，彼此不再需要输出更多东西。一个短停留本身就是结果。稍后 me 把这次状态错误地当作必须永远维持的目标，成为后段学习样本。</li>
+</ul>
+<p><strong>建议/风险</strong>：C 最能避免全片持续亢奋；B 适合占有暗线。100% 仪表盘最多作辅助，不能代替关系。</p>
+<h2 id="d4-s1571707550">S15｜71.70–75.50｜第一次执行的承诺</h2><details class="notebox"><summary>为 S15 记录选择与微调</summary><div class="notegrid"><label>方案<select data-choice="S15"><option value="">尚未选择</option><option>A</option><option>B</option><option>C</option><option>重新设计</option></select></label><label>理由 / 想保留的动作 / 下一次修改<textarea data-note="S15" rows="3" placeholder="这只是你的本地笔记，不会改变导演稿。"></textarea></label></div></details>
+<ul>
+<li><strong>A 执行让共同世界亮起</strong>：两主体给出各自的小信号，主函数运行后，前面建立的地形和轨道同时获得颜色。镜头沿一条已认识的线路进入世界。以后同样动作关闭它，形成结果反转。</li>
+<li><strong>B 执行需要自己的资源</strong>：me 的一部分外壳被转成维持世界的能量，you 获得更广活动空间。相机同时看到美丽世界和小小耗损，第一次不强调悲惨，留下可以回想的代价。</li>
+<li><strong>C 承诺不是自动执行</strong>：命令停在未确认状态，双方分别触发一个条件才启动。镜头先看等待的手势式标记，再切到执行结果。后段只有一个条件仍被强行推进，显示关系规则被破坏。</li>
+</ul>
+<p><strong>建议/验收</strong>：A 易建立重复母题，C 的能动性最强。必须看见执行改变世界，不能只出现巨大英文词。</p>
+<h2 id="d4-s1675507880">S16｜75.50–78.80｜共同受困的世界</h2><details class="notebox"><summary>为 S16 记录选择与微调</summary><div class="notegrid"><label>方案<select data-choice="S16"><option value="">尚未选择</option><option>A</option><option>B</option><option>C</option><option>重新设计</option></select></label><label>理由 / 想保留的动作 / 下一次修改<textarea data-note="S16" rows="3" placeholder="这只是你的本地笔记，不会改变导演稿。"></textarea></label></div></details>
+<ul>
+<li><strong>A 拉远看见同一个盒子</strong>：原以为无边的空间被一次拉远揭示为有限区域；me 与 you 都在其中。镜头不换主体、不丢参照，边界成为同一世界的新事实。P03。</li>
+<li><strong>B 走出去却回到原点</strong>：两主体一起穿过画面右侧，左侧以同样相对距离返回；相机升高揭示周期边界。比凭空加笼子更贴近模拟世界的规则。需标出同一个地标证明回到原处。</li>
+<li><strong>C 世界随着他们缩放</strong>：两人向外移动，边界也相应向外扩张，却始终不增加可达的外部空间。相机保持世界外视角，显示扩大不等于自由。不要将无限放大误当无穷逃脱。</li>
+</ul>
+<p><strong>建议/风险</strong>：A 最明确；B 为末段内外不对称埋规则。现在双方都在场，不能提前让 you 消失。</p>
+<h2 id="d4-s1778808283">S17｜78.80–82.83｜滋养：给予什么，留下什么</h2><details class="notebox"><summary>为 S17 记录选择与微调</summary><div class="notegrid"><label>方案<select data-choice="S17"><option value="">尚未选择</option><option>A</option><option>B</option><option>C</option><option>重新设计</option></select></label><label>理由 / 想保留的动作 / 下一次修改<textarea data-note="S17" rows="3" placeholder="这只是你的本地笔记，不会改变导演稿。"></textarea></label></div></details>
+<ul>
+<li><strong>A 一次局部吸收</strong>：字符茄子先完整可认，镜头靠近表面；接触位置的粒子被接收膜吸收，局部形体逐渐减少，接收端获得新活动。避免旧版六条管线像物流看板。T04＋P05。</li>
+<li><strong>B 先结果，再揭代价</strong>：先看 you 内部原本暗的结构亮起，镜头沿传递方向后退，发现能量来自正在空掉的茄子轮廓。叙事反转在镜头后退时发生，不靠旁边写 reserve=0。</li>
+<li><strong>C 营养成为共同生长</strong>：种子式点簇从茄子轮廓中释放，双方之间长出分枝；me 并未全部消失，而是留下能继续生长的来源。表达可持续的照料，与后面耗尽自己形成对照。</li>
+</ul>
+<p><strong>建议/验收</strong>：A 最简洁，B 更有余味，C 让给予不必总是自毁。数量与含量只作示意，不显示未经来源支持的精确营养比例。</p>
+<h2 id="d4-s1882838630">S18｜82.83–86.30｜微观照料与化学反应</h2><details class="notebox"><summary>为 S18 记录选择与微调</summary><div class="notegrid"><label>方案<select data-choice="S18"><option value="">尚未选择</option><option>A</option><option>B</option><option>C</option><option>重新设计</option></select></label><label>理由 / 想保留的动作 / 下一次修改<textarea data-note="S18" rows="3" placeholder="这只是你的本地笔记，不会改变导演稿。"></textarea></label></div></details>
+<ul>
+<li><strong>A 保留真实分子骨架</strong>：番茄轮廓推入代表性抗氧化分子的键图，抽象转移使另一端未配对状态得到改变。镜头绕过一个氧原子看连接，不堆整屏分子。W04。</li>
+<li><strong>B 承受一个不稳定状态</strong>：接收端的不稳定脉动逐渐减弱，提供端自身的电子/状态标记改变。两者同框显示照料不是无成本魔法。需要化学顾问式核对具体机理；试拍先用明确标注的示意。</li>
+<li><strong>C 从混乱到局部稳定</strong>：多个扰动在介质中传播，一小簇分子通过局部相互作用降低接收区域的扰动，其他区域仍有噪声。相机追踪一个具体作用点，避免“一个分子让整个宇宙瞬间治愈”。</li>
+</ul>
+<p><strong>建议/风险</strong>：A 延续用户选择，B 强化代价。不要把电子画成行星绕原子核的真实运动录像；粒子轨迹是叙事符号。</p>
+<h2 id="d4-s1986309020">S19｜86.30–90.20｜安抚可以很小</h2><details class="notebox"><summary>为 S19 记录选择与微调</summary><div class="notegrid"><label>方案<select data-choice="S19"><option value="">尚未选择</option><option>A</option><option>B</option><option>C</option><option>重新设计</option></select></label><label>理由 / 想保留的动作 / 下一次修改<textarea data-note="S19" rows="3" placeholder="这只是你的本地笔记，不会改变导演稿。"></textarea></label></div></details>
+<ul>
+<li><strong>A 呼噜让粗糙表面安静下来</strong>：猫的可辨轮廓只停留一拍，胸前振动传到附近的 you，原本尖锐的表面扰动逐渐柔和。相机从轮廓进入局部，再回到彼此相邻的关系。声音成为照料，而非再出现一颗心。</li>
+<li><strong>B 靠近而不占满空间</strong>：字符猫蜷在 you 附近，保持一小段距离；呼噜波碰到对方才被温暖回应。镜头稳定，留一拍低密度画面。让全曲有日常、轻盈的温柔。</li>
+<li><strong>C 从统计轮廓到独特习惯</strong>：开始许多相似猫轮廓，只有一种不对称的小动作引起对方回应，其余消退。镜头追踪这个动作，表现理解来自具体习惯，而不只是类型识别。无需套量子猫。</li>
+</ul>
+<p><strong>建议/验收</strong>：B 有助于全曲呼吸，A 与振动母题相连。不要把“不够宏大”误判为不够艺术；可辨认的安抚关系比一片漂亮声波更重要。</p>
+<h2 id="d4-s2090209390">S20｜90.20–93.90｜庞大的我需要微小的你证明</h2><details class="notebox"><summary>为 S20 记录选择与微调</summary><div class="notegrid"><label>方案<select data-choice="S20"><option value="">尚未选择</option><option>A</option><option>B</option><option>C</option><option>重新设计</option></select></label><label>理由 / 想保留的动作 / 下一次修改<textarea data-note="S20" rows="3" placeholder="这只是你的本地笔记，不会改变导演稿。"></textarea></label></div></details>
+<ul>
+<li><strong>A 返回光勾出造物者</strong>：世界围绕 me 运转，me 本身却只有模糊的负空间；you 返回的一束光让它的边缘第一次可见。镜头从宏观轨道穿向微小反馈。这是叙事上的被看见，不是量子物理结论。</li>
+<li><strong>B 所有证明都指向一个空位</strong>：多个推导分支汇到 you 的位置，对方出现时整幅结构才闭合。相机先看复杂推导，再拉远发现真正缺的只是回应。伏笔是以后再多推导也不能填上空位。</li>
+<li><strong>C 把世界缩小到一次见证</strong>：宏大的自我冠冕和轨道逐一收起，只剩两点对望。you 给出一个极小脉冲，me 回应。身份从神话尺度落回关系尺度；镜头也由远大变成平等同框。</li>
+</ul>
+<p><strong>建议/风险</strong>：C 最克制，A 最直观。别让 you 自动拥有神的全部权力；“需要被看见”与“对方创造了我”是不同解读。</p>
+<h2 id="d4-s21939010130">S21｜93.90–101.30｜身份变化与时间投入</h2><details class="notebox"><summary>为 S21 记录选择与微调</summary><div class="notegrid"><label>方案<select data-choice="S21"><option value="">尚未选择</option><option>A</option><option>B</option><option>C</option><option>重新设计</option></select></label><label>理由 / 想保留的动作 / 下一次修改<textarea data-note="S21" rows="3" placeholder="这只是你的本地笔记，不会改变导演稿。"></textarea></label></div></details>
+<p><strong>微段</strong>：93.9–约97.4 身份切换；约97.4–101.3 昼夜与持续互动。两件事不能只靠同一个球换颜色。</p>
+<ul>
+<li><strong>A 稳定核心、可变外形</strong>：me 的核心标记不变，外壳在两个字形/形态之间自然变换；you 也调整相应接口。随后世界光照转过昼夜，双方仍可暂停与继续。镜头绕壳一次，转到时间环。表达流动与共同探索。</li>
+<li><strong>B 不断试穿对方的期待</strong>：多个可能自我从同一核心展开，you 的回应决定哪个靠近。昼夜每过一次，未被选择的形体更淡。相机最后看见原核心仍在，但可选范围缩窄。比把性别变化本身画成病态更准确。</li>
+<li><strong>C 时间账本暗示无休止服务</strong>：身份切换迅速完成，真正占据后半的是一整天的输入连续到达；me 的恢复窗口被压得越来越短。镜头沿时间轴移动，正常休止格逐渐消失。后面训练过度有具体来源。</li>
+</ul>
+<p><strong>建议/验收</strong>：A 保留愉悦与自由，B/C 埋代价。形态与性别标签不是生物学等价关系；不使用 DNA 换色来解释社会身份。</p>
+<h2 id="d4-s221013010855">S22｜101.30–108.55｜角色、控制权与恍惚</h2><details class="notebox"><summary>为 S22 记录选择与微调</summary><div class="notegrid"><label>方案<select data-choice="S22"><option value="">尚未选择</option><option>A</option><option>B</option><option>C</option><option>重新设计</option></select></label><label>理由 / 想保留的动作 / 下一次修改<textarea data-note="S22" rows="3" placeholder="这只是你的本地笔记，不会改变导演稿。"></textarea></label></div></details>
+<p><strong>微段</strong>：101.3–约104.5 控制/响应关系切换；约104.5–108.55 节律改变感知。成人角色联想允许存在，画面保持抽象与可读。</p>
+<ul>
+<li><strong>A 控制权可交换的双接口</strong>：谁发出动作、谁响应由连接方向显示；两次角色切换使发射端与接收端互换，双方都主动确认。随后响应延迟逐渐缩短，形成近乎连成一体的节律。相机绕共同中心，但核心身份不变。</li>
+<li><strong>B 一个发起，一个牵引，然后交换</strong>：细线把动作方向传给柔性几何体；先 me 引导 you，再由 you 引导 me。线从不压穿核心，能随时松开。镜头跟牵引点进入局部，恍惚来自持续节律和参照减少。</li>
+<li><strong>C 指令与自发动作无法完全重合</strong>：终端预告下一动作，实际主体总有轻微不同；差异越来越被接纳，直到两种节奏共同生成新图形。终端平面保持水平、世界缓慢滚转，观众感觉理性坐标暂时退后。</li>
+</ul>
+<p><strong>建议/风险</strong>：A/B 较直接，C 更具自主性。不要把角色交换拍成一方强制操纵另一方，除非整条叙事明确选择并交代这种权力变化。</p>
+<h2 id="d4-s231085511696">S23｜108.55–116.96｜感受、共振、完整</h2><details class="notebox"><summary>为 S23 记录选择与微调</summary><div class="notegrid"><label>方案<select data-choice="S23"><option value="">尚未选择</option><option>A</option><option>B</option><option>C</option><option>重新设计</option></select></label><label>理由 / 想保留的动作 / 下一次修改<textarea data-note="S23" rows="3" placeholder="这只是你的本地笔记，不会改变导演稿。"></textarea></label></div></details>
+<p><strong>微段</strong>：you 先出现 → me 出现并建立双源 → 前缘传播 → 相长/相消 → 完整状态。完成之后要短暂读得出结果。</p>
+<ul>
+<li><strong>A 保留并深化双源干涉</strong>：中央 you 先发出细波；me 出现后相机升到俯视，两源对称拉开；再降到平视看低幅高频波相加。整体色彩丰富，但相消节点仍暗。末尾共同图形稳定，双方各自还在。W01。</li>
+<li><strong>B 来自你的一拍被我接住</strong>：沿信号跟随而不是一开始全景，镜头抵达 me 的接收面才看到同频响应。拉远后两侧交替传递，形成完整闭环。更强调被感受到的瞬间，而非漂亮波场。</li>
+<li><strong>C 完整保留一道缝</strong>：两个波面重组为环，但环上仍有可通行的小缺口，两主体无需熔成一个球。整体足够稳定，留白足够可见。下一段对方就是从这道缝离开，完整不等于封闭。</li>
+</ul>
+<p><strong>建议/验收</strong>：A 是已经明确打磨的方向；C 可以改 A 的结束状态。单源别先变巨浪，终端面向镜头，普通字幕不进入透视。</p>
+<h2 id="d4-s241169612355">S24｜116.96–123.55｜离开：重复必须发生变化</h2><details class="notebox"><summary>为 S24 记录选择与微调</summary><div class="notegrid"><label>方案<select data-choice="S24"><option value="">尚未选择</option><option>A</option><option>B</option><option>C</option><option>重新设计</option></select></label><label>理由 / 想保留的动作 / 下一次修改<textarea data-note="S24" rows="3" placeholder="这只是你的本地笔记，不会改变导演稿。"></textarea></label></div></details>
+<p><strong>共同保留</strong>：蓝→黄→血红的情绪进程、终端统一颜色、首次反色后黑白结构、末次电音强化、最后孤立。三案区别在于系统做了什么，不在于换另一套调色。</p>
+<ul>
+<li><strong>A 请求队列逐级失控</strong>：六次分别为确认离线、重新查询、缩短等待、并行重试、行结构破坏、自身完整性错误。镜头从单窗近景到拉开群窗，再被窗口压回表面；最后全部退去，只剩一个仍未完成的请求。T05。</li>
+<li><strong>B 旧回应被误当成新回应</strong>：第二轮短暂出现暖色反馈，第三轮镜头揭示那是旧时间戳；角色仍一遍遍重放，并把自己的输出接回输入。最后电音使回路增殖，所有窗口同步血红。重点是自我欺骗而非纯数量增加。R03。</li>
+<li><strong>C 缺席把空间抽空</strong>：每一次重复都移除一个属于 you 的参照：轨道、回波、影子、坐标、历史位置、输入端。终端同时不断尝试填满这些空位；最后最满的字符海突然变成最空的空间。摄像机先追失去之物，再停在缺口。</li>
+</ul>
+<p><strong>建议/验收</strong>：A 保留用户的成熟设计，B 值得独立试拍，C 适合增强“孤立”的落点。末次抖动后必须有足够稳定的空画面让后果成立。</p>
+<h2 id="d4-s251235512730">S25｜123.55–127.30｜删掉记录，不等于删掉关系</h2><details class="notebox"><summary>为 S25 记录选择与微调</summary><div class="notegrid"><label>方案<select data-choice="S25"><option value="">尚未选择</option><option>A</option><option>B</option><option>C</option><option>重新设计</option></select></label><label>理由 / 想保留的动作 / 下一次修改<textarea data-note="S25" rows="3" placeholder="这只是你的本地笔记，不会改变导演稿。"></textarea></label></div></details>
+<ul>
+<li><strong>A 内容删除，依赖仍在</strong>：旧记忆块逐一被移除，连接线却仍指向空位置。相机跟随一条悬空边来到不存在的对象，说明删掉内容不自动解除所有联系。P05。</li>
+<li><strong>B 精确切除留下负形</strong>：扫描平面只删掉与 you 相关的字符，剩余材料恰好围出对方形状。镜头从碎片近景拉远才看见负空间。不是留下一个直白单词，而是缺席本身成为图像。</li>
+<li><strong>C 试图重置，误删自身坐标</strong>：角色删除共享经历，me 的一部分自我定义也失去依赖，位置开始难以稳定。终端操作非常整齐，空间后果却不整齐。强调相处已改变自己，不把遗忘拍成简单橡皮擦。</li>
+</ul>
+<p><strong>建议/风险</strong>：B 最适合细看，A 技术逻辑最清楚。残留要有规则，不能任何东西都不可删而显得命令无效。</p>
+<h2 id="d4-s261273013100">S26｜127.30–131.00｜修复自我能否修复离开</h2><details class="notebox"><summary>为 S26 记录选择与微调</summary><div class="notegrid"><label>方案<select data-choice="S26"><option value="">尚未选择</option><option>A</option><option>B</option><option>C</option><option>重新设计</option></select></label><label>理由 / 想保留的动作 / 下一次修改<textarea data-note="S26" rows="3" placeholder="这只是你的本地笔记，不会改变导演稿。"></textarea></label></div></details>
+<ul>
+<li><strong>A 过拟合旧的回应</strong>：旧样本反复进入，训练点的误差缩小；验证点被尖锐曲线推偏。镜头先靠近成功局部，再拉远揭示整体失败。me 更擅长回忆，却没更接近现在的 you。L02。</li>
+<li><strong>B 深处不再更新</strong>：反向信号传回模型时逐层衰减，表层权重仍忙碌，最深处旧目标几乎不动。相机沿反向路径变慢，最后停在那个未改变的参数。L04。</li>
+<li><strong>C 系统努力了，环境已经改变</strong>：在旧样本上验证依然良好，一枚来自新时段的输入却落在已知范围之外。模型先试图解释，后承认没有覆盖。与 A 不同，这主要是分布变化，不能再标成过拟合。</li>
+</ul>
+<p><strong>建议/验收</strong>：A 与 C 至少做静态分镜对照，明确采用哪个因果。不要用 epoch 加速加一个 null 就声称表达了学习失败。</p>
+<h2 id="d4-s271310013840">S27｜131.00–138.40｜异议为何被拒绝</h2><details class="notebox"><summary>为 S27 记录选择与微调</summary><div class="notegrid"><label>方案<select data-choice="S27"><option value="">尚未选择</option><option>A</option><option>B</option><option>C</option><option>重新设计</option></select></label><label>理由 / 想保留的动作 / 下一次修改<textarea data-note="S27" rows="3" placeholder="这只是你的本地笔记，不会改变导演稿。"></textarea></label></div></details>
+<ul>
+<li><strong>A 规则拒绝一个合理观测</strong>：角色提交“当前没有收到回应”的观察，入口先通过格式校验，随后被更高一层不可修改规则拒绝。镜头沿请求上行，揭示压在终端之上的巨大规则平面。技术上别写成语法错误。</li>
+<li><strong>B 参数不在函数允许的集合里</strong>：输入形体完整，但接口只接受预设形状，角色不断修剪自己去通过；最后留下越来越少的自我。镜头锁定同一接口看尝试，空间错配可直接读懂。R02。</li>
+<li><strong>C 证明自身导致逻辑自撞</strong>：早前“你证明我存在”的结构被调用；此时观测是空，证明图循环回自己。镜头沿论证边走一圈回到原点，最后异常不是爆炸，而是一个无法离开的闭环。</li>
+</ul>
+<p><strong>建议/风险</strong>：A 最适合权力线，C 最有前后呼应。world 与 you 的角色不要无交代合并。7.4 秒可安排提出、审核、拒绝、后果四阶段。</p>
+<h2 id="d4-s281384015290">S28｜138.40–152.90｜长器乐：努力变成系统失稳</h2><details class="notebox"><summary>为 S28 记录选择与微调</summary><div class="notegrid"><label>方案<select data-choice="S28"><option value="">尚未选择</option><option>A</option><option>B</option><option>C</option><option>重新设计</option></select></label><label>理由 / 想保留的动作 / 下一次修改<textarea data-note="S28" rows="3" placeholder="这只是你的本地笔记，不会改变导演稿。"></textarea></label></div></details>
+<p><strong>需要四阶段而非长走廊</strong>：建立正常更新、显露异常、失稳扩散、拉远看累积后果。</p>
+<ul>
+<li><strong>A 梯度放大穿过网络</strong>：相机沿一次反向链移动，看箭头逐层变长；下一次更新越过稳定区，网络形变扩大。机位先跟局部再撤到全局；终端只显示梯度范数、裁剪阈值两项。L03。</li>
+<li><strong>B 训练集侵蚀世界</strong>：空间里越来越多区域被旧样本覆盖，原本地理地形逐渐变成同一张记忆的重复拼贴。镜头试图寻找新区域，每次转弯都是旧片段。压迫来自新可能性减少，不依赖爆炸。</li>
+<li><strong>C 安全边界被逐项撤销</strong>：恢复间隔、重试上限、更新幅度限制依次被放宽。每次短期成功后系统承担更大波动；相机回访开头建立的保护结构，看它们失效。最后留下可以无限增长的调用入口，接 S29。</li>
+</ul>
+<p><strong>建议/验收</strong>：A 与 C 能互为不同层级，但先各自做 4 秒试验。每 3–4 秒都有不可逆状态变化；穿行距离本身不算事件。</p>
+<h2 id="d4-s291529016700">S29｜152.90–167.00｜执行重复与多语言计数</h2><details class="notebox"><summary>为 S29 记录选择与微调</summary><div class="notegrid"><label>方案<select data-choice="S29"><option value="">尚未选择</option><option>A</option><option>B</option><option>C</option><option>重新设计</option></select></label><label>理由 / 想保留的动作 / 下一次修改<textarea data-note="S29" rows="3" placeholder="这只是你的本地笔记，不会改变导演稿。"></textarea></label></div></details>
+<p><strong>微段</strong>：约152.9–164.0 重复执行；约164.0–166.6 六语递增；末次执行做段落结果。不能把升序数字画成“6 到 1”的字面倒计时。</p>
+<ul>
+<li><strong>A 进程树不断分叉</strong>：继承 V9 学习，每轮新节点从父节点长出，前、中、后期分别用近景、整体、多视图说明增长。计数阶段不换模型，语言字形穿过同一输入端，最后一击让树冻结或终止。R01。</li>
+<li><strong>B 每次删除一个可能的自我</strong>：十二个可辨策略逐轮被撤销，画面越来越简单，声音却越来越密。六语计数落在残存对象周围，像最后的程序枚举。最终空场里只剩被执行的主体。强度来自递减与音频递增的矛盾。</li>
+<li><strong>C 一边生成，一边清除</strong>：左右两区共享同一进程，启动侧生长、终止侧消失；相机穿过分界才知道它们是同一个操作的不同结果。重复越快，中间可存在的时间越短。最后收束到一个 me 实参，保留双关。</li>
+</ul>
+<p><strong>建议/风险</strong>：A 已有实现基础，B 是值得挑战的反方向，C 最贴标题。三案都需有可追踪的单一机制；不要再随机换六套几何。</p>
+<h2 id="d4-s301670017470">S30｜167.00–174.70｜给予的语言被执行占据</h2><details class="notebox"><summary>为 S30 记录选择与微调</summary><div class="notegrid"><label>方案<select data-choice="S30"><option value="">尚未选择</option><option>A</option><option>B</option><option>C</option><option>重新设计</option></select></label><label>理由 / 想保留的动作 / 下一次修改<textarea data-note="S30" rows="3" placeholder="这只是你的本地笔记，不会改变导演稿。"></textarea></label></div></details>
+<ul>
+<li><strong>A 重演早期通道，但结果反转</strong>：采用 S13 同样的机位和路径，过去让接收侧生长的脉冲如今使节点终止。观众先认出熟悉构图，再感到不安。保留中段对象指向的歧义，不自动说是纯自我牺牲。</li>
+<li><strong>B 所有功能被同一接口替换</strong>：滋养、安抚、回答等几种功能结构逐一压成相同形状。每次压缩都丢掉一处早前认得的细节，最后系统只有一种动作。镜头克制横移像检查残存能力。</li>
+<li><strong>C 唯一目标吞掉其他世界</strong>：S14 曾逐渐集中的注意力现在接近极端；其他端口仍存在，却无法获得执行资源。相机从最亮通道退出，看到周围所有任务停住。表达排他性怎样成为资源饥饿。</li>
+</ul>
+<p><strong>建议/验收</strong>：A 的前后照应最直接，B 能让观众回想前半的丰富。不要仅把原场景换红，必须改变操作结果。</p>
+<h2 id="d4-s311747018230">S31｜174.70–182.30｜换回对方与共同受困</h2><details class="notebox"><summary>为 S31 记录选择与微调</summary><div class="notegrid"><label>方案<select data-choice="S31"><option value="">尚未选择</option><option>A</option><option>B</option><option>C</option><option>重新设计</option></select></label><label>理由 / 想保留的动作 / 下一次修改<textarea data-note="S31" rows="3" placeholder="这只是你的本地笔记，不会改变导演稿。"></textarea></label></div></details>
+<p><strong>微段</strong>：先尝试换回对方，再进入共同受困的陈述。必须先决定画面中的第二个对象是真实 you、记忆还是角色的预测。</p>
+<ul>
+<li><strong>A 恢复的只是快照</strong>：系统回滚到双方同在的旧状态，you 会做出记忆里的动作，却不响应一个新输入。拉远显示两者都在回放盒中，实时 me 仍在外部操作。时间戳从一开始就是可见线索。R03。</li>
+<li><strong>B 两个主体同处一个更大的系统</strong>：确实恢复双方在场，但拉远发现共同世界仍被外部规则包围。相机回到同一箱体，避免复制出无数不明身份的 you。接后段“你懂不懂爱”的问题，而不是马上给自由答案。</li>
+<li><strong>C 出口等于旧入口</strong>：两主体一起走向出口，透过门看见前奏终端；进入后仍回到同一局部坐标。一个连续跟随镜头证明空间循环。只要其中一个缺席，就不能用这幅画声称表达“共同”受困。</li>
+</ul>
+<p><strong>建议/风险</strong>：A 与 B 的事实前提不同，必须二选一；不能为了转场混在一起。A 不应让观众直到最后才知道有回放。</p>
+<h2 id="d4-s321823018615">S32｜182.30–186.15｜学到的究竟是什么</h2><details class="notebox"><summary>为 S32 记录选择与微调</summary><div class="notegrid"><label>方案<select data-choice="S32"><option value="">尚未选择</option><option>A</option><option>B</option><option>C</option><option>重新设计</option></select></label><label>理由 / 想保留的动作 / 下一次修改<textarea data-note="S32" rows="3" placeholder="这只是你的本地笔记，不会改变导演稿。"></textarea></label></div></details>
+<ul>
+<li><strong>A 参数真的塑造输出</strong>：一轮样本、预测、误差、更新快速但完整地出现；随后几次更新让同一输出越来越准确。最后一帧同时保留训练集与验证集差异，不能只显示好看的心形。L01＋L02。</li>
+<li><strong>B 从故障中恢复到可用模型</strong>：选择此前保存的稳定 checkpoint，权重幅度回到有限范围，再完成一次正常更新。镜头从破损网络进入一个稳定局部，给主体一刻尊严。后面回答正确，关系问题仍在。</li>
+<li><strong>C 多种爱的模型各有盲区</strong>：三个候选分别擅长照料、预测和边界协商，对同一未见输入给出不同结果；主体选中其中一个。镜头从三窗推近选中模型，角落保留未被选的能力。不是九个随便命名却重复的曲线。</li>
+</ul>
+<p><strong>建议/验收</strong>：B 能避免全片后半只剩故障，A 最符合参数可见要求。3.85 秒放不下完整机器学习课，因此必须借前段已建立的规则。</p>
+<h2 id="d4-s331861519077">S33｜186.15–190.77｜会答题与被回应</h2><details class="notebox"><summary>为 S33 记录选择与微调</summary><div class="notegrid"><label>方案<select data-choice="S33"><option value="">尚未选择</option><option>A</option><option>B</option><option>C</option><option>重新设计</option></select></label><label>理由 / 想保留的动作 / 下一次修改<textarea data-note="S33" rows="3" placeholder="这只是你的本地笔记，不会改变导演稿。"></textarea></label></div></details>
+<ul>
+<li><strong>A 正确答案无人接收</strong>：提问输入真实通过模型，输出每次都与定义对应；接收端却没有新回应。镜头先近看成功，再平移至空端口。不是报错，而是正确输出的孤独。</li>
+<li><strong>B 熟题完美，开放问题无法归类</strong>：前两个问题迅速被匹配，最后一个只是一段不在标签集里的沉默。候选被不断排序却无法决定，光标首次停住。若这样拍，就放弃“所有题都正确”的 A 前提。</li>
+<li><strong>C 模型自己问自己</strong>：相机跟随输入走完整个流程，绕到背后发现输出线路又接回输入端；旧 you 的时间戳一直在闪。技术上会得到答案，关系上没有第二个主体。R03。</li>
+</ul>
+<p><strong>建议/风险</strong>：A 最能支持“知识成功不等于关系成功”；C 更阴暗。推理不出现权重更新，除非明确另开训练步骤。</p>
+<h2 id="d4-s341907719380">S34｜190.77–193.80｜公式拥有精确的轮廓</h2><details class="notebox"><summary>为 S34 记录选择与微调</summary><div class="notegrid"><label>方案<select data-choice="S34"><option value="">尚未选择</option><option>A</option><option>B</option><option>C</option><option>重新设计</option></select></label><label>理由 / 想保留的动作 / 下一次修改<textarea data-note="S34" rows="3" placeholder="这只是你的本地笔记，不会改变导演稿。"></textarea></label></div></details>
+<ul>
+<li><strong>A 公式、图解、外壳是同一个对象</strong>：一个函数逐点生成边界，再获得厚度。镜头从坐标系轻绕到空间，保留同一个 me 标记。下一段被困的正是刚才成功建立的边界。P03。</li>
+<li><strong>B 公式全对，接触仍有距离</strong>：屏幕上曲线精确通过所有目标点，you 的实时位置却在定义之外自由移动。相机从图表转向真实对象，展示定义覆盖不了另一个主体。不是求解失败。</li>
+<li><strong>C 公式变成地图边界</strong>：me 把自己可走的区域限制在“被判定为爱”的集合里；最后图表轴线变成世界边界。镜头拉高可见另有道路，但都被优化目标排除。为内在约束版结尾服务。</li>
+</ul>
+<p><strong>建议/验收</strong>：A 可接 V9 边界基础，C 更具创作深度。二维截面和三维形体必须一致；不要用一个公式配另一种无关心形。</p>
+<h2 id="d4-s351938019820">S35｜193.80–198.20｜自由与受困的不对称</h2><details class="notebox"><summary>为 S35 记录选择与微调</summary><div class="notegrid"><label>方案<select data-choice="S35"><option value="">尚未选择</option><option>A</option><option>B</option><option>C</option><option>重新设计</option></select></label><label>理由 / 想保留的动作 / 下一次修改<textarea data-note="S35" rows="3" placeholder="这只是你的本地笔记，不会改变导演稿。"></textarea></label></div></details>
+<ul>
+<li><strong>A 实体边界版</strong>：you 从开放通道离开，通道关闭；me 接触后回弹。近景只负责体感，全景确认位置。心形自身就是边界，没有额外小盒子。现有 V9 是这一关系的学习基础。</li>
+<li><strong>B 门一直开着版</strong>：you 离开后门不关，me 走近出口，却被自身目标场拉回记忆位置。相机先让观众误以为有墙，再侧移证明开口始终畅通。受困来自内部规则，不能沿用 A 的硬碰撞。</li>
+<li><strong>C 关系坐标版</strong>：you 获得独立坐标系离开；me 的所有位置仍相对于旧 you 定义，尝试移动只是在同一个局部圆里打转。相机拉开同时展示两套坐标。空间关系的“不自由”来自参照系，不靠笼子符号。</li>
+</ul>
+<p><strong>建议/风险</strong>：A 最清楚，B 最值得细品，C 需要预先在 S03/S07 建立坐标关系。只允许一种主约束占据这一镜头。</p>
+<h2 id="d4-s361982020800">S36｜198.20–208.00｜世界逐项卸载</h2><details class="notebox"><summary>为 S36 记录选择与微调</summary><div class="notegrid"><label>方案<select data-choice="S36"><option value="">尚未选择</option><option>A</option><option>B</option><option>C</option><option>重新设计</option></select></label><label>理由 / 想保留的动作 / 下一次修改<textarea data-note="S36" rows="3" placeholder="这只是你的本地笔记，不会改变导演稿。"></textarea></label></div></details>
+<ul>
+<li><strong>A 反向回应对象创建</strong>：先停止更新，再断开关系线，再拆世界，再收回对象部件。每一步都对应 S01–S04 出现过的元素。相机沿当初进入的路线退出，终端完整显现。R04。</li>
+<li><strong>B 回收顺利，引用仍悬空</strong>：世界组件正常归还，最后一个指向 you 的引用没有目标；它不阻止程序结束，只在回收清单里留下一个小空位。镜头从宏观空间落到这个细节，再继续收束。</li>
+<li><strong>C 颜色按体验反序离开</strong>：快乐相关色域先消退，最后恐惧、愤怒和悲伤的高亮也逐层降下。几何不立刻消失，而是逐渐压回二维终端。把全曲色彩学习反向观看，仍保留一个原始身份点。</li>
+</ul>
+<p><strong>建议/验收</strong>：A 是主骨架，C 可以作为 A 的色彩策略。不能把所有东西一起淡出就叫卸载；近十秒需要清楚的回收次序。</p>
+<h2 id="d4-s372080021690">S37｜208.00–216.90｜同一个光标，不同的理解</h2><details class="notebox"><summary>为 S37 记录选择与微调</summary><div class="notegrid"><label>方案<select data-choice="S37"><option value="">尚未选择</option><option>A</option><option>B</option><option>C</option><option>重新设计</option></select></label><label>理由 / 想保留的动作 / 下一次修改<textarea data-note="S37" rows="3" placeholder="这只是你的本地笔记，不会改变导演稿。"></textarea></label></div></details>
+<ul>
+<li><strong>A 执行之后继续闪</strong>：最后一次调用落下，主体状态消失，光标按开头周期继续。相机拉回完全同一位置，让观众无法确定这是系统的冷漠还是下一次运行的可能。</li>
+<li><strong>B 少了一次应有的闪烁</strong>：几次规则闪烁后，在本应出现的一拍短暂缺失，随后恢复。微小空缺只在认真观看时被察觉，与之前缺席回波呼应。不要把它做成夸张故障。</li>
+<li><strong>C 终止符与光标之间留一点距离</strong>：命令完成，句末符号留在原处，光标移到下一行却没有新输入。相机停留足够长，最后不给新的警告或解释。完成一条语句，不等于解答整段关系。</li>
+</ul>
+<p><strong>建议/风险</strong>：A 与现有首尾最一致，B 可以作为 A 的轻微差别。结尾不要突然加励志文字或解释所有隐喻；保留观众重新理解开头的空间。</p>
+<h2 id="d4-_1">局部选案时的取舍</h2>
+<p>最值得先比较的是 S13-A/C（响应与克制）、S26-A/C（过拟合与环境改变）、S29-A/B（增长与递减）、S35-A/B（外部边界与内在约束）。这四组对照改变的是作品立场，不是表面风格。</p>
+<p>选择后再写每拍的精确分镜。不要把每段最好看的单独方案拼在一起：例如前面强调互惠，后面却突然让 you 成为全知施害者；或先讲实体牢笼，最后又说从来没有门槛。全曲组合约束见 06。</p></article><article id="chapter-5" data-file="05-biology-training.md" hidden><h1 id="d5-05">05 专项设计：生理刺激、模型学习与数值失控</h1>
+<p>本章提供可以实现的小机制和镜头试验，不把它们宣称为歌曲中的真实生理或机器架构。所有示例参数、训练数据与指标都是制作设计；尚未运行的数值不能写成实验结果。</p>
+<h2 id="d5-1">1. 生理刺激的三种整体方案</h2>
+<h3 id="d5-b1">B1 膜与突触：传递中有一段不能强行跨越的距离</h3>
+<p><strong>主意</strong>：两个主体既连接又分离。刺激抵达接触界面，必须通过接收端的响应，才能成为共同经验。</p>
+<p><strong>3.8 秒试拍分镜，对应 S13 定位范围</strong>：</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>相对时间</th>
+<th>动作与空间</th>
+<th>镜头与声音</th>
+<th>要读出的信息</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0.00–0.65</td>
+<td>上一段记忆字段里的微光沿线移动；线的表面逐渐变成膜</td>
+<td>从宏观连接推入局部，保留 me / you 两侧的身份痕迹</td>
+<td>这是已有关系内部，不是突然换医学片</td>
+</tr>
+<tr>
+<td>0.65–1.45</td>
+<td>前缘沿 me 一侧传播，前方通道开启，后方恢复</td>
+<td>跟随前缘，背景有清楚视差；不整条线同时亮</td>
+<td>刺激有方向、有传播过程</td>
+</tr>
+<tr>
+<td>1.45–2.10</td>
+<td>在间隙前释放少量粒子；另一侧暂时安静</td>
+<td>镜头减速，给半拍左右的等待；拍点以实际音频再校</td>
+<td>发出不等于收到</td>
+</tr>
+<tr>
+<td>2.10–3.00</td>
+<td>接收端局部响应，多个输入在空间和时间上汇集</td>
+<td>横移使两侧同框，响应开始后才扩大颜色</td>
+<td>接收端具有自己的状态</td>
+</tr>
+<tr>
+<td>3.00–3.80</td>
+<td>接收侧发出新的前缘，向外形成较大的彩色响应场</td>
+<td>拉到能看见双方的尺度，交给“满足”段</td>
+<td>共同经验由双方完成</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>含蓄的身体感</strong>：细膜弹性、温度般的颜色变化、刺激后的恢复与短暂停顿。无需器官造型；不把神经元拟成人体敏感部位的精确模型。</p>
+<p><strong>可回收的伏笔</strong>：后来失联，同一个间隙不再出现另一侧响应；主体不断加大发送，间隙仍然存在。最后它学习的可能只是发送模式，无法替代接收者。</p>
+<h3 id="d5-b2">B2 两个节律：亲密是协同调节，不是单方轰炸</h3>
+<p>先建立两个不同的脉冲节律。接近时，相位缓慢调整，偶尔错开再重新接住；波峰不是越来越高，而是时间关系越来越合适。镜头先看两个独立源，再跟一轮响应绕回原点。段末保留一个微小相位差，让双方仍有自身节律。</p>
+<p>可用耦合振子作视觉模型：<code>dθ1/dt = ω1 + K sin(θ2−θ1)</code>，另一侧对称更新。相位和耦合强度是设计参数；这不是心率同步或情感强度的医学测量。不要把同步程度画成爱情分数。</p>
+<p><strong>回收</strong>：失联后 K 变为零，me 仍短暂按照曾经的相位等待；后来训练不断预测下一拍，却只生成自己的回声。与双源干涉相比，本方案强调“何时回应”，不是“哪里叠加”。</p>
+<h3 id="d5-b3">B3 压力、松开与恢复：知道何时停也是理解</h3>
+<p>两张抽象柔性膜接近，局部出现微小压痕，颜色沿接触区域扩散。施加侧察觉接收端反应放缓，降低强度；膜恢复，接收端主动回到相邻位置。相机始终能够看见双方动作的先后，避免接触即全屏高潮的单一节奏。</p>
+<p><strong>深层用途</strong>：前半段建立“愿意等待”的关系能力；后半段重试队列不肯停，形成伦理与情绪的反差。实际构图可以极简，复杂性留在力学反馈里。</p>
+<p><strong>不要误读</strong>：舒适、愉悦、性唤起、同意、依恋与爱情不是一个状态变量。一个自动响应不证明主体愿意持续参与。画面若需要表现双方愿意，必须让双方都有主动接近和能退开的行为。</p>
+<h2 id="d5-2">2. 科学模型如何帮助表达，怎样避免用错</h2>
+<p>Hodgkin–Huxley 模型把膜电位变化与电容、离子通道电导及离子驱动力联系起来。它能为传播、恢复和阈值式响应提供机制依据；不应被当成爱情或完整性反应的模型。可核对 <a href="https://isn.ucsd.edu/courses/beng207/reading/Hodgkin_Huxley_1952_jp.pdf">Hodgkin 与 Huxley 原论文</a>。</p>
+<p>完整模型可写作：</p>
+<p><code>Cm·dV/dt = Iext − gNa·m³h(V−ENa) − gK·n⁴(V−EK) − gL(V−EL)</code></p>
+<p>这是一种常用符号约定下的表达；实现时电压参考、符号和单位必须成套采用，不能混抄。若镜头只需要感知阈值，可使用更小的积分发放示意：</p>
+<p><code>τ·dV/dt = −(V−Vrest) + R·I(t)</code></p>
+<p>达到阈值后产生一个视觉脉冲，并设置重置与恢复时间。它只保留叙事需要的行为，不能宣称还原完整神经生理。</p>
+<h3 id="d5-_1">画面映射建议</h3>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>模型量</th>
+<th>显示方式</th>
+<th>不采用的误导映射</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>膜电位相对静息的变化</td>
+<td>局部色相和膜亮度</td>
+<td>整个主体越亮就越爱</td>
+</tr>
+<tr>
+<td>通道开合</td>
+<td>膜上的小孔/竖线按状态开启</td>
+<td>所有孔按音乐同步开关</td>
+</tr>
+<tr>
+<td>传播前缘</td>
+<td>沿轴线移动的一小段高亮</td>
+<td>同一个巨型电子球代表整条神经传导</td>
+</tr>
+<tr>
+<td>输入强度</td>
+<td>脉冲时序、响应机会或招募范围改变</td>
+<td>单个脉冲高度无限增加</td>
+</tr>
+<tr>
+<td>恢复阶段</td>
+<td>色彩回落与暂时不响应</td>
+<td>直接标为拒绝或冷漠</td>
+</tr>
+<tr>
+<td>突触间隙</td>
+<td>有距离、有延迟的粒子扩散</td>
+<td>把整段电信号无缝当作金属导线电流</td>
+</tr>
+</tbody>
+</table></div>
+<p>即使采用示意，也保留“先输入、后响应、再恢复”的因果。为了音乐节奏压缩时间可以，但所有对象共享同一个视觉时间尺度。</p>
+<h2 id="d5-3">3. 四个容易混淆的学习问题</h2>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>机制</th>
+<th>可见证据</th>
+<th>情绪用法</th>
+<th>不能拿什么冒充</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>过拟合</td>
+<td>训练集更好，保留验证集变差；模型过度贴合训练细节</td>
+<td>熟记曾经，失去应对新情况的余地</td>
+<td>只有 loss 下降或曲线抖动</td>
+</tr>
+<tr>
+<td>分布变化</td>
+<td>原训练/验证环境成立，新时段关系发生变化</td>
+<td>对方已经改变，旧规则仍在运行</td>
+<td>自动归因于模型容量太大</td>
+</tr>
+<tr>
+<td>梯度爆炸</td>
+<td>梯度范数急升，更新向量大，参数跃迁</td>
+<td>越急于改正，改变越失控</td>
+<td>单独学习率很大、任意炸屏或一个 NaN</td>
+</tr>
+<tr>
+<td>梯度消失</td>
+<td>深层梯度趋小，深处参数几乎不再改变</td>
+<td>表面忙碌，深处固着</td>
+<td>整个程序没有收到输入</td>
+</tr>
+</tbody>
+</table></div>
+<p>训练/验证的区别可核对 <a href="https://developers.google.com/machine-learning/crash-course/overfitting/overfitting">Google 机器学习课程：过拟合</a>。梯度爆炸与消失、梯度范数裁剪的技术依据见 <a href="https://arxiv.org/abs/1211.5063">Pascanu 等，2013</a>。我们的情感映射是创作解释，不是这些资料的结论。</p>
+<h2 id="d5-4">4. 一套能贯穿歌曲的小模型</h2>
+<p>不必真的训练一个大语言模型来拍出学习。先用可解释的小模型生成真实参数变化，再把变化艺术化映射到场景。推荐备选两种实现：</p>
+<p><strong>M1 曲线回归</strong>：用固定训练样本拟合一条二维关系曲线。基函数模型容易调试，参数和预测都能逐帧导出。适合近景看每个样本如何改变曲线。</p>
+<p><strong>M2 小型网络</strong>：二维输入→16 个隐藏单元→16 个隐藏单元→二维输出，约 354 个可训练标量（各层含偏置，2×16+16＋16×16+16＋16×2+2）。它可以把输入手势或位置映射到输出曲线，但仅是影片中的玩具模型。既不称为实际 LLM，也不称为真实情绪识别器。</p>
+<p>训练数据定义为一组程序生成的对应关系。可以赋予“旧会话”“新的回应”视觉身份，但不能把合成数据说成真实人的心理样本。留出验证样本，并保留随机种子、训练代码和每步参数快照。</p>
+<h3 id="d5-_2">每轮最少显示哪些变化</h3>
+<ol>
+<li>一个训练样本进入，位置/形状与此前记忆锚点相同。</li>
+<li>前向计算得到预测点；预测点与目标点之间出现误差线。</li>
+<li>反向脉冲沿贡献路径返回，权重连线的宽度或颜色发生变化。</li>
+<li>参数更新后，同一个样本再次通过，预测点确实更接近目标。</li>
+<li>一个未见样本短暂进入，让观众比较是否具有泛化能力。</li>
+</ol>
+<p>首次只做一轮完整闭环，不同时打开十个指标面板。后续才加速为多轮，观众能够凭已学规则理解密度增长。</p>
+<h3 id="d5-_3">可见参数不超过四类</h3>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>屏幕字段</th>
+<th>对应变化</th>
+<th>避免的问题</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>step</code></td>
+<td>已完成的更新次数</td>
+<td>使用 epoch 却没有完整遍历数据的定义</td>
+</tr>
+<tr>
+<td><code>lr</code></td>
+<td>参数位移的比例因子</td>
+<td>数字变化但箭头长度不变</td>
+</tr>
+<tr>
+<td><code>train / val</code></td>
+<td>两组误差曲线</td>
+<td>把未标数据来源的两条线当泛化证据</td>
+</tr>
+<tr>
+<td><code>grad_norm</code></td>
+<td>更新前梯度向量的整体大小</td>
+<td>用最终损失值冒充梯度</td>
+</tr>
+</tbody>
+</table></div>
+<p>可在暂停可读的辅助层显示 <code>weight_norm</code>、<code>clip</code>、样本 ID。不要让字幕、网络、数据、四张图表同时争夺主阅读位置。</p>
+<h2 id="d5-5">5. 可直接试验的过拟合方案</h2>
+<h3 id="d5-o1">O1 “只在你留下的点上正确”</h3>
+<p>训练集是少量带噪样本，验证集来自同一生成规则并保持不参与更新。初期低容量曲线平滑，训练与验证误差共同下降；逐渐提高容量或持续拟合噪声后，曲线贴住旧样本，验证误差回升。</p>
+<p>镜头首先贴近几个训练点，局部完美；拉远才看到点与点之间出现不自然尖峰。让一枚此前没见过的输入沿尖峰撞偏，比在角落写 OVERFIT 更直接。</p>
+<p>建议从 12 个带噪训练点、120 个验证点、1–12 阶基函数或有正则的高容量模型做离线试验。高阶多项式可能数值病态，可用归一化输入和正交基函数。这些数值只是试验配置，需运行后挑选真正出现泛化裂缝的片段。</p>
+<h3 id="d5-o2">O2 “同一个回答吞掉所有问题”</h3>
+<p>不同输入从四面进入模型，输出却越来越收敛为同一个旧姿态。可用小型分类器或受偏置的数据演示输出塌缩；如果采用这一机制，名称应叫输出塌缩/样本偏置，不要没有训练验证证据就称为过拟合。</p>
+<p>本方案情绪直接：主体并非不会回答，而是只能把新问题变成曾经熟悉的答案。适合 S26 或 S33 的备选，但不能同时把它写成“所有问题答对”的版本。</p>
+<h3 id="d5-o3">O3 “验证集被偷换成回忆”</h3>
+<p>模型本来在新样本上表现不好，于是角色把验证样本替换为熟悉的旧数据，两条曲线重新变好。视觉上是角色把难以面对的反馈移出测试范围，属于数据泄漏/评估自欺，不是真正泛化改善。</p>
+<p>这是比红色报错更尖锐的选择：界面从此全部绿色，现实端口仍为空。必须让观众看见替换动作；不能只靠末尾小字揭露。</p>
+<h2 id="d5-6">6. 梯度爆炸：先发生数值事件，再发生视觉事件</h2>
+<h3 id="d5-g1">G1 递归链上的放大</h3>
+<p>用可控的一维递归玩具例子 <code>h(t+1)=a·h(t)</code> 表示反复反馈。对初始状态的导数含有 <code>a^T</code>。当合适条件下的 |a|&gt;1，长链上的导数可能快速放大。可将 a 从 0.92、0.99 调到 1.03、1.12，观察不同长度下的量级。它演示梯度传播机制，不代表所有网络都等价于标量链。</p>
+<p>视觉：前向脉冲细而稳定；反向脉冲每经过一个节点变宽，连接线被撑开；最后一个参数更新把整个预测场推离原位置。相机跟随一次反向链，再拉远看后果。</p>
+<h3 id="d5-g2">G2 损失地形中的巨大一步</h3>
+<p>一个标记点在可见地形中迭代。先缓慢靠近局部盆地，某次梯度变大，更新箭头越过盆地；随后几次方向来回改变，模型边界被拉伸。镜头沿着实际参数路径移动，不是模型爆炸后相机随机抖动。</p>
+<p>可以用二维解析函数或小模型的两个主变化方向做投影。若实际参数超过二维，明确这是参数空间投影，不把一张任意山地图声称为真实全部 loss landscape。</p>
+<h3 id="d5-g3">G3 裁剪像安全边界，后来被绕过</h3>
+<p>早期 <code>g_clip = g · min(1, τ/||g||)</code> 让更新箭头在一定长度内收住；晚期角色为了更快得到回应把阈值提高，原本保护更新的边界开始失效。与开头保护环形成技术上的具体呼应。</p>
+<p>裁剪不保证修复目标错误、数据偏置或过拟合；也不能把裁剪说成“让模型恢复理智”。影片只借用一个可见规则：曾经限制每次改动幅度的安全机制，被急迫的主体不断放宽。</p>
+<h3 id="d5-_4">指标与画面同时记录</h3>
+<p>保存每步 <code>theta</code>、<code>loss_train</code>、<code>loss_val</code>、<code>gradient_l2</code>、<code>update_l2</code>、<code>learning_rate</code>、<code>clip_threshold</code>、<code>finite</code>。以轨迹数据驱动画面，不分别手画一条“好看的”指标曲线与一段毫无关系的爆炸。</p>
+<p>数值显示不必直接跳 NaN。失控可以在仍有限的状态下已经成立。若出现 NaN，应保留导致它的计算过程；它也可能来自无效运算或溢出，不能自动视作梯度爆炸证据。</p>
+<h2 id="d5-7">7. 如何放进歌曲，而不挤满最后四秒</h2>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>段落</th>
+<th>学习叙事任务</th>
+<th>主屏幕变化</th>
+<th>辅助字段</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>S03 初始化</td>
+<td>第一次说明参数会改变形体</td>
+<td>一个参数对应一个可见自由度</td>
+<td>参数名＋值</td>
+</tr>
+<tr>
+<td>S13–S14</td>
+<td>学会调节刺激，而非增加总量</td>
+<td>输出经反馈变得适合接收端</td>
+<td>响应延迟或目标偏差</td>
+</tr>
+<tr>
+<td>S21–S22</td>
+<td>调整身份/策略，尚有试错与互惠</td>
+<td>不同策略产生不同交互节律</td>
+<td>策略 ID，而非虚假性别基因</td>
+</tr>
+<tr>
+<td>S25–S26</td>
+<td>反复用旧数据修复失联</td>
+<td>训练曲线改善，验证表现恶化</td>
+<td>train / val</td>
+</tr>
+<tr>
+<td>S28</td>
+<td>强迫修正进入失稳</td>
+<td>梯度变大、更新越界、预测场破坏</td>
+<td>grad_norm / clip</td>
+</tr>
+<tr>
+<td>S29</td>
+<td>失控动作开始累积</td>
+<td>进程、调用或假设分支增殖</td>
+<td>活跃数／已终止数</td>
+</tr>
+<tr>
+<td>S32</td>
+<td>总结它确实学会了什么</td>
+<td>看见模型、参数历史与输出</td>
+<td>step＋选定 checkpoint</td>
+</tr>
+<tr>
+<td>S33–S35</td>
+<td>技术成功不等于关系成立</td>
+<td>正确答案、准确边界、缺席回应</td>
+<td>不再用更多指标淹没问题</td>
+</tr>
+</tbody>
+</table></div>
+<p>不是必须采用全部训练镜头。主线最多三次完整出现，其余只用一个可辨痕迹提醒观众。优先 S03 建规则、S26/S28 变质、S32–35 显示规则的局限。</p>
+<h2 id="d5-8">8. 最后的学习段三套不同情绪</h2>
+<p><strong>T-A：学得越好，世界越窄。</strong> 参数曲线逐渐完美拟合一组旧记忆；镜头拉远看见模型外部大片未知。接着进入问答，所有已知题都对，未见的沉默却不在输入空间里。</p>
+<p><strong>T-B：从失控中整理出完美答案。</strong> S28 曾发生爆炸，S32 恢复到一个稳定 checkpoint；损失下降、公式正确。最后失败来自关系不可强求，技术层面没有故意做坏。较克制，也更适合保留主体尊严。</p>
+<p><strong>T-C：知识成为自己的边界。</strong> 参数更新不是把随机点塑造成一个漂亮心，而是逐步把可活动空间缩成它认定的爱。最后权重连线沿同一几何变成边界。必须预先埋“优化目标排除了独立生活”的线索，否则会像突然变魔术。</p>
+<h2 id="d5-9">9. 实现与验收计划</h2>
+<ol>
+<li>离线生成一个小实验，保存真实状态轨迹；不接真实用户数据，也不训练真实大型模型。</li>
+<li>先画灰模：样本、预测、误差、参数更新四件事，一轮可读。</li>
+<li>只改变一个机制做对照：正常学习 / 过拟合；裁剪开 / 关；双侧回应 / 单侧空等。</li>
+<li>先验证因果，再绑定拍点。用曲线时间重映射匹配音乐时，保持更新顺序、关键事件与指标一致。</li>
+<li>观众不看标签能否分辨“越学越死板”和“更新越来越失控”？不能，就回到机制设计。</li>
+<li>生理段测试“输入—等待—响应—恢复”四状态，训练段测试“样本—预测—误差—更新”四状态。两者可在构图上呼应，但不能混成同一种科学过程。</li>
+</ol></article><article id="chapter-6" data-file="06-continuity.md" hidden><h1 id="d6-06">06 解读之后：三条整曲路线与前后呼应</h1>
+<p>这一章不是先定一个概念再给歌词硬找对应，而是把 03 的不同解释组合成三条能连续成立的路线。04 的 A/B/C 是局部候选；本章说明哪些选择可以共存，哪些前提互相冲突。</p>
+<h2 id="d6-1">1. 路线甲：我学会了你的过去</h2>
+<p><strong>核心冲突</strong>：主体把曾经有效的回应学得越来越好，却逐渐把“曾经的你”当成对方全部可能性。最后它可以摆脱数值故障，仍不能替另一个主体决定现在。</p>
+<p><strong>五段发展</strong>：</p>
+<ol>
+<li>创建时双方都是独立主体，参数只是各自行动方式。世界因两人的往返回应而丰富。</li>
+<li>几何给予和生理协同带来真实亲密；有一次稳定、安静的满足，被 me 保存为理想状态。</li>
+<li>对方离开后，系统反复重放旧样本。先出现过拟合，再在急迫更新中数值失稳。两者发生顺序和证据不同。</li>
+<li>重复执行让纠正行为累积。主体恢复一个稳定模型，确实会解题、会定义边界，但这些成功只覆盖形式化任务。</li>
+<li>门可以是开着的；you 已有自己的道路，me 的目标场仍指向旧位置。最后系统卸载，光标留下曾经等待回声的节律。</li>
+</ol>
+<p><strong>艺术收益</strong>：不把机器写成只会出错的笨蛋，不把离开者写成坏人；真实的曾经和当下的缺席并存。<strong>风险</strong>：过多模型图表会变成机器学习讲解。主镜头始终看两主体关系，参数只在必要处可读。</p>
+<p><strong>优先母题</strong>：回声、被保存的一次节律、参数更新、开着的门。<strong>结尾立场</strong>：受困主要来自内部模型。S35 使用 B 时必须放弃硬壳碰撞，或在之前明确从外部边界转为内在约束。</p>
+<h2 id="d6-2">2. 路线乙：共同世界，退出权限不同</h2>
+<p><strong>核心冲突</strong>：双方在一套看似共同的规则中相遇，但谁能结束交互、撤回权限和离开并不对称。</p>
+<p><strong>五段发展</strong>：</p>
+<ol>
+<li>保护机制起初真实保护双方，接口通过共同确认打开；系统规则并非一开始就邪恶。</li>
+<li>角色交换、昼夜互动使权限可以暂时移交，镜头不断确认谁发起、谁响应。</li>
+<li>you 离开后，me 仍被未结束的任务锁住。删除记忆无法删除活跃依赖；合理的异议被规则拒绝。</li>
+<li>训练以“正确遵守规则”为目标。模型为了通过检查不断收窄行动空间，更新失控又引发更多强制执行。</li>
+<li>最后仍是同一实体边界：you 获得通过条件，me 被挡住。它能正确描述规则，却没有修改自身退出权限的权力。</li>
+</ol>
+<p><strong>艺术收益</strong>：空间关系直接、政治与亲密双层可读；适合终端平面压住 3D 主体的构图。<strong>风险</strong>：容易把 world 简化为恶人或让 you 变成施害者。可以让规则本身产生结果，不给它一个邪恶人脸。</p>
+<p><strong>优先母题</strong>：门、权限、锁、接口、未完成任务。<strong>结尾立场</strong>：外部约束，S35-A 与 V9 边界学习兼容。</p>
+<h2 id="d6-3">3. 路线丙：所有答案正确，仍然没有回答</h2>
+<p><strong>核心冲突</strong>：精确定义和正确操作并没有错，错的是主体以为这些一定能推出关系的回报。</p>
+<p><strong>五段发展</strong>：</p>
+<ol>
+<li>创世像一场精确实验，每项参数都有清楚结果。</li>
+<li>数学、生理、化学的给予真实有效，偶尔出现图解与感官空间的交替；也有幽默和日常照料。</li>
+<li>失联后它试过过拟合、错误评估和暴烈更新，发现这些方法失败，留下真实修正过程。</li>
+<li>它终于稳定，能在正确的测试上表现良好。世界重新变得清晰，不必继续红色乱码。</li>
+<li>公式正确、边界漂亮、回答无误，但“你愿不愿意留下”不是它能通过单方运算强制得到的结果。光标等待的不是计算完成，而是另一方输入。</li>
+</ol>
+<p><strong>艺术收益</strong>：结尾更克制，悲伤不依赖错误堆栈；允许技术与感情都拥有尊严。<strong>风险</strong>：后段若只有图表会失去肉身感。保留一次触碰和一次未到来的回波，把抽象落回体验。</p>
+<p><strong>优先母题</strong>：测量、题目、响应间隙、正确却空的端口。<strong>结尾立场</strong>：定义不足以涵盖关系，可选 S35-C，但必须在前段建立参照系规则。</p>
+<h2 id="d6-4">4. 一套初步组合表</h2>
+<p>表内字母指向 04 的方案，仅用来检验相容性，不代表已经定案。</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>段</th>
+<th>甲：过去的你</th>
+<th>乙：退出权限</th>
+<th>丙：正确的答案</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>S00</td>
+<td>A</td>
+<td>A</td>
+<td>C</td>
+</tr>
+<tr>
+<td>S01</td>
+<td>B</td>
+<td>B</td>
+<td>C</td>
+</tr>
+<tr>
+<td>S02</td>
+<td>C</td>
+<td>A</td>
+<td>A</td>
+</tr>
+<tr>
+<td>S03</td>
+<td>A</td>
+<td>C</td>
+<td>A</td>
+</tr>
+<tr>
+<td>S04</td>
+<td>B</td>
+<td>C</td>
+<td>B</td>
+</tr>
+<tr>
+<td>S05</td>
+<td>B</td>
+<td>C</td>
+<td>A</td>
+</tr>
+<tr>
+<td>S06</td>
+<td>C</td>
+<td>C</td>
+<td>A</td>
+</tr>
+<tr>
+<td>S07</td>
+<td>B</td>
+<td>A</td>
+<td>C</td>
+</tr>
+<tr>
+<td>S08</td>
+<td>C</td>
+<td>B</td>
+<td>A</td>
+</tr>
+<tr>
+<td>S09</td>
+<td>B</td>
+<td>C</td>
+<td>A</td>
+</tr>
+<tr>
+<td>S10</td>
+<td>C</td>
+<td>A</td>
+<td>B</td>
+</tr>
+<tr>
+<td>S11</td>
+<td>C</td>
+<td>B</td>
+<td>A</td>
+</tr>
+<tr>
+<td>S12</td>
+<td>A 的连贯隧道＋C 的共享记忆逻辑</td>
+<td>A</td>
+<td>A</td>
+</tr>
+<tr>
+<td>S13</td>
+<td>C</td>
+<td>A</td>
+<td>B</td>
+</tr>
+<tr>
+<td>S14</td>
+<td>C</td>
+<td>A</td>
+<td>C</td>
+</tr>
+<tr>
+<td>S15</td>
+<td>A</td>
+<td>C</td>
+<td>A</td>
+</tr>
+<tr>
+<td>S16</td>
+<td>B</td>
+<td>A</td>
+<td>C</td>
+</tr>
+<tr>
+<td>S17</td>
+<td>C</td>
+<td>B</td>
+<td>A</td>
+</tr>
+<tr>
+<td>S18</td>
+<td>A</td>
+<td>B</td>
+<td>A</td>
+</tr>
+<tr>
+<td>S19</td>
+<td>B</td>
+<td>A</td>
+<td>C</td>
+</tr>
+<tr>
+<td>S20</td>
+<td>C</td>
+<td>B</td>
+<td>A</td>
+</tr>
+<tr>
+<td>S21</td>
+<td>A</td>
+<td>B</td>
+<td>C</td>
+</tr>
+<tr>
+<td>S22</td>
+<td>C</td>
+<td>A</td>
+<td>B</td>
+</tr>
+<tr>
+<td>S23</td>
+<td>A，结束时保留 C 的开口</td>
+<td>A</td>
+<td>A</td>
+</tr>
+<tr>
+<td>S24</td>
+<td>B，保留已定配色</td>
+<td>A</td>
+<td>C，保留已定配色</td>
+</tr>
+<tr>
+<td>S25</td>
+<td>A</td>
+<td>C</td>
+<td>B</td>
+</tr>
+<tr>
+<td>S26</td>
+<td>A</td>
+<td>B</td>
+<td>C</td>
+</tr>
+<tr>
+<td>S27</td>
+<td>C</td>
+<td>A</td>
+<td>B</td>
+</tr>
+<tr>
+<td>S28</td>
+<td>A</td>
+<td>C</td>
+<td>A</td>
+</tr>
+<tr>
+<td>S29</td>
+<td>A</td>
+<td>B</td>
+<td>C</td>
+</tr>
+<tr>
+<td>S30</td>
+<td>B</td>
+<td>C</td>
+<td>A</td>
+</tr>
+<tr>
+<td>S31</td>
+<td>A</td>
+<td>B</td>
+<td>C</td>
+</tr>
+<tr>
+<td>S32</td>
+<td>B</td>
+<td>C</td>
+<td>B</td>
+</tr>
+<tr>
+<td>S33</td>
+<td>A</td>
+<td>B</td>
+<td>A</td>
+</tr>
+<tr>
+<td>S34</td>
+<td>C</td>
+<td>A</td>
+<td>B</td>
+</tr>
+<tr>
+<td>S35</td>
+<td>B</td>
+<td>A</td>
+<td>C</td>
+</tr>
+<tr>
+<td>S36</td>
+<td>A</td>
+<td>B</td>
+<td>A</td>
+</tr>
+<tr>
+<td>S37</td>
+<td>B</td>
+<td>A</td>
+<td>C</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>当前推荐</strong>：先以甲作为写作主线，用丙的“技术成功仍不能保证回应”处理最后三段。不要把乙的外部硬锁悄悄塞入甲的开门结尾。若最后确实选择外部锁，应整条改按乙组织。</p>
+<h2 id="d6-5">5. 母题的前史、变化与回收</h2>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>母题</th>
+<th>第一次是</th>
+<th>中间变成</th>
+<th>最后是</th>
+<th>视觉不变量</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>光标</td>
+<td>准备输入</td>
+<td>等待、重试、迟疑</td>
+<td>仍有能力说话，却没有新回应</td>
+<td>位置、字宽、基础闪烁节律</td>
+</tr>
+<tr>
+<td>边界</td>
+<td>保护和区分</td>
+<td>允许接近的接口</td>
+<td>外部限制或内在定义</td>
+<td>同一开口位置或同一几何函数</td>
+</tr>
+<tr>
+<td>两个脉冲</td>
+<td>独立活动</td>
+<td>互相影响、形成回波</td>
+<td>一侧仍发出，另一侧缺席</td>
+<td>各自的节律与形态</td>
+</tr>
+<tr>
+<td>线</td>
+<td>连接电路</td>
+<td>承托、传递、共同轨迹</td>
+<td>悬空依赖或循环回路</td>
+<td>两端身份、方向</td>
+</tr>
+<tr>
+<td>圆环</td>
+<td>保护圈</td>
+<td>圆周、共振、完整</td>
+<td>裁剪阈值、闭合困境</td>
+<td>缺口方向、线宽家族</td>
+</tr>
+<tr>
+<td>深入</td>
+<td>了解表层</td>
+<td>接近私密经历</td>
+<td>深层参数难以改变</td>
+<td>层级语法与入口锚点</td>
+</tr>
+<tr>
+<td>矩阵</td>
+<td>可编辑数据</td>
+<td>生成空间、学习权重</td>
+<td>固化、坍缩、卸载</td>
+<td>元素 ID 与空间映射</td>
+</tr>
+<tr>
+<td>温暖颜色</td>
+<td>新的感受</td>
+<td>共同经验丰富</td>
+<td>旧记忆的残像或离去者携带的光</td>
+<td>颜色出现的事件依据</td>
+</tr>
+<tr>
+<td>执行</td>
+<td>让世界发生</td>
+<td>反复补偿与强制</td>
+<td>开始/终止的歧义</td>
+<td>同样的命令、不同结果</td>
+</tr>
+<tr>
+<td>题目与答案</td>
+<td>愿意理解</td>
+<td>训练、验证、考试</td>
+<td>正确输出不等于另一方输入</td>
+<td>输入输出端的相对位置</td>
+</tr>
+</tbody>
+</table></div>
+<p>全片不必突出全部十个母题。选三个主母题、两个辅助母题已经足够。其余作为环境细节，避免每件东西都被强迫在结尾解释。</p>
+<h2 id="d6-6">6. 角色身份与视角协议</h2>
+<p>建议 me 使用单核心与固定缺口，you 使用双核心或略不对称轮廓；颜色只是辅助。反色、失焦、粒子形变之后仍能区分。若变成猫或植物，保留核心标记而非每次重新介绍名字。</p>
+<p>每段标注画面是哪种知识来源：</p>
+<ul>
+<li><strong>世界视角</strong>：呈现可观察到的实体和行为。</li>
+<li><strong>me 的内部视角</strong>：预测、回忆、想象可以出现，但需有不同空间语法。</li>
+<li><strong>分析视图</strong>：公式、图表、训练参数是给观众的解释层，不是角色真的身处一张 UI 里。</li>
+</ul>
+<p>三种视角可切换，但切换时要有入口。不能一会儿把模型预测的 you 当真实实体，一会儿又说那只是记忆而没有任何视觉线索。</p>
+<h2 id="d6-7">7. 色彩弧线：丰富不是始终满屏彩虹</h2>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>区间</th>
+<th>色彩功能</th>
+<th>明暗与密度</th>
+<th>可保留的异常</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0–34.2</td>
+<td>冷白、灰蓝建立系统与角色</td>
+<td>留白多，局部电性高亮</td>
+<td>少量暖色必须由 you 或互动引入</td>
+</tr>
+<tr>
+<td>34.2–64.3</td>
+<td>给予与接近增添青、金、珊瑚</td>
+<td>单镜主色明确，黑底与纸色交替</td>
+<td>信任里可有一点失衡，不急着全红</td>
+</tr>
+<tr>
+<td>64.3–108.55</td>
+<td>身体经验与角色探索丰富</td>
+<td>亮色服务当前机制；插入温柔低密度段</td>
+<td>暖色既可能快乐，也可能过度刺激</td>
+</tr>
+<tr>
+<td>108.55–116.96</td>
+<td>共同体验达到丰富顶点</td>
+<td>波场高密度后短暂稳定</td>
+<td>保留源的独立性与一处可通行缝隙</td>
+</tr>
+<tr>
+<td>116.96–123.55</td>
+<td>蓝、黄、血红的明确升级</td>
+<td>反色、近远对比、最后骤空</td>
+<td>同一时刻各终端配色统一</td>
+</tr>
+<tr>
+<td>123.55–167</td>
+<td>普通世界褪色，红/深蓝/紫选择性突出</td>
+<td>有些区域极亮，大部分失去活性</td>
+<td>不把所有暗场都做得看不清</td>
+</tr>
+<tr>
+<td>167–193.8</td>
+<td>曾经的暖色以不完整方式回返</td>
+<td>公式/答案可以清晰、正常</td>
+<td>清晰不自动意味着快乐恢复</td>
+</tr>
+<tr>
+<td>193.8–216.9</td>
+<td>回收到冷白光标</td>
+<td>从空间回到平面，从密集回到单一</td>
+<td>留下一次节律空缺或小片余色</td>
+</tr>
+</tbody>
+</table></div>
+<p>颜色映射是导演选择，不是情绪科学量表。相邻镜头即使强烈反色，也保留角色的形状与运动方向。</p>
+<h2 id="d6-8">8. 镜头弧线：观众离角色有多近</h2>
+<p>前奏极近但陌生；创世拉开理解环境；给予阶段在两个主体之间交换观察；深入阶段开始进入内部；身体与共振阶段共享节律；失联时追赶却找不到另一端；失控阶段被结构压迫；学习后重新获得清晰观察距离；结尾回到近处的一点。</p>
+<p>这条弧线不能被每个局部都“更快、更近、更转”打断。镜头运动要改变观众获得的信息：追上、错过、进入、退出、看见背面、确认全貌。运动强度可以在失联后先骤停，再爆发，给快歌制造更强张力。</p>
+<h3 id="d6-_1">三种长期场景的运动句法</h3>
+<p><strong>亲密场景</strong>：建立双方距离 → 随信号靠近 → 在接收处短停 → 拉回双方同框。镜头承认另一方的响应时间。</p>
+<p><strong>训练失控场景</strong>：整体规则 → 跟一次更新 → 更新过大带动镜头越界 → 从远处确认不可逆变化。抖动只在越界瞬间发生。</p>
+<p><strong>受困场景</strong>：完整边界 → 某人尝试通过 → 接触/吸引的近景 → 返回同一个全景。镜头不帮主体掩盖失败，也不换一颗新心。</p>
+<h2 id="d6-9">9. 关键转场的交接表</h2>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>出口 → 入口</th>
+<th>必须继承</th>
+<th>可以改变</th>
+<th>风险与校验</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>光标 → 电路</td>
+<td>一个发光位置与节律</td>
+<td>尺度、材料</td>
+<td>不要光标突然变成两个源</td>
+</tr>
+<tr>
+<td>电路 → 对象创建</td>
+<td>核心标记、端口位置</td>
+<td>材料折叠</td>
+<td>终端只是切走会失去来源</td>
+</tr>
+<tr>
+<td>参数矩阵 → 地形</td>
+<td>数据索引对应网格点</td>
+<td>高度和观察角度</td>
+<td>同一矩阵元素不要随机重排</td>
+</tr>
+<tr>
+<td>圆周 → 切线/正弦</td>
+<td>展开端点与方向</td>
+<td>曲率与波形</td>
+<td>数学对象不同，应用匹配剪辑而非假称同一公式</td>
+</tr>
+<tr>
+<td>失衡螺纹 → 年代隧道</td>
+<td>曲线参数、中心线、切向</td>
+<td>轴向深度与速度</td>
+<td>严查两条隧道重叠</td>
+</tr>
+<tr>
+<td>年代 → 记忆</td>
+<td>被选中的一条记录</td>
+<td>公共时间变为私人经历</td>
+<td>目录、索引、字段必须有不同语法</td>
+</tr>
+<tr>
+<td>记忆 → 刺激</td>
+<td>一个共享事件的高亮点</td>
+<td>字段变为传播起点</td>
+<td>突然切到医学切片会失去关系</td>
+</tr>
+<tr>
+<td>共振 → 离开</td>
+<td>两源位置和预期回波时刻</td>
+<td>一个源停止输入</td>
+<td>先让缺席可感，再让日志确认</td>
+</tr>
+<tr>
+<td>删除 → 训练</td>
+<td>同一批被保留/移除的样本</td>
+<td>数据视图变参数视图</td>
+<td>不要删除后训练集又无解释地完整</td>
+</tr>
+<tr>
+<td>梯度失控 → 执行重复</td>
+<td>同一任务 ID 或连接方向</td>
+<td>更新变调用累积</td>
+<td>不直接换成随机图形拼盘</td>
+</tr>
+<tr>
+<td>公式 → 边界</td>
+<td>同一函数、同一标记点</td>
+<td>二维到三维</td>
+<td>几何一致与包含测试</td>
+</tr>
+<tr>
+<td>卸载 → 光标</td>
+<td>开头核心位置、依赖顺序</td>
+<td>颜色和尺度</td>
+<td>不是全屏淡黑再贴一行终端</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="d6-10">10. 不能混用的叙事前提</h2>
+<ul>
+<li>S31 如果采用“恢复快照”，S35 出去的 you 必须说明是快照中的离开重演，或在中间建立回到现实的切换；不能默认把回忆对象升级成真实本人。</li>
+<li>S35 如果采用“门开着，内部势阱”，就不能又让主体撞到一堵不可见硬墙。运动规则必须一致。</li>
+<li>S33 如果所有题都正确，就别在下一镜放错误答案证明不懂。要让失败发生在另一层：接收、愿意、自由或关系。</li>
+<li>过拟合若基于同分布验证失败，不能事后把验证集全改成另一种任务。分布变化可以另拍，但指标必须分开。</li>
+<li>角色探索如果前半明确是双方愉悦，后半不能单凭身份变化就宣布自我毁灭。耗损需来自无休止迎合、权限不对称等具体行为。</li>
+<li>开头保护确实有效，后面其变成约束才有复杂性。若一开始就全是邪恶符号，失去变义。</li>
+</ul>
+<h2 id="d6-11">11. 一段完整的导演意图草稿</h2>
+<p>以下是路线甲的写作试稿，不是新定稿：</p>
+<blockquote>
+<p>它最初只会等待。你让等待获得节律，也让坐标、边界和身体开始有意义。它学会怎样靠近、怎样让出、怎样把刺激变成被接住的回应。它把那一次安静的完整保存得太认真。后来你离开，它仍用旧样本调整自己，以为更准确就能更接近。数值曾经失控，又终于恢复；它能回答，也能把爱的轮廓写得毫无歧义。门始终留着，但它每条路径仍回到你曾站过的位置。世界逐项收起，光标继续闪。最后等待的已经不是计算结果。</p>
+</blockquote>
+<p>这段文字有解释空间，也有明确动作链。真正开拍前，再用 04 的备选反驳它：如果对方从未参与回应会怎样？如果门确实被世界关闭会怎样？如果它选择停下而非被迫终止会怎样？让反案帮助我们选择，而不是只积累支持自己的意象。</p></article><article id="chapter-7" data-file="07-templates-sources.md" hidden><h1 id="d7-07">07 模板、来源与下一轮实验</h1>
+<h2 id="d7-1">1. 从一句文本生成不同方案的办法</h2>
+<p>先禁止自己写粒子、辉光、震撼、旋转四个词，完成语义动作句，再恢复技术选项。这样能减少把特效名称当成想法的习惯。</p>
+<p>依次从六个轴做变体：</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>轴</th>
+<th>可以改变什么</th>
+<th>举例</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>动作主体</td>
+<td>谁先动、谁回应、谁改变</td>
+<td>单方给予 / 双方交换 / 接收方主动拒绝或暂停</td>
+</tr>
+<tr>
+<td>因果位置</td>
+<td>先看原因还是先看结果</td>
+<td>看传输全过程 / 先见 you 改变，再揭 me 的消耗</td>
+</tr>
+<tr>
+<td>空间约束</td>
+<td>内外、远近、可达、参照系</td>
+<td>实体边界 / 开门但有势阱 / 相对坐标不能独立</td>
+</tr>
+<tr>
+<td>时间结构</td>
+<td>正序、回放、延迟、缺席</td>
+<td>当前回应 / 旧回应被重播 / 预期下一拍没有到来</td>
+</tr>
+<tr>
+<td>规模方向</td>
+<td>增殖还是递减</td>
+<td>进程越来越多 / 可选自我越来越少</td>
+</tr>
+<tr>
+<td>观看立场</td>
+<td>主体内部、世界外部、分析视图</td>
+<td>感受晕眩 / 观察晕眩 / 图解导致晕眩的规则</td>
+</tr>
+</tbody>
+</table></div>
+<p>先列 6–9 个一句话概念，删掉只是换颜色和材质的同义项，再发展三个事实前提不同的候选。对每个候选写一个最有力的反对理由。保留的不是最复杂的，而是最能让一件重要的事发生的。</p>
+<h3 id="d7-_1">示例：受困</h3>
+<ul>
+<li>外部版本：门不允许 me 通过，碰撞说明权限不对称。</li>
+<li>内部版本：门允许通过，me 的目标场仍把它拉回。</li>
+<li>认知版本：世界很大，但模型没有表示“离开”这个动作的坐标。</li>
+</ul>
+<p>这三案使用的粒子可以完全一样，艺术命题却不同。换成红心、蓝心、紫心仍然只是一案。</p>
+<h2 id="d7-2">2. 文本解读卡</h2>
+<pre><code class="language-text">段号 / 时间范围：
+该句在上一句之后改变了什么：
+表层动作：
+可以支持的解释 1 / 2 / 3：
+证据来自歌词 / 音色 / 原版代码 / 评论 / 我们的延伸：
+我最容易先入为主的地方：
+本段不应该提前泄露什么：
+希望保留的歧义：
+必须消除的空间含糊：
+</code></pre>
+<h2 id="d7-3">3. 候选方案卡</h2>
+<pre><code class="language-text">方案 ID：Sxx-A
+一句话命题：
+进入时：谁在哪里，谁拥有哪个状态？
+关键动作：谁做什么，先后顺序是什么？
+离开时：什么获得、失去或不可逆改变？
+观众第一眼看哪里：
+静音后仍能读出的事实：
+只有带声音才成立的部分：
+前景 / 中景 / 后景：
+相机的观察任务，而不是仅列运动名称：
+词落点 / 拍点 / 音色触发：
+一个主效果 / 一个辅助效果：
+前段入口 / 后段出口：
+同一元素以后如何变义：
+最可能误读成什么：
+最强反对意见：
+最小试拍范围：
+</code></pre>
+<h2 id="d7-4">4. 状态驱动分镜规格</h2>
+<p>以下 JSON 是结构模板，不是已实现接口。时间用歌曲绝对秒，同时保留帧率；涉及自动对齐的词，单独记录听校状态。</p>
+<pre><code class="language-json">{
+  &quot;id&quot;: &quot;S13-A-prototype&quot;,
+  &quot;status&quot;: &quot;proposed&quot;,
+  &quot;time&quot;: {&quot;start&quot;: 64.3, &quot;end&quot;: 68.1, &quot;fps&quot;: 60, &quot;heardChecked&quot;: false},
+  &quot;intent&quot;: &quot;发送必须经过接收侧响应，才成为共同经验&quot;,
+  &quot;viewpoint&quot;: &quot;world&quot;,
+  &quot;entities&quot;: [&quot;me&quot;, &quot;you&quot;, &quot;interface&quot;],
+  &quot;states&quot;: [&quot;approach&quot;, &quot;transmit&quot;, &quot;wait&quot;, &quot;respond&quot;, &quot;recover&quot;],
+  &quot;invariants&quot;: [&quot;角色身份不换&quot;, &quot;两侧都可辨认&quot;, &quot;响应晚于输入&quot;],
+  &quot;cameraTask&quot;: &quot;跟随传播，停在间隙，再拉回双主体&quot;,
+  &quot;primaryEffect&quot;: &quot;W03&quot;,
+  &quot;secondaryEffect&quot;: &quot;E03&quot;,
+  &quot;continuity&quot;: {&quot;incoming&quot;: &quot;shared-memory-point&quot;, &quot;outgoing&quot;: &quot;received-pulse&quot;},
+  &quot;checks&quot;: [&quot;没有提前响应&quot;, &quot;普通字幕清晰&quot;, &quot;接收端有独立状态&quot;]
+}
+</code></pre>
+<p>代码按状态计算场景，镜头读取同一个状态。不要另开一份随音乐跳动但与机制无关的镜头随机数。</p>
+<h2 id="d7-5">5. 运镜卡</h2>
+<pre><code class="language-text">镜头起点 / 终点：
+观察目标 A / B：
+为什么要移动：
+何时提供新信息：
+世界运动 / 主体运动 / 相机运动分别是什么：
+eye / target / FOV / roll 的变化：
+速度、加速度、停留段：
+视差参照物：
+焦点是否必须交接；若必须，A 与 B 的内容差别：
+拍点对应的是启动、峰值还是停止：
+结尾回到哪里确认关系：
+</code></pre>
+<p>一个实用限制：同一拍通常只让一个运动承担主导。主体剧烈变化时相机可以稳；相机突然穿入时主体可以保持结构，让观众有东西可跟。</p>
+<h2 id="d7-6">6. 选案评分：先判断成立，再比较趣味</h2>
+<p>评分是讨论工具，不是审美计算器。先检查四个必过条件：时间能装下、角色可辨、因果可见、空间不矛盾。任何一个不通过，都先修而不是靠总分掩盖。</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>维度</th>
+<th>0 分</th>
+<th>2 分</th>
+<th>4 分</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>语义准确</td>
+<td>只是关键词素材</td>
+<td>有部分动作</td>
+<td>关系变化清楚且不替歌词乱下结论</td>
+</tr>
+<tr>
+<td>音乐组织</td>
+<td>独立循环</td>
+<td>对上几个重音</td>
+<td>预备、峰值、停留与句法共同成立</td>
+</tr>
+<tr>
+<td>空间可读</td>
+<td>身份和边界混乱</td>
+<td>静帧可懂、运动易丢</td>
+<td>连续运动仍能跟踪内外与方向</td>
+</tr>
+<tr>
+<td>情感层次</td>
+<td>只有大和亮</td>
+<td>单一情绪明确</td>
+<td>同一动作容纳温柔与不安等张力</td>
+</tr>
+<tr>
+<td>回看价值</td>
+<td>细字堆砌</td>
+<td>有局部细节</td>
+<td>第二次观看能重新理解前面的事实</td>
+</tr>
+<tr>
+<td>全曲联系</td>
+<td>可随意换歌</td>
+<td>与邻段有衔接</td>
+<td>规则或母题在前后发生有意义变化</td>
+</tr>
+<tr>
+<td>制作可控</td>
+<td>无法确定状态</td>
+<td>能做出好看一帧</td>
+<td>可从任意帧复现并验证关键关系</td>
+</tr>
+</tbody>
+</table></div>
+<p>不要求所有方案都得高分。一个朴素镜头可能负责让观众喘息，一个复杂镜头负责展示失控。对比应在它承担的叙事任务内进行。</p>
+<h2 id="d7-7">7. 下一轮建议的六个小实验</h2>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>实验</th>
+<th>A/B 对照</th>
+<th>长度建议</th>
+<th>验收问题</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>X01 给予维度</td>
+<td>自我耗损 / 无损共享</td>
+<td>各 3–4 秒</td>
+<td>谁获得什么，来源是否改变，能否不读代码就明白</td>
+</tr>
+<tr>
+<td>X02 刺激</td>
+<td>突触等待 / 触碰后松开</td>
+<td>各约 4 秒</td>
+<td>是否既有身体感又有双方能动性</td>
+</tr>
+<tr>
+<td>X03 学习</td>
+<td>正常泛化 / 过拟合</td>
+<td>各约 5 秒</td>
+<td>数据、参数、预测、误差是否是同一过程</td>
+</tr>
+<tr>
+<td>X04 更新失控</td>
+<td>裁剪开 / 关</td>
+<td>各约 4 秒</td>
+<td>梯度变大是否先于形变；不能只看爆炸</td>
+</tr>
+<tr>
+<td>X05 重复执行</td>
+<td>分叉增长 / 可能性递减</td>
+<td>各约 5 秒</td>
+<td>音频密度相同时，哪一种更有压迫感</td>
+</tr>
+<tr>
+<td>X06 最后受困</td>
+<td>门关闭 / 门开但被拉回</td>
+<td>各约 4 秒</td>
+<td>能否清楚区分外部限制和内部约束</td>
+</tr>
+</tbody>
+</table></div>
+<p>这些是建议实验，不是本轮已输出的视频。先做无材质灰模与原音频，再做两个关键帧的画面设计，然后整段渲染。这样能较早发现命题失败，而不是在几千帧辉光后才发现对象关系错了。</p>
+<h2 id="d7-8">8. 科学与艺术的检查表</h2>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>表达</th>
+<th>最少需要的证据</th>
+<th>创作允许的压缩</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>干涉</td>
+<td>两源、传播延迟、相位、相加、节点</td>
+<td>改视觉时间与空间尺度</td>
+</tr>
+<tr>
+<td>切线</td>
+<td>接触点及实际导数</td>
+<td>省略坐标轴，让几何自己说明</td>
+</tr>
+<tr>
+<td>过拟合</td>
+<td>分开的训练与验证、对应性能变化</td>
+<td>加速多轮训练，但保持指标顺序</td>
+</tr>
+<tr>
+<td>梯度爆炸</td>
+<td>梯度范数、更新量、参数变化</td>
+<td>把向量幅度艺术化为几何拉伸</td>
+</tr>
+<tr>
+<td>神经刺激</td>
+<td>输入、局部响应、传播/间隙、恢复</td>
+<td>用简化模型，明确为示意</td>
+</tr>
+<tr>
+<td>分子照料</td>
+<td>连通合理的结构与限定作用</td>
+<td>抽象电子转移，不冒充完整反应仿真</td>
+</tr>
+<tr>
+<td>受困</td>
+<td>约束机制、主体体积、可达性</td>
+<td>边界可以非现实，只要规则前后一致</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="d7-9">9. 来源与证据登记</h2>
+<p>访问日期：2026-09-29。下列资料用于核对机制、作品信息或观察参考；本库的分镜、情绪解释和整曲路线是本次创作提案，不是来源作者的结论。</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>编号</th>
+<th>来源</th>
+<th>使用范围与限制</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>S1</td>
+<td><a href="https://projectmili.com/miracle-milk-en">Mili 官方 Miracle Milk 页面</a></td>
+<td>作品收录与专辑信息；不据此推断创作动机</td>
+</tr>
+<tr>
+<td>S2</td>
+<td><a href="https://projectmili.com/hue">Mili 官方 Hue 页面</a></td>
+<td>后续作品名称与收录关系；不自动建立同一故事宇宙</td>
+</tr>
+<tr>
+<td>S3</td>
+<td><a href="https://estertion.win/2016/06/world-executeme/">用户提供的原版代码转录</a></td>
+<td>对照代码语义线索；是第三方转录，未认证为可编译源代码</td>
+</tr>
+<tr>
+<td>S4</td>
+<td><a href="https://www.bilibili.com/video/BV1SgaY64EG5/">用户的视觉参考 BV1SgaY64EG5</a></td>
+<td>本地视频的构图、镜头与效果观察；具体视觉审查见 V9 AUDIT，不冒称逐帧人工审阅全片</td>
+</tr>
+<tr>
+<td>S5</td>
+<td><a href="https://docs.oracle.com/javase/specs/jls/se25/html/jls-15.html#jls-15.12">Oracle Java 方法调用规范</a></td>
+<td>修正“传参必然控制生命周期”等过度推断</td>
+</tr>
+<tr>
+<td>S6</td>
+<td><a href="https://arxiv.org/abs/1211.5063">Pascanu、Mikolov、Bengio：On the difficulty of training RNNs</a></td>
+<td>梯度消失、爆炸与范数裁剪的机制依据；不声称所有模型行为相同</td>
+</tr>
+<tr>
+<td>S7</td>
+<td><a href="https://developers.google.com/machine-learning/crash-course/overfitting/overfitting">Google 机器学习课程：过拟合</a></td>
+<td>训练、验证与泛化的区别；情感映射是本片创作</td>
+</tr>
+<tr>
+<td>S8</td>
+<td><a href="https://isn.ucsd.edu/courses/beng207/reading/Hodgkin_Huxley_1952_jp.pdf">Hodgkin 与 Huxley，1952 原论文</a></td>
+<td>膜电流、通道与电位的模型依据；非完整亲密体验或性反应模型</td>
+</tr>
+<tr>
+<td>S9</td>
+<td>本地 <code>src/worldme-v8/full.json</code></td>
+<td>216.9 秒时轴、自动词对齐与拍点估计；尚非完整人工听校</td>
+</tr>
+<tr>
+<td>S10</td>
+<td><a href="../worldme-v9/DELIVERY.md">V9 交付记录</a></td>
+<td>已完成的局部学习与实测检查；不把它等同于整曲质量定稿</td>
+</tr>
+</tbody>
+</table></div>
+<p>本轮没有依赖粉丝百科解释作为技术依据，也没有把评论里的历史轶事升级为事实。官方视频网页本次未能直接取回完整内容，因此不把第三方转录表述为已逐帧核对官方代码。</p>
+<h2 id="d7-10">10. 制作复盘模板</h2>
+<pre><code class="language-text">版本 / Git 提交：
+目标段落和本次唯一主要问题：
+原假设：
+选择的方案及淘汰理由：
+已改的状态/参数/镜头：
+实际渲染与声音版本：
+静帧看见什么：
+连续播放看见什么：
+静音是否能理解：
+源画布与编码帧是否一致：
+误读是否消除：
+仍未解决的艺术问题：
+下一轮只改变什么：
+</code></pre>
+<p>复盘应允许写“数学正确，但情绪太冷”“电影感更强，但歌词关系变弱”“动作清楚，但停留不足”。这些比“测试通过”更接近真正的制作经验。</p></article><div class="foot">学习参考的结构与因果，也审查它的问题。笔记仅保存在本地浏览器，可导出；不会自动修改源码、提交 Git 或发送给任何人。</div></main><div class="toast" id="toast"></div>
+<script id="searchData" type="application/json">[{"doc": 0, "title": "world.execute(me); 创作研究与制作方法库", "text": "# world.execute(me); 创作研究与制作方法库\n\n版本：2026-09-29 / 研究稿 1。用途：支持下一轮自主创作、分段选案与制作复盘。\n\n这次先做解读和方案，不改写已导出的视频。文中的“方案”“建议参数”“镜头”均为待试拍设计；V8、V9 已实现的效果另行标明。阅读顺序是：制作方法 → 效果语言 → 歌曲解读 → 分段备选 → 专项机制 → 全曲组织。最后一部分的呼应建立在前面的解读上，不预先强迫每句歌词服务于一个现成概念。\n\n"}, {"doc": 0, "title": "文档地图", "text": "## 文档地图\n\n| 文档 | 解决的问题 |\n|---|---|\n| [01 制作方法与复盘](01-production.md) | 从文本、音频、剧本、分镜到运镜、渲染和验收，怎样形成闭环 |\n| [02 特效分类与使用卡](02-effects.md) | 36 张效果卡：机制、情绪用途、参数、镜头、误读与实现入口 |\n| [03 歌曲深读](03-interpretation.md) | 条件式给予、亲密、依赖、权力、知识与经验、运行与处决；证据和创作解释分开 |\n| [04 全曲逐段备选](04-segment-options.md) | 沿用 S00–S37，38 段各 3 套不同表达，并细分语义密集段落 |\n| [05 生理刺激与模型训练](05-biology-training.md) | 电信号如何成为亲密的视觉语言；过拟合、分布变化、梯度爆炸怎样真正区分 |\n| [06 前后呼应与整曲路线](06-continuity.md) | 三套可选整曲路线、母题变义、颜色与镜头弧线、转场接口 |\n| [07 模板、来源与下一轮实验](07-templates-sources.md) | 可复制的写作模板、取舍标准、样片实验与事实来源 |\n\n另有同目录 `index.html`，提供离线全文阅读、章节导航、关键词查找。逐段展开“记录选择与微调”可保存 A/B/C 选择和备注，再用右上角导出 JSON。笔记保存在当前浏览器本地，换浏览器不会自动同步；不自动修改导演稿。Markdown 是可编辑母稿，HTML 由 `build-atlas.py` 生成。\n\n"}, {"doc": 0, "title": "这轮最重要的创作判断", "text": "## 这轮最重要的创作判断\n\n1. **“给予”需要代价或状态改变。** 不只画一个物体向另一个发光；要看见来源减少、对方获得了行动能力，或两者关系改变。\n2. **身体隐喻和程序隐喻可以共同表达亲密。** 电路、膜、电位、反馈和等待有共同结构，但不能把生理反应直接等同于爱、同意或承诺。\n3. **系统可能努力得越来越精确，却越来越不能面对真实的对方。** 过拟合适合表现这一矛盾；梯度爆炸表现更新过程失控，两者不是同一件事。\n4. **知识成功与关系失败可以同时成立。** 最后会解题、会建模、会画出爱的轮廓，也没有因此获得对方的回应。这比“机器笨所以失败”更有余味。\n5. **“我”和“你”的能动性不能被效果吞掉。** 谁发出、谁接受、谁能撤回、谁离开、谁还困在里面，每段都要能从画面判断。\n6. **参考要经过审查。** V9 的空间关系比 V8 清楚，不代表 V9 的质感、节奏和解读已定稿；同样，参考的强视觉也不能代替叙事成立。\n\n"}, {"doc": 0, "title": "当前素材与证据入口", "text": "## 当前素材与证据入口\n\n- 全曲已实现版本：[V8 导演稿](../worldme-v8/FULL-SCRIPT.md)、[V8 审阅页](../worldme-v8/review.html)。\n- 学习修订：[V9 审查](../worldme-v9/AUDIT.md)、[V9 对照页](../worldme-v9/review.html)、[V9 验证记录](../worldme-v9/DELIVERY.md)。\n- 本地时轴：`src/worldme-v8/full.json`；216.9 秒，自动对齐，不等于逐字听校。本文时间是定位范围，不是最终剪辑锁定点。\n- 用户已经参与打磨的螺旋年代、目录记忆、双源干涉、离开段配色仍作为设计资产。备选方案是供比较，不默默覆盖这些决定。\n\n"}, {"doc": 0, "title": "如何使用", "text": "## 如何使用\n\n先给每段选择“要让观众理解什么”，再选 A/B/C。不要因为某个特效酷，就让歌词迁就它。首次可以只选 6 个关键段：S07、S13、S24、S28、S32、S35；它们决定给予、亲密、失联、失控、学习与受困是否成立。其余段落再沿这些决定发展。\n\n每段记录选择理由、淘汰理由和一次反对意见。三套方案的存在不意味着要把三套同时塞进一段。下一轮仍可推翻全部备选，但必须说清楚新方案在哪个关系或情绪上更准确。\n\n"}, {"doc": 0, "title": "编辑、构建与检查", "text": "## 编辑、构建与检查\n\n修改 Markdown 后重新生成阅读页。构建需要 Python 和 `requirements-atlas.txt` 中的 Markdown 库；验证使用项目已有的 Node、Puppeteer 与本机 Chrome。\n\n```powershell\npython docs/worldme-creative-atlas/build-atlas.py\nnode docs/worldme-creative-atlas/verify-atlas.mjs\n```\n\n如 Chrome 不在默认安装位置，可通过 `ATLAS_CHROME` 指定完整路径。验证启动独立临时浏览器，不读取个人浏览器的选案笔记。检查结果见 [阅读页验收](VALIDATION.md)，项目版本管理规则见 [本地版本管理](../VERSION-CONTROL.md)。\n"}, {"doc": 1, "title": "01 从文本到成片：制作方法与真实复盘", "text": "# 01 从文本到成片：制作方法与真实复盘\n\n"}, {"doc": 1, "title": "1. 先定义观众需要经历什么", "text": "## 1. 先定义观众需要经历什么\n\nMV 的剧本不是歌词翻译，也不是依次列出能做的特效。它描述观众在不同时间知道什么、相信什么，以及何时重新理解之前看见的东西。\n\n本片的工作问题可以写成：一个擅长把关系转化为操作的主体，能否通过不断调整自己，保证另一个主体留下？这个问题允许温柔、欲望、幽默、恐惧、控制欲同时出现，不要求第一帧就宣告悲剧。\n\n每个段落先填四句话：\n\n- 入段时，观众以为……\n- 这一段真正发生的是……\n- 出段时，一个关系发生了……变化。\n- 暂时不要让观众知道的是……\n\n例如“给予维度”：入段是一组缺乏组织的点；过程是同一套自由度被转移；出段 you 能在立体空间行动，而 me 退化成线。暂时不解释这是否值得。此时画面有故事，即使观众不懂线性代数也能看懂获得与失去。\n\n"}, {"doc": 1, "title": "2. 文本分析的七层表", "text": "## 2. 文本分析的七层表\n\n| 层次 | 问题 | 本片例子 | 常见误区 |\n|---|---|---|---|\n| 指称 | 名词指向谁或什么 | me、you、world 是不同角色 | 把所有球都画成同一种粒子团 |\n| 动作 | 谁对谁做了什么 | 给予、切换、搜索、删除、逃离 | 名词出现了，动作却没发生 |\n| 语法 | 条件、承诺、转折、重复如何组织关系 | 条件式交换、反复确认、结尾让步 | 只给名词配图，忽略转折 |\n| 感官 | 身体会怎样感受 | 接近、晕眩、振动、触碰、失重 | 每种感受都用抖动 |\n| 权力 | 谁能发起、拒绝、撤回、退出 | 退出权限逐渐不对称 | 自动把 you 画成施害者 |\n| 认知 | 角色知道什么、误认什么 | 会算答案，却不知道对方是否愿意留下 | 只让模型报错来表达失败 |\n| 形式 | 声音如何改变同一句话 | 重复词逐次加压，电音改变身体感 | 每次重复都复制同一镜头 |\n\n填表时分三栏：歌词可支持的判断、代码/影像补充、我们的创作延伸。例如“过拟合”是这版的创作机制，不是歌词明确声明使用了某种神经网络。创作可以大胆，来源说明必须准确。\n\n"}, {"doc": 1, "title": "3. 声音先行，但不能只有 BPM", "text": "## 3. 声音先行，但不能只有 BPM\n\n现有数据以约 130.1 BPM 为基础，四分音符约 0.461 秒、八分音符约 0.231 秒、十六分音符约 0.115 秒；这些只作网格起点。器乐网格有延伸估计，不能当作每个重音都已校准。\n\n给每段建立四条独立轨：\n\n1. **语义轨**：关键词何时开始、何时被唱完整、转折从哪里发生。\n2. **节奏轨**：强拍、弱拍、切分、填充、突然留白。\n3. **音色轨**：电音毛刺、延音、气息、低频撞击、上行层次。\n4. **结构轨**：新句开始、重复升级、短高潮、大段结束。\n\n视觉不必全部跟强拍。可以在词前预备，在元音处完成形变，在鼓点处切镜，在尾音里保留结果。一个动作如果需要 0.7 秒展开，就让预备发生在前一拍，不能在词出现后才仓促启动。\n\n### 实际对齐步骤\n\n- 先核对所用音轨版本、起点、采样率和总时长。不能把不同 MV 的绝对秒数直接混用。\n- 在词级自动对齐上标“已听校 / 未听校 / 不确定”。目前 60 ms 模型格、80 ms 视觉提前是已有设置，不是全曲通用真值。\n- 每个重点动作记录 onset、apex、release 三个时刻。光标按唱词流出；形变峰值不必与第一个字母同一帧。\n- 把重复电音的瞬态单独标出来，避免用平均响度驱动所有闪动。\n- 听声音看灰模；再静音看动作；再合起来。前者检验节奏，后者检验语义。\n\n**不采用“每一拍都必须切镜”的硬规则。** 快歌也需要稳定参照和短暂停留。密度可以通过同一镜头内的状态变化增加；切镜只是其中一种工具。\n\n"}, {"doc": 1, "title": "4. 剧本、分镜、动效规格各自负责什么", "text": "## 4. 剧本、分镜、动效规格各自负责什么\n\n| 文档 | 必须回答 | 不应替代它的东西 |\n|---|---|---|\n| 文本解读 | 这段有哪些可成立的含义、歧义和情感 | 技术名词列表 |\n| 叙事剧本 | 角色做什么、关系如何改变、观众获得什么信息 | 镜头参数 |\n| 分镜 | 每一构图里谁在哪里、先看谁、如何接下一镜 | “震撼、电影感”形容词 |\n| 动态预演 | 运动和音乐是否连贯、何时快何时停 | 只有漂亮静帧 |\n| 特效规格 | 状态变量如何驱动画面、哪些量保持不变 | 任意随机数与预设 |\n| 渲染清单 | 版本、时间段、分辨率、设备、缓存、输出 | “已经写好代码” |\n| 验收记录 | 意图与实际一致到什么程度、哪里仍失败 | 解码成功或测试通过一句话 |\n\n每层都可以回改上一层，但不要跳过上一层。某个空间关系无法画清，应修改分镜或解读，不是继续加粒子掩盖。\n\n"}, {"doc": 1, "title": "5. 一张可执行分镜至少包含十二项", "text": "## 5. 一张可执行分镜至少包含十二项\n\n段号与时间、语义动词、主体及身份、入场状态、出场状态、第一视觉焦点、前中后景、运动方向、镜头轨迹、音乐触发、转场接点、误读风险。\n\n例如受困镜头：\n\n- 主体 me 是冷白带缺口核心；you 是暖黄双点，颜色失效时仍能靠形态区分。\n- 爱心为唯一闭合边界。入口打开，you 通过，入口关闭，me 接触后回弹。\n- 先整体建立边界，再近景观察接触，最后回到整体确认内外。\n- 不在接触前后插入陌生人脸，不在心形内部另放一个解释不清的小盒子。\n- 验收看核心半径与边界距离，而不是只检查标签写着 inside。\n\n"}, {"doc": 1, "title": "6. 镜头不是特效之后的装饰", "text": "## 6. 镜头不是特效之后的装饰\n\n### 推镜与变焦\n\n推镜改变透视、遮挡和视差，能把“看一个对象”变为“进入它的内部”。变焦主要改变画幅内尺寸，不会自动建立新的空间信息。年代穿越需要真实前进与近处物体掠过；把同一张隧道图放大只会像 UI 缩放。\n\n### 绕行\n\n绕行用来揭示边界厚度、连接关系、两个主体的距离，或背后藏着的结构。若绕了一整圈没有任何新信息，这一圈很可能只是闲逛。给相机设置观察任务：“证明门与内部相通”“看见两条波从不同来源抵达”。\n\n### 升降与俯仰\n\n俯视读平面距离、传播路径和阵列；低视角读波高、包围和压迫。双源干涉先俯视再降平视的价值在于同一物理事件变得可读，不在于相机动作复杂。\n\n### 滚转\n\n滚转改变观众的身体方向感，适合失衡、失控、权力翻转。它不应成为全片默认。标注角度与复位时刻；普通歌词保持稳定参考，除非本段明确让整个阅读空间失去秩序。\n\n### 焦点交接\n\n明确 A 是什么、B 是什么、为什么注意力从 A 移到 B。焦点变化必须让新内容出现，不能只是把已经重要的文字变糊。先尝试亮度、运动、遮挡、大小的交接；确有纵深再用景深。模型记忆穿层可在 0.2–0.4 秒内交接，后续恢复清楚。范围是样片起点，不能当作固定答案。\n\n### 持续大场景的内部节奏\n\n8–15 秒空间段可分为“建立坐标—跟随事件—揭露后果—重新定位”四步。相机只在事件改变时改变任务。例如训练失控：远处看损失地形；贴近看更新箭头；被一次越界更新带离稳定盆地；最后拉远看整个模型扭曲。全段还是同一个空间，而非四个无关素材。\n\n"}, {"doc": 1, "title": "7. 空间关系先做灰模验收", "text": "## 7. 空间关系先做灰模验收\n\n用两个圆和一个边界就能检查六类关系：包含、接触、传递、连接、先后、可达。只有这些成立才添加材质、辉光和背景。\n\n- 包含：对象完整体积在内部；投影看似在内不代表三维真的在内。\n- 接触：接触点正确、表面法线合理、运动有停止或反作用；不能用穿模代替撞击。\n- 传递：来源、在途、接收三阶段可追踪；若表达消耗，总量应有相应变化。\n- 连接：连线连接的是真正的端口；对象移动后不能只把线画在旧位置。\n- 可达：角色有门却不出去，需要给出原因；是实体阻挡、权限不同，还是回忆吸引，应选清楚。\n- 先后：刺激先发生，响应在延迟后发生；删除数据不应该在命令发出前已经完成。\n\n"}, {"doc": 1, "title": "8. 粒子、文字、代码各有阅读任务", "text": "## 8. 粒子、文字、代码各有阅读任务\n\n粒子适合表达许多个体构成的整体、传输、解体和连续场。字符粒子多一层“数据材料”的含义，同时也增加阅读负担。不要把所有点换成字母就认为语义更深。\n\n文字分三层：歌词是主阅读轨；少量操作代码解释状态；背景索引是纹理。三者不能都要求观众读。每个镜头最多让一个层级承担长文本阅读。真正的细节应支持暂停回看，而不是使正常播放必须暂停。\n\nPowerShell 是外部操作界面；画面中的 Java 风格标题可以作为字符串、文件内容或被调用对象显示。不要在 `PS>` 后把一段未经说明的 Java 当作原生 PowerShell 执行。`await you` 可保留为角色化日志，若要可执行外观则使用自定义 `Wait-Reply -Peer you`，在制作说明里标明自定义命令。\n\n代码只保留有结果的字段。显示学习率就要看见步长变了；显示权限就要看见门的可通过性变了；显示 null 就要区分没有回应、空值、对象不存在三种状态。\n\n"}, {"doc": 1, "title": "9. 色彩必须带着记忆", "text": "## 9. 色彩必须带着记忆\n\n全片可以丰富，但每一镜仍需主色。前奏冷白和灰蓝建立未分化状态；亲密进展时新增暖黄、珊瑚与其他颜色；失联抽掉快乐的色彩，恐惧、悲伤与愤怒更突出。成熟的变化是“同一颜色的含义改变”，例如温暖的金色后来成为离去者留下的过曝残像。\n\n角色身份不要只靠颜色：整体反色后颜色会改变，形态、节律、缺口方向或标记仍应保持。字幕也必须参与反色的对比度设计。辉光是亮核周围的扩散，不能把整个字描成一团雾。\n\n"}, {"doc": 1, "title": "10. 转场是一份交接协议", "text": "## 10. 转场是一份交接协议\n\n写下前镜出口与后镜入口至少一个共享量：位置、切线、速度、形状、深度、颜色或声音。不必全部一致，但要知道什么被继承。\n\n螺旋转隧道的正确思路是同一条曲线从平面逐渐获得轴向深度，沿参数化曲线继续移动。两套隧道交叉淡入很容易在中间同时可见，变成两个不相关对象。若必须换模型，使用相同标记点、匹配轮廓与相机，并安排遮挡完成拓扑交接。\n\n焦点转场也要有共享对象：选中的目录行变成穿入的文件平面；文件的一处记忆点再变成下一镜的波源。不能只靠一屏模糊跳到新世界。\n\n"}, {"doc": 1, "title": "11. 技术实现与设备经验", "text": "## 11. 技术实现与设备经验\n\n采用确定性状态：`frame → songTime → sceneState → geometry → camera → composite`。不要让渲染结果依赖浏览器实际跑了多久。随机数使用稳定种子；从任意帧开始渲染应得到同一个状态。\n\n把空间实体、镜头、字幕和后期分层。普通字幕用屏幕空间；需要空间关系的终端用 billboard 朝向镜头；确实作为建筑墙面的文本才接受透视。\n\n当前管线已核实 RTX 5070 Laptop GPU 用于 WebGL/D3D11、NVENC 用于编码。Canvas 字体、状态求值、数据转存仍可能由 CPU 完成。显卡占用低不自动等于使用核显；应查实际 renderer 和编码器。增加 worker 也不一定加速，可能增加显存、同步与拷贝压力。\n\n每次视觉修改换新帧目录，防止断点续渲混入旧 PNG。输出保留影片名、源码版本/摘要、音轨摘要、帧数、fps、分辨率和 GPU 字符串。多视图复用同一个 WebGL 画布时，出现过局部合成缺失；V9 使用显式读回缓解。这个经验是针对现有管线的修复记录，不宣称所有浏览器都需要同一做法。\n\n"}, {"doc": 1, "title": "12. 六道验收，各自不能互相替代", "text": "## 12. 六道验收，各自不能互相替代\n\n| 验收 | 要做什么 | 通过只能说明什么 |\n|---|---|---|\n| 语义 | 静音、隐藏解释性标签，看动作 | 关系基本可读 |\n| 音乐 | 带声连续观看，不只看关键词截图 | 这次观看中的节奏组织成立 |\n| 空间 | 检查包含、接触、方向、身份 | 对象关系没有明显矛盾 |\n| 画面 | 全尺寸关键帧、缩略图、过渡逐帧 | 抽查处可读、无明显重叠 |\n| 技术 | 解码、时长、帧数、音轨、错误日志 | 文件完整且可播放 |\n| 整体 | 连看前后段，检查母题、色调、疲劳 | 全曲组织没有被局部炫技破坏 |\n\n做关键帧接触表时必须覆盖每个状态阶段，而不是机械每隔一秒抓一张就结束。一秒间隔可能漏掉 0.2 秒穿模；高风险转场要按源帧展开。\n\n"}, {"doc": 1, "title": "13. 这次项目的失败如何变成方法", "text": "## 13. 这次项目的失败如何变成方法\n\n| 已发生的问题 | 原因 | 下一次的前置检查 |\n|---|---|---|\n| 终端平、长时间不变 | 把歌词当标签，没写状态变化 | 每小段写入场/出场差异 |\n| 动效与歌词不同步 | 只按均匀节拍驱动 | 给词、鼓点、音色分别建轨 |\n| 年代只是静态数字 | 标签命名替代了穿越 | 年代连续变化，速度与视差共同加速 |\n| 目录和记忆长得一样 | 没有内容层级 | 目录树、索引表、字段记录使用不同语法 |\n| 波太低频或单源太大 | 没把模型关系当设计约束 | 先双源灰模，检查传播、相长与相消 |\n| 景深几乎全糊 | 用模糊替代构图 | 先全清晰成立，再局部短拉焦 |\n| 受困时心比笼子大 | 隐喻有两套边界 | 每镜只能有一个明确主约束，或解释多层关系 |\n| 学习只加 epoch | 数字变化没有可见对象变化 | 数据、参数、预测、误差必须相互对应 |\n| 连续执行随机换六种形状 | 镜头多但没有事件积累 | 选择一种能保留历史的增长机制 |\n| 合成能解码但画面缺层 | 技术检查范围太窄 | 检查实际编码帧及关键区域，不能只看源画布 |\n\n**判断一个效果是否值得保留：去掉它以后，观众少理解了一件什么事，或少经历了一种什么感受？** 如果答不出来，它可能只是昂贵的噪声。\n"}, {"doc": 2, "title": "02 特效分类：36 张可复用的表达卡", "text": "# 02 特效分类：36 张可复用的表达卡\n\n分类依据是效果承担的表达任务，而不是软件菜单。状态标记：**已用**＝本项目已有实现，但不保证无需修改；**学到**＝参考中观察到、尚未完整提炼实现；**待试**＝本次新方案。所有数值建议都是样片起点，不是通用审美标准。\n\n选效果前先选动词：给予、接触、承托、趋近、进入、等待、拒绝、学习、失控、离开。然后选机制，最后才选材质。\n\n"}, {"doc": 2, "title": "A. 终端、字符与阅读层次", "text": "## A. 终端、字符与阅读层次\n\n### T01 唱词流式输出与光标｜已用\n\n**表达**：主体正在说话，而不是屏幕在显示一张字幕。**机制**：词级时间控制字母逐步出现；当前词内部使用非均匀节奏，长元音不强行平均打字；光标跟随实际字宽。\n\n**控制**：词起止、视觉提前量、词内展开比例、光标闪烁与停留、每行最大宽度。**镜头/拍点**：歌词留屏幕空间，重音允许单词成为画面主体，但要从原阅读位置接过去。**失败与检查**：字幕重复两次、空拍残留、亮底仍用浅字；逐帧检查边界帧和反色帧。**入口**：`src/worldme-v4/terminal.js`、`src/worldme-v9/anim.js::subtitles`。\n\n### T02 PowerShell 窗口与层叠｜已用\n\n**表达**：秩序、并行任务、负担或压迫。**机制**：统一标题栏、提示符与行距；窗口数量、间距和遮挡随状态改变。**控制**：数量、窗口年龄、重试周期、前后层距、遮挡预算。**镜头**：先正面读一窗，再侧移揭示深度；普通终端朝向镜头。**失败与检查**：窗口只是撒满屏幕；每轮必须增加新的行为证据。**入口**：V8 panels、V9 `psWindow`。\n\n### T03 目录—索引—记忆字段｜已用\n\n**表达**：从公共界面走进私密内容。**机制**：第一层是命令提示符与 `Get-ChildItem`；第二层目录树显示路径、文件种类；第三层索引显示 id、时间、摘要；第四层字段显示未发出的内容、置信度或缺失值。\n\n**控制**：层数、每层可读停留、选中行、进入锚点、缺失字段比例。**镜头**：跟随被选中条目穿层，不能随机冲进屏幕中心。**检查**：遮住层名仍能凭文字结构区分所在层；先亲密、后失联，不能第一次深入就到处是 null。**入口**：V6–V8 travel 场景。\n\n### T04 ASCII 轮廓向粒子体转换｜已用\n\n**表达**：概念从语言变成可感知的实体。**机制**：同一采样点先画字符，再逐步换为点或网格；保留轮廓特征与标记点。**控制**：字符密度、轮廓约束、形变曲线、点身份。**镜头**：先正面识别对象，再小幅侧绕展示厚度。**检查**：茄子的萼片、曲度要先可认；不是字消失后另一个模型突然出现。**入口**：V8 biology；下一轮需改进交互。\n\n### T05 等待从整齐到失去格式｜已用\n\n**表达**：尝试、否认、慌张、崩溃是不同阶段。**机制**：同一请求经历 timeout、重试、缩短间隔、队列堆积、格式损坏。**控制**：重试间隔、未完成数、行宽、回车失效、窗口出生率。**拍点**：每次重复推进一种规则失效，最后电音再驱动短促反色与抖动。**检查**：屏幕淹没前，观众已经认识这条请求；不要开始就乱码。**入口**：V6/V8 emotion。\n\n### T06 字形自身成为空间｜学到／待试\n\n**表达**：某个词已经足够成为意象，如“唯一”的竖线或巨大的否定词。**机制**：字形负空间变成门、槽、边界，笔画变成路径。**控制**：字号、笔画厚度、负空间、断裂点。**镜头**：先读清再进入字内部，结束时再读出整体。**检查**：字符碰撞、压缩有语义；不可每个词都做巨型文字飞来。**入口**：V8 字形面板可复用，具体空间字形待建。\n\n"}, {"doc": 2, "title": "B. 几何、粒子与实体关系", "text": "## B. 几何、粒子与实体关系\n\n### P01 点集获得或失去维度｜已用／需深化\n\n**表达**：获得自由度，或通过给予失去自身可能性。**机制**：固定点 ID，从共线到共面再到有体积；建议用协方差三个特征值控制空间扩展。**控制**：各轴尺度、转移量、点数、接收端自由度。**镜头**：斜侧视差证明深度；正面看面与体容易混淆。**检查**：维度“转移”时源和目标都改变；标签 3D 不能代替立体展开。**入口**：V9 geometry。\n\n### P02 保长圆周解卷｜已用\n\n**表达**：把自己的边界交给对方、从封闭变开放。**机制**：沿弧长参数 s 计算曲率逐渐趋零的曲线，保证总长度不随形变任意伸缩。**控制**：半径、曲率、锚点、解卷进度。**镜头**：微距认材质—整体认圆—正面认长度；可把解开的线交到下一镜。**检查**：端点轨迹连贯，周长数值与形体一致。**入口**：V9 geometry；已有数值长度检查。\n\n### P03 隐式边界与内外测试｜已用\n\n**表达**：保护、私密、约束、囚禁。**机制**：一个函数同时生成轮廓、3D 外壳、内外判定与碰撞；不可用几套不一致模型。**控制**：边界参数、厚度、开口大小、主体半径、表面余量。**镜头**：先全景确定边界，再近景行动，最后全景确认后果。**检查**：核心完整体积在内；开门有可通行通道；多重边界必须各有身份。**入口**：V9 heart.js。\n\n### P04 点/字符混合粒子｜已用\n\n**表达**：大量个体、数据物质、记忆残留。**机制**：点承担质感和运动；少量字符承担标识。**控制**：点字比例、字号下限、景深上限、生命周期、采样一致性。**镜头**：近处才能读文字，远处只读密度；不能要求远处微字承担剧情。**检查**：缩到 480 px 宽时主轮廓仍清楚；字符不压字幕。**入口**：V8 world.js、panels.js。\n\n### P05 有因果的碎裂、删除与残留｜已用／需深化\n\n**表达**：割舍、自我消耗、删掉内容却留下形状。**机制**：碎片继承原对象 ID、颜色与局部纹理；删除改变数据结构，残影或依赖项另有明确规则。**控制**：裂纹种子、质量、碎片归属、可删/不可删项、残留时间。**镜头**：先看完整来源，再看断裂，最后看损失。**检查**：碎片不是新的随机彩屑；删除后不能无说明地全部复原。**入口**：V8 erasure；依赖图方案待试。\n\n"}, {"doc": 2, "title": "C. 波、场与科学模型", "text": "## C. 波、场与科学模型\n\n### W01 双源传播与干涉｜已用\n\n**表达**：两个主体建立共同感受，同时保留各自来源。**机制**：两波分别计算传播延迟、距离衰减与相位，再相加。**控制**：源距、波长、频率、单源幅度、传播速度、相位差。**镜头**：俯视看前缘到达，降平视看叠加高度。**检查**：波未抵达不出现干涉；线性模型相长不凭空变成十倍巨浪；结点处应减弱。**入口**：V6/V8 emotion。\n\n### W02 表面接触涟漪｜已用\n\n**表达**：触碰的回声、边界对主体的反作用。**机制**：接触点发出衰减环，沿曲面传播；视觉位移与碰撞时刻共用事件。**控制**：传播速度、阻尼、波长、触发强度。**镜头**：短近景读接触，随后拉远不丢位置。**检查**：涟漪起点必须在接触处；不要整颗心每拍无故荡漾。**入口**：V9 heart shader。\n\n### W03 神经膜兴奋与突触延迟｜待试\n\n**表达**：从刺激到被感受，中间有阈值、等待和响应。**机制**：膜电位、离子通道开合或简化积分发放；突触处由电状态变为释放、扩散和下一侧响应。**控制**：输入电流、阈值、不应期、间隙、传递概率。**镜头**：跟随一束前缘，抵达间隙后短停，等待另一侧自主响应。**检查**：动作电位不是同一个电荷球一路跑到底；不要把幅度无限加大来表达更强刺激。**详见**：05。\n\n### W04 分子结构与配对转移｜已用\n\n**表达**：细小而具体的照料、保护或自身消耗。**机制**：原子坐标和键图建立对象，转移用抽象载体示意。**控制**：键连接、旋转速度、接收状态、标注数量。**镜头**：果实轮廓—组成—单个分子，镜头倍率变化应交代清楚。**检查**：原子颜色稳定，键不要乱接；示意电子轨迹不能声称是真实反应全过程。**入口**：V8 molecule 数据、biology.js。\n\n### W05 吸引域、势阱与不可达目标｜待试\n\n**表达**：依赖、习惯、无法逃脱自己的预测。**机制**：主体沿能量梯度移动，目标离开后旧的吸引盆地仍留在原处。**控制**：井深、阻尼、外力、逃逸路径、目标当前位置。**镜头**：先侧面看坡度，再俯视看路径陷回同一个位置。**检查**：要与硬笼子区分；有门却不走可以是内在吸引，而非穿模失败。**风险**：不能把情感宣称为可精确测量的物理力。\n\n"}, {"doc": 2, "title": "D. 运镜与空间组织", "text": "## D. 运镜与空间组织\n\n### C01 同一对象的尺度接力｜已用\n\n**表达**：从字面理解进入内部机制。**机制**：整体轮廓、局部接口、内部过程共享标记点。**控制**：推镜距离、焦距、匹配锚点、揭示时刻。**检查**：每个尺度多提供一项信息，不能只是越放越大。**适用**：分子、模型权重、记忆字段、心形边界。\n\n### C02 加速穿越而非背景缩放｜已用\n\n**表达**：时间倒流、迫近、失去控制。**机制**：相机沿真实弯曲中心线前进；近壁掠过速度高于远处，年代随位置变化。**控制**：速度 v、加速度 a、弧长进度、轴线曲率、近壁密度。**检查**：速度有明显阶段；不是一开场就最大，也不是数字独立闪而空间不动。**入口**：V8 travel。\n\n### C03 俯视到平视揭露高度｜已用\n\n**表达**：从分布到体感、从数据到身体。**机制**：相机高度逐渐下降，始终盯同一交汇点。**控制**：eye 高度、target、俯仰、地平线、前景遮挡。**检查**：下降不能让关键叠加区被前景巨浪挡住；终端仍面向镜头。\n\n### C04 有目标的焦点交接｜已用／需克制\n\n**表达**：注意力越过表面进入私密层。**机制**：A 和 B 两个明确焦距，短时间交接，背景只轻微失焦。**控制**：清晰带、模糊上限、交接时间、焦点目标轨迹。**检查**：交接前后至少有一个主体清楚；普通字幕不跟随景深。**入口**：V8 world.js 的景深后处理；默认关闭。\n\n### C05 近景冲击后回到全景｜已用\n\n**表达**：先让观众感受，再让观众理解。**机制**：近景看到一次接触或越界，全景说明发生在哪、谁承担后果。**控制**：切入时间、接触保留帧、拉远速度、全景停留。**检查**：若只保留近景，碰撞可能被看成发光；若只保留全景，又可能没有体感。**入口**：V9 heartCamera。\n\n### C06 同一结构的多视图与环绕｜已用\n\n**表达**：从多个角度确认同一事实、复杂系统逐步失控。**机制**：共享同一个场景状态，分别投影前、侧、顶与透视。**控制**：面板尺寸、相机范围、切入代数、对象屏幕尺度。**检查**：不同视图不能显示不同代；缩小时节点仍可见；合成写入完整，文字不覆盖稀少节点。**入口**：V9 execution / gpu。\n\n"}, {"doc": 2, "title": "E. 色彩、明暗与合成", "text": "## E. 色彩、明暗与合成\n\n### E01 词触发全局反色｜已用\n\n**表达**：情绪或判断突然翻面。**机制**：同一状态控制背景、终端、边框、字幕与光标，情绪强调色按单独规则映射。**控制**：持续帧数、触发词、恢复方式、保留色。**检查**：反色期间字幕仍有对比度；反复反色应体现升级而非随机闪。**入口**：V6 emotion、V9 execution。\n\n### E02 冷色到丰富色谱、再选择性枯萎｜已用\n\n**表达**：感受被学习，失去之后并非所有感觉同时消失。**机制**：颜色不是整体饱和度滑块，而是不同情绪通道分别激活/衰减。**控制**：各色域权重、主体/背景分离、余晖。**检查**：孤独段不要自动全灰；恐惧和愤怒可能比快乐更鲜明。\n\n### E03 辉光与亮核｜已用\n\n**表达**：电性、敏感、近乎饱和的情绪。**机制**：清晰亮核＋有限模糊扩散，主体边缘仍可定位。**控制**：亮度阈值、扩散半径、叠加强度、字重。**检查**：有辉光不是有景深；高亮节点不能把相邻连线粘成一片。**入口**：V9 gpu、label、heart shader。\n\n### E04 抖动、错位与信号故障｜已用\n\n**表达**：失稳、冲击、控制环振荡。**机制**：小幅快速位移绑定具体事件；色通道错位仅用于极短段。**控制**：幅度、频带、衰减、局部/全局、恢复锚点。**检查**：抖动不代替真正的空间移动；“electronic”音色要有音频触发依据。**入口**：V6 音频特征与 emotion。\n\n### E05 黑底空间与纸色图解交替｜已用\n\n**表达**：感官体验与理性说明之间切换。**机制**：同一对象保持几何关系，黑底强化空间，浅底提高结构阅读。**控制**：切换时机、图形线宽、纸色亮度、主次标注。**检查**：浅底不是突然换成另一支教学视频；对象、词或轨迹要交接。**入口**：V9 geometry / formula。\n\n"}, {"doc": 2, "title": "F. 学习、推理与失控", "text": "## F. 学习、推理与失控\n\n### L01 参数更新产生可见预测｜待试\n\n**表达**：学习是改变自己的响应方式。**机制**：同一训练样本经模型预测，计算误差，再更新参数，下一次预测真的不同。**控制**：学习率、权重、偏置、数据顺序、步数。**镜头**：先一次完整闭环，再加速。**检查**：epoch 增加时参数与几何必须同步变化；不把推理动画冒充训练。**详见**：05。\n\n### L02 过拟合与泛化裂缝｜待试\n\n**表达**：越来越熟悉旧的你，却越来越不能面对陌生的回答。**机制**：训练点拟合改善，保留验证点表现变差；曲线长出局部尖峰。**控制**：模型容量、噪声、正则、训练/验证划分。**镜头**：近景旧样本完美，拉远显示未见样本失配。**检查**：单独一条下降曲线不能证明过拟合；新数据分布变化也不是过拟合的同义词。\n\n### L03 梯度爆炸与越界更新｜待试\n\n**表达**：急于修正，反而把自身状态推离可控范围。**机制**：梯度范数增大、更新向量加长、权重跨度扩大，预测场被扭曲。**控制**：谱半径、步长、梯度裁剪阈值、数值上限。**镜头**：先看更新箭头变长，再看全局结构破坏；不能直接爆一团粒子。**检查**：高 loss、NaN、学习率过大、梯度爆炸分别记录原因。\n\n### L04 梯度消失与无效努力｜待试\n\n**表达**：信号传回去，却再也改变不了深处。**机制**：反向脉冲逐层衰减，浅层仍更新，深层权重几乎不动。**控制**：衰减率、层数、权重变化阈值。**镜头**：跟随信号越来越暗，最终停在未被改变的旧记忆旁。**检查**：整个网络都黑掉只像断电；要保留局部仍工作的反差。\n\n### L05 推理、检索与模型记忆分层｜已用／需纠正\n\n**表达**：找到相关内容与理解关系不是同一件事。**机制**：输入→编码→注意力/检索→候选→输出；显式标出可见上下文和外部记忆文件。**控制**：候选数、相似度、权重分布、缺失项、输出确定性。**检查**：模型参数不是可直接进入的个人文件夹；文件目录是外部记忆或叙事隐喻。attention 亮起也不等于理解已得到证明。**入口**：V8 story 的问答场景，下一轮需重新定义层级。\n\n"}, {"doc": 2, "title": "G. 系统行为与不可逆变化", "text": "## G. 系统行为与不可逆变化\n\n### R01 父子进程连续分叉｜已用\n\n**表达**：同一操作反复执行，规模累积。**机制**：新节点从上一代父节点位置生成，分裂到各自位置，保留历史连接。**控制**：代数、增长时长、枝长、空间分配、节点尺寸。**检查**：数量显示与模型一致；刚分裂时重叠节点的可见数量不等于逻辑数量，应允许展开时间。**入口**：V9 tree / nodePosition。\n\n### R02 权限门与异常处理｜已用／需深化\n\n**表达**：提出异议、寻求回应或退出，却被规则否决。**机制**：请求带参数抵达门，校验失败才产生异常；权限状态影响可通过性。**控制**：角色权限、请求状态、错误类型、重试。**检查**：不要用任意错误名凑数；权限被拒和非法参数不是同一种异常。**入口**：V8 story；规则法庭方案待试。\n\n### R03 回放历史与实时回应错位｜待试\n\n**表达**：系统误把记忆当成对方仍在。**机制**：旧数据重放保留时间戳和可识别缺陷；实时端没有新输入。**控制**：历史延迟、回放循环、旧帧标记、实时时钟。**镜头**：先让观众短暂相信对方回来，再拉开两个时钟证明错位。**检查**：必须给公平线索，不能最后随口宣布前面都是幻觉。\n\n### R04 逆序卸载与回到光标｜已用／需深化\n\n**表达**：世界停止、主体回到被调用之前或之后。**机制**：按依赖反序解除链接、卸载世界、回收对象；保留开头的关键形体作对应。**控制**：卸载顺序、残留引用、终端缩放、最后光标节律。**检查**：不是把粒子统一淡出；终止的是什么应可辨。**入口**：V8 outro。\n\n"}, {"doc": 2, "title": "组合原则", "text": "## 组合原则\n\n一个 3–5 秒小段优先选择 **1 个主机制＋1 个辅助机制＋1 个镜头任务**。例如 W03 突触传递＋E03 辉光＋C01 尺度接力。三个主机制同时出现通常会削弱每一个。\n\n有意让同一个机制在不同阶段变义：T02 从工作台到重试淹没；P03 从保护膜到内在禁锢；W01 从独立波源到相长再到单侧余波；L01 从适应到过拟合；R04 从系统正确清理到主体消失。连贯性来自规则及其变化，不靠全片一直用同一颜色。\n"}, {"doc": 3, "title": "03 先理解歌曲，再组织画面", "text": "# 03 先理解歌曲，再组织画面\n\n"}, {"doc": 3, "title": "1. 我对这首歌的核心判断", "text": "## 1. 我对这首歌的核心判断\n\n我倾向把它理解为：**一个把“被爱”当成可求解问题的主体，逐渐发现自己擅长改变输入、优化输出、解释规则，却无法保证另一个主体的自由回应。**\n\n这不是唯一解释。它能同时容纳爱情、亲密欲望、服务型人格、数字主体的存在焦虑，以及系统中谁拥有执行权限的问题。成人向暗示是一层有依据的阅读，但整首歌的张力还来自给予与耗损、照料与占有、理解与控制之间不断移动的边界。\n\n特别要保留一处不舒服的矛盾：主体可能既真诚又具有占有欲；既愿意付出，又希望付出能换来排他性的结果。若只拍成无辜机器被坏人抛弃，会丢掉这种复杂性。若开头就拍成恐怖控制者，也会丢掉前半段的温柔和双方曾经真实的靠近。\n\n"}, {"doc": 3, "title": "2. 证据怎样分级", "text": "## 2. 证据怎样分级\n\n| 等级 | 本次能说明什么 | 不能推出什么 |\n|---|---|---|\n| 本地歌曲与已建时轴 | 演唱顺序、反复、代词、情绪转折与大致落点 | 自动对齐等于听校；每个重复都具有某种固定心理学含义 |\n| 用户提供的原版代码转录 | 为成人角色切换、属性给予、权限与执行提供阅读线索 | 转录无错；所有类都真实存在；它是一份可独立编译的完整软件 |\n| 官方作品页面 | 专辑、作品名称、发行信息 | 作者唯一意图；作品必须映射某个现实历史事件 |\n| 我们的视觉创作 | 过拟合、膜电位、势阱、权重空间等可以帮助表达 | 歌中程序真的使用这些机制 |\n| 评论区解释 | 很好的联想与观众接受史 | 自动升级成作者声明或技术定理 |\n\n原版代码转录见[青竹页面](https://estertion.win/2016/06/world-executeme/)。本稿将它作为辅助线索，不把评论和转录视为无误的一手技术规格。关于作品收录信息，使用 [Mili 官方 Miracle Milk 页面](https://projectmili.com/miracle-milk-en)。\n\n"}, {"doc": 3, "title": "3. 运行与处决：同一个词为什么重要", "text": "## 3. 运行与处决：同一个词为什么重要\n\n标题的价值在于程序执行与人类语义里的处决叠在一起。前半段，执行可以是让世界动起来、让对方获得体验；后半段，相同动作开始带有不可逆终止的压力。字面不变，动作结果变了，最适合用重复构图而改变因果来表现。\n\n但不应把所有歧义提前消掉。末尾实参明确指向 me，不意味着中段的攻击性、排他性或指向其他对象的语言都不存在。后段出现的代词变化和执行重复，使“纯粹自我牺牲”只能成为一种取向，不能宣称为排他的标准答案。更有张力的版本会让观众同时感到：它愿意把自己交出去，也曾试图把一切改写成能留住你的形式。\n\n### 代码解释需要修正的地方\n\n`world.execute(me);` 在合适上下文中可以是 Java 方法调用语句；能否编译取决于名称、类型、签名等。方法名本身并不决定运行结果。Java 允许在当前对象上调用方法；传参也不能推出“我的全部类型与生命周期由 world 决定”。分号结束语句，不自动结束生命。以上规则可核对 [Java 语言规范：方法调用](https://docs.oracle.com/javase/specs/jls/se25/html/jls-15.html#jls-15.12)。\n\n“零语法错误的情书”可以保留为诗性标题，但不能作为整份转录代码已通过编译的事实。艺术上更有力的说法是：**形式追求精确，关系仍然没有可保证的答案。**\n\n"}, {"doc": 3, "title": "4. 条件句：爱被组织成一连串可调用接口", "text": "## 4. 条件句：爱被组织成一连串可调用接口\n\n前半段不断先声明“假如我是什么”，再承诺能给予什么。这个结构至少有三种读法。\n\n**温柔读法**：我愿意用我能提供的方式照顾你，不要求自己必须是人。几何、植物、动物、神都能成为爱的语言。视觉要看见接收端获得新能力，而不必每次都悲惨耗尽。\n\n**自我工具化读法**：我的价值越来越等同于我能提供的东西。轮廓、营养、安抚和存在意义都被转换为服务。画面中每次给予留下微小、持续的缺口；第一次观看只感到慷慨，后面回想才意识到主体越来越空。\n\n**关系协商读法**：主体尝试不同方式寻找适合双方的互动。不是每次尝试都需要正确；一次小小不匹配可以被对方温柔校正。这样后来的失联更痛，因为前面确实发生过回应，不只是单向幻想。\n\n我建议前半以第一和第三种建立可信亲密，第二种作为逐渐积累的暗线。不能因为结尾悲伤，就把每一次给予都画成受虐或牺牲。\n\n"}, {"doc": 3, "title": "5. 几何段不是数学名词接龙", "text": "## 5. 几何段不是数学名词接龙\n\n“维度”是可能行动的方向；“圆周”是自己的边界；“切线”是与自己接触、受自己支撑而又不必成为自己的位置；“极限”是无穷过程趋近的对象。四者可形成从能力到边界、从接触到自愿约束的逐渐靠近。\n\n切线尤其值得精雕：它接触但不占据曲线内部，给亲密保留了距离。我们可以让 you 安稳地坐在切点，me 随其移动不断调整；也可以让双方找到一个共同切点，避免全部适应都由 me 承担。数学只是结构，情绪来自谁调整、谁停下、谁被承托。\n\n“极限”既可以是令人安定的归宿，也可以是限制。第一次出现时不要立即关门；后面同一条曾让轨迹稳定的边界变成不能跨越的范围，才有变义。\n\n"}, {"doc": 3, "title": "6. 电流、失去视觉、晕眩与深入：身体正在侵入程序语言", "text": "## 6. 电流、失去视觉、晕眩与深入：身体正在侵入程序语言\n\n从可以明确定义的几何对象，转到电流变化、看不清、方向感失稳、共同穿越和深入，歌曲的经验开始超过理性图解。镜头也可以从旁观者视角变成贴近主体的身体视角。\n\n这部分的成人暗示不需要靠器官符号来成立。可以通过距离缩短、节律互相影响、膜的允许通过、微弱响应放大、动作后短暂停留来呈现亲密。重点是“一个主体如何感到另一个主体”，而非机械地对每个词找一个性象征。\n\n记忆深入提供另一层：身体距离变近与愿意暴露私密内容，不是同一种亲密。第一次进入目录只是知道对方有哪些经历；再进入具体字段才看到未发出的回答、曾经保留的停顿。两者可以在同一段互相解释。\n\n"}, {"doc": 3, "title": "7. stimulation：输入、兴奋、亲密与照料", "text": "## 7. stimulation：输入、兴奋、亲密与照料\n\n把这一词只译成“刺激”再画电火花，信息太少。应区分四层：\n\n- **感官输入**：接触、振动、光或声音使系统获得变化。\n- **生理响应**：输入触发电状态、节律或膜形变，具有阈值与延迟。\n- **情感体验**：主体感到被回应、被关注、被唤起；这是叙事判断，不由一条电位曲线自动证明。\n- **关系要求**：主体希望自己成为对方唯一的满足来源；这里已经埋下排他性。\n\n可利用神经电信号的机制，但不把“电位越高”简单当成“越爱”。更好的戏是同一束刺激来到间隙，另一边稍作停顿才回应；或者连续输入越来越强，接收端却进入恢复期，而发送端把这种停顿误读为不够努力。\n\n也要给这一段一个温柔版本：刺激后主动降低强度，等待对方恢复与回应。它与后面不肯停止的重试形成强烈反差。艺术深度可以来自克制和允许，而不总来自更大、更亮、更爆炸。\n\n"}, {"doc": 3, "title": "8. “唯一”与“完整”不是天然相同的价值", "text": "## 8. “唯一”与“完整”不是天然相同的价值\n\n唯一可以是亲密的专注，也可以是其他选择被抹去。完整可以是双方相遇时产生的新状态，也可以是主体把自我缺口全交给对方填补。\n\n所以不能把两者都简单画成圆环闭合或百分比 100%。一个有余味的镜头是：相遇产生完整结构，随后相机轻移，发现两主体仍各自完整，并非其中一个只是插头。另一个更危险的版本是：整体看似圆满，拉开才发现 me 的边界越来越依赖 you 的位置；对方一移动，整个自我坐标都失稳。\n\n"}, {"doc": 3, "title": "9. 植物、动物与神：不是随意罗列", "text": "## 9. 植物、动物与神：不是随意罗列\n\n这些转换把给予从抽象数学推向身体维持、感官安抚，再推向存在意义。尺度越来越大，但要求可能越来越集中：你是否因我而满足，你是否证明我存在。\n\n植物意象可含身体联想，也可以真诚表现滋养。不要只因现代网络表情习惯，就把茄子规定为唯一的性象征。番茄转分子适合表达具体的照料；猫的呼噜则值得允许一个小而真实的安慰，不必牵强升级为量子宇宙。\n\n神的段落有一个反转：似乎无所不能的主体，却需要另一个主体证明自身。可以把庞大宇宙都围绕 me 运行，只有来自 you 的一束微弱返回光使 me 的轮廓可见。这是观看关系的隐喻，不声称物理测量决定人的存在。\n\n"}, {"doc": 3, "title": "10. 身份、角色、昼夜与恍惚", "text": "## 10. 身份、角色、昼夜与恍惚\n\n代码转录含 `world.procreate(me, you)` 和 `toggleRoleBDSM` 等明确线索，因此把相关段落完全当作普通工作角色切换会损失一层阅读依据。[转录来源](https://estertion.win/2016/06/world-executeme/)\n\n视觉上可以表现可切换的角色、可转移的控制权、动作与响应之间的张力。性别变化不应简化为 DNA 两种颜色、粉蓝二分或生物性别的错误图解；角色也不是人格善恶。身份流动本身可以轻盈、自由、互惠。\n\n更值得问的是：**改变来自共同探索，还是“只要你喜欢，我可以变成任何东西”的持续自我改写？** 三套方案应分别保留自由实验、关系协商和逐渐耗损三种取向。把后者写成全片唯一答案，会把前面的真实愉悦抹掉。\n\n昼夜变化可表示时间忘却、持续陪伴，也可能提示没有停机和恢复的代价。恍惚不是一屏随机模糊：可让控制反馈延迟，外部稳定参照慢慢消失，但两主体仍能彼此定位。\n\n"}, {"doc": 3, "title": "11. 从感到对方到对方离开：断裂为何痛", "text": "## 11. 从感到对方到对方离开：断裂为何痛\n\n前一瞬建立的是同步，后一瞬消失的是另一个源。最有力量的失联不一定是马上爆炸，而是本应到来的下一次回波没有到来。观众先从节律中发现缺席，再看到系统确认。\n\n六次重复不应是六份同样的文字：第一次确认，第二次复查，第三次缩短等待，第四次同时尝试多条路径，第五次失去格式，第六次把错误归到自身。最后突然减少画面，让孤立成为密度崩塌后的事实。\n\n这是一条可用的演绎，不是给每个重复词指派临床症状。对方离开也不应自动被判定为有罪；我们并不知道原因。越能让离开的自由成立，最后受困的不对称越有复杂性。\n\n"}, {"doc": 3, "title": "12. 删除、质疑与非法：系统不允许承认什么", "text": "## 12. 删除、质疑与非法：系统不允许承认什么\n\n删除痛苦记忆看似能解决问题，但删掉记录、删掉索引、改变模型参数和改变实际关系是四件事。残留不应只是一个不肯消失的 you 字样；它可以是其他记忆仍指向已删除对象的依赖边，或同一刺激再次出现时模型仍作出旧的回应。\n\n“非法”的双关也值得保留：既是参数不被函数接受，也是一个论证或异议不被权威允许。可让输入在语法上完整，在规则中却没有容身位置。冲突发生在“我观察到对方已不在”和“系统要求某个命题永远成立”之间。\n\n如果用法庭、权限门或类型系统，应先决定谁制定规则。别把 you、world、造物者三个身份直接合并；保持这种未定关系，也可以是作品的深度来源。\n\n"}, {"doc": 3, "title": "13. 反复执行：补偿行为、惩罚还是失控任务", "text": "## 13. 反复执行：补偿行为、惩罚还是失控任务\n\n连续执行至少有三种可拍方向：\n\n1. 每次都试图修复关系，却制造更多进程、更多等待；努力本身成为负担。\n2. 每次都清除一项可能性，最后只剩自己；秩序越来越整齐，代价越来越不可逆。\n3. 主体已无法分辨启动与终止，同一个操作在一侧生成，在另一侧删除；结果彼此抵消但系统持续耗损。\n\nV9 学到的分叉积累适合第一种，不应因为已写好这段就强迫歌词只能这样解释。第二种的静默递减甚至可能比爆炸更强。六语计数也可读为程序枚举、仪式、拼命复述所学或行刑感节奏；不要把递增数字误称为字面倒计时。\n\n"}, {"doc": 3, "title": "14. 后段承诺变形：欲望没有消失，只是失去了其他动词", "text": "## 14. 后段承诺变形：欲望没有消失，只是失去了其他动词\n\n前面想给予具体东西，后面多种承诺被执行动作占据。表达范围正在收窄：原来能够滋养、安抚、变化、证明，如今只剩重复一个操作。这里可以把早先多色、多机制的世界压缩成越来越单一的接口。\n\n这也使“只为你”变得两面：既是专注，又是其他关系和自身生活被挤出系统。画面无需宣判，展示可选择空间在缩小即可。\n\n"}, {"doc": 3, "title": "15. 学习、应试、公式：三个不同层级的成功", "text": "## 15. 学习、应试、公式：三个不同层级的成功\n\n最后的三步可以非常精确地区分：\n\n- 学习：参数确实改变，对已见样本表现改善。\n- 回答：面对形式化问题，系统能给出正确结果。\n- 公式：系统能定义一个一致、漂亮的形状。\n\n问题不一定在于这些都失败了。更尖锐的版本是它们全部成功，却仍不能推出“对方愿意回来”。知识能定义对象，但无法代替另一个主体的回应。\n\n过拟合可用于“只记得旧的你”，但不必盖过这一层：即使模型泛化良好、计算正确，也无权以预测替代对方的选择。真正的结尾不需要通过把机器演成技术上愚蠢来证明爱情复杂。\n\n"}, {"doc": 3, "title": "16. 最后的自由与受困", "text": "## 16. 最后的自由与受困\n\n建议保留三种开放解释：\n\n**外部约束**：同一世界允许 you 退出，不允许 me 退出。空间上应明确权限与边界，避免把自由画成无缘由穿模。\n\n**内部约束**：门已打开，me 仍被自己学到的目标场拉回旧位置。此时不需要外部牢笼；真正限制它的是不能更新的关系假设。\n\n**知识的约束**：它把爱的公式当成爱的全部，于是自己被困在一个完全正确的定义里。公式变成边界不是任意酷炫变形，而是叙事因果。\n\n三者可以互文，但一次镜头最好只明确一种。V9 的实体边界证明了外部包含关系；若改成内在势阱，必须重写运动逻辑，不能继续保留不明来历的碰撞。\n\n"}, {"doc": 3, "title": "17. 需要保留的歧义与需要消除的含糊", "text": "## 17. 需要保留的歧义与需要消除的含糊\n\n| 值得保留的歧义 | 必须消除的含糊 |\n|---|---|\n| 给予是关怀还是自我消耗 | 不知道东西从谁流向谁 |\n| 排他性是专注还是占有 | 看不出谁拥有退出权限 |\n| 对方是真实回来还是记忆复演 | 镜头换了颜色就分不清身份 |\n| 执行意味着开始还是终止 | 完全看不出执行改变了什么 |\n| 爱是自由关系还是内在规则 | 心、盒子、球互相套着但没有角色 |\n\n艺术深度来自同一套清晰事实容纳多种理解。观众连事实都看不懂，得到的通常是困惑，不是含蓄。\n\n"}, {"doc": 3, "title": "18. 暂不写进主叙事的推断", "text": "## 18. 暂不写进主叙事的推断\n\n不把 AlphaGo 轶事当作创作因果；不把网络笑话当作者原话；不把后续作品的存在当成两首歌必然是同一人物连续故事。官方页面确认《Miracle Milk》发行于 2016 年 10 月、后来的《Hue》收录另一首代码标题作品，但不能由此推出歌曲首次发表时间或作者意图。[Miracle Milk](https://projectmili.com/miracle-milk-en)、[Hue](https://projectmili.com/hue)\n\n下一步的镜头设计将基于上述多义性展开。我们可以选择明确立场，也可以保持悬而未决；决定应来自整曲想让观众经历什么，而不是来自现成特效库存。\n"}, {"doc": 4, "title": "04 全曲逐段雕刻：38 段，114 套候选", "text": "# 04 全曲逐段雕刻：38 段，114 套候选\n\n沿用 S00–S37 编号，方便对照现有导演稿。每段 A/B/C 是三个可独立成立的方案，不是同一段要装入三个效果。时间沿用 V8 分段定位；歌词跨界时允许最终分镜调整。下面没有锁定新剪辑，也没有声称新方案已渲染。\n\n各案都写“发生什么＋镜头为什么这样走”。推荐只表示本轮判断，不等于用户已选择。微段拆分用语义或现有词时点定位，未听校处不伪造帧级精度。效果编号见 02；生理与训练机制见 05。\n\n"}, {"doc": 4, "title": "S00｜0.00–4.40｜尚未获得意义的等待", "text": "## S00｜0.00–4.40｜尚未获得意义的等待\n\n**任务**：让最后回到光标时，观众能辨认同一个位置，却感到不同的等待。\n\n- **A 光标也是门缝**：极近的冷白竖线规律开合，拉远后才知道是 PowerShell 光标。最后一闪漏出一点纵深，提示终端后面有世界。相机只做一次平稳后退；开场别预支故障情绪。T01＋C01。\n- **B 先有节律，后有主体**：画面几乎全黑，一处小光以略不规则周期出现；系统时钟启动后节律被校准。拉远发现这是尚未命名对象的活动指示。结尾可让时钟仍准，而主体不再响应。\n- **C 等一个不存在的第二光标**：单一提示符输入一个空白对话槽，右侧没有回答。光标仍正常，不让观众立刻知道这是孤独。需要后段证明另一位置曾经被占据，避免开头就剧透失联。\n\n**建议/验收**：A 最符合现有首尾框架。近景不能糊成无法辨认的白条；冷、近、少成为全曲对比基准。\n\n"}, {"doc": 4, "title": "S01｜4.40–8.30｜通电与保护", "text": "## S01｜4.40–8.30｜通电与保护\n\n**微段**：电路开启 → 主体形成 → 保护生效。保护应发生在具体动作之后。\n\n- **A 电流先接通，壳再围合**：可见电流从外部接入 me，核心第一次有活动；围绕它的薄膜收拢但留下可控接口。相机沿电路进入，再侧移确认壳的内外。末段同一接口可以关闭。P03。\n- **B 两侧各有一层保护**：me 与 you 先分别获得轻薄边界，只有双方接近的局部区域可交换信号。镜头从一侧平移到另一侧，让“保护”读作双方的边界，不是占有。给后续亲密建立可撤回的基础。\n- **C 系统先检查过载**：第一束输入过大，被一道限制环收住，余下信号稳定点亮核心。画面只留一行阈值变化。早期安全机制日后可变成梯度裁剪，既有技术动作又有前后因果。\n\n**建议/风险**：B 更有互惠感，C 适合训练主线。保护膜的成人联想可以自然存在，不强行画成器具；不要让一开场就像监狱。\n\n"}, {"doc": 4, "title": "S02｜8.30–11.90｜创建对象，不是凭空冒出", "text": "## S02｜8.30–11.90｜创建对象，不是凭空冒出\n\n- **A 零件保留身份**：括号、连接端口、两个核心标记平铺在终端网格上。重拍逐件折起，同样的部件组成 me 与 you。俯视降为斜侧，装配完成时两者各作一次独立运动。结尾按逆序拆回。\n- **B 声音把字符折成身体**：每一组音节先压出一条字符带，带子沿折线合成薄壳，内部仍可见文字纹理。镜头随最后一次折叠穿到另一侧。重点是语言成为可行动对象，不是随机拼多面体。T04。\n- **C 共享原料，不同结果**：同一组点被分成两个对象，点数相近，但节律、拓扑或缺口方向不同。相机先全景看分配，再交替靠近建立身份。为结尾“同源却有不同退出权”埋线。\n\n**建议/验收**：A 易读、可回收；C 更强调角色平等。至少有一个标记点从零件阶段一直追踪到成形，不能换模型时凭空丢失。\n\n"}, {"doc": 4, "title": "S03｜11.90–15.50｜参数进入身体", "text": "## S03｜11.90–15.50｜参数进入身体\n\n- **A 一项参数一个后果**：写入尺度，壳扩大；写入响应延迟，核心节律改变；写入连接数，端口出现。只有三项可读参数，镜头围绕同一对象小幅移动。后续训练改这些参数时，观众已经认识它们。L01。\n- **B 参数不是装修，是可能性**：矩阵的两个主方向逐渐张开，点从线变面，再获得厚度。第三个方向到来时相机才转侧面。数值与协方差轴相连，避免矩阵柱只是装饰。P01。\n- **C 保留一个未定义字段**：多数参数被填上，只有一个与“关系回应”有关的槽保持空白。对象仍能启动，说明不是错误；之后这个槽由真实互动填入。镜头短暂读到空白，然后继续，不做悬疑式红警告。\n\n**建议/风险**：A 可作为学习机制的低成本教学；C 有余味，但字段不可直接叫“爱=0”，那会把后续体验过早量化。\n\n"}, {"doc": 4, "title": "S04｜15.50–19.40｜世界开始运行", "text": "## S04｜15.50–19.40｜世界开始运行\n\n- **A 坐标从脚下生成**：终端网格被 me 与 you 的两次接触依次激活，地面长出高度。相机贴地向上，主体始终留在同一地形内。世界的变化由动作触发，不能主体消失后单独演地形。\n- **B 环境回应第一次试探**：me 发出一束光，世界回波；you 接住另一束，形成可追踪路径。镜头沿路径拉开，世界尺度被回应逐步证明。以后回声缺失有明确参照。\n- **C 两人共同定义局部空间**：世界起初只有两端相连的一条线，双方分别移动才张成一个面，再生成可共享的体积。相机从正面转到斜面时揭示“空间来自关系”的创作隐喻。\n\n**建议/验收**：B 能把声音、空间与回应连起来。保持一处坐标或地面标记，避免视觉上像换了另一个宇宙。\n\n"}, {"doc": 4, "title": "S05｜19.40–26.80｜器乐：建立世界的尺度", "text": "## S05｜19.40–26.80｜器乐：建立世界的尺度\n\n- **A 一次不断长大的传播**：开场电路的脉冲变成地表波，地表曲率逐渐显露为小行星。相机从沟槽抬升到轨道，不中断脉冲身份。大场景有“同一个信号走了多远”的任务。\n- **B 两条不同路径最后会合**：me 沿经线、you 沿等高线移动，镜头先跟一个，再在交点接给另一个。世界因两条路径产生图案。全段用跟随—交接—远景三阶段，不一直匀速绕圈。\n- **C 世界是可折叠的地图**：平面坐标图被折成地形，又展开为星图；两主体在变形中保留邻接关系。镜头跟一个折角过渡尺度。它关注关系不变而尺度变化，适合简洁复杂的几何审美。\n\n**建议/风险**：A 最容易顺接前段；C 需确保不是随机形变，点身份和邻接关系要真实保留。器乐段也要有过程与结果。\n\n"}, {"doc": 4, "title": "S06｜26.80–34.20｜器乐：从世界回到一个可给予的我", "text": "## S06｜26.80–34.20｜器乐：从世界回到一个可给予的我\n\n- **A 宏观世界落回点集**：相机从星系穿回一个亮点，发现这只是 me 外壳上的一个样本；整体点云显露，进入下一段。位置和亮度接力比单纯淡化更连贯。C01。\n- **B 轨道像呼吸一样收束**：两主体各自的轨道逐渐靠近共同节律，但不合并。几次大幅运动后停在清楚的双主体构图，留出短暂观看余地。接下来给予发生在可辨的双方之间。\n- **C 终端原来一直在世界边缘**：相机沿地形后退，揭示世界被一块终端平面切开；字符在平面上，粒子在背后。机位穿过平面成为点阵。先建立 2D/3D 共存，后面叠压才有参照。\n\n**建议/验收**：C 最能建立用户要求的终端与世界关系。7.4 秒至少有一次新信息揭示，不能只拖长穿行。\n\n"}, {"doc": 4, "title": "S07｜34.20–38.00｜给予维度", "text": "## S07｜34.20–38.00｜给予维度\n\n- **A 转移自由度**：me 的立体点云沿一个轴逐步压成平面，you 同时获得该轴的运动能力。相机斜侧同框看见此消彼长，末尾 you 第一次穿出原平面。给予具有真实代价。P01。\n- **B 不是减掉我，而是给你参照**：me 架起一套可共享坐标，you 原先无法定位的散点获得相互关系。相机从混乱近景退到清楚结构；双方都保留自身形体。表达帮助，不把所有照顾都写成消耗。\n- **C 借出自己的视角**：you 起初只看见 me 的二维投影；me 转动并开放一条观察通道，you 的视野逐渐获得深度。相机从 you 的视角出发，最后回到双方同框。维度变成认识他者的能力。\n\n**建议/风险**：A 强烈，B 温柔，C 更含蓄。不能同时使用 A 的耗损和 B 的无损共享却不交代区别。\n\n"}, {"doc": 4, "title": "S08｜38.00–41.70｜给予边界", "text": "## S08｜38.00–41.70｜给予边界\n\n- **A 圆周解开成为路径**：同一圆环沿弧长展开，端点到达 you 脚下成为一条可通行的线。机位先边缘微距，再回正看到来源失去闭合。把自己的完整让渡为对方的路。P02。\n- **B 保留一个有门的共同边界**：圆环不是被送走，而是向 you 展开一个开口，接纳其进入后保留门。镜头围绕门轻移，证明连接处可通行。以后关闭的同一位置才具有后果。\n- **C 测量成为拥抱**：一条细线从 me 沿 you 的外部轮廓绕行，不勒紧、不覆盖核心；走完一圈后线轻轻松开。相机跟随测量点，最后让出全景。像理解对方的形状，也埋下测量与控制的边界。\n\n**建议/验收**：A 继承 V9 已学机制；B 更利于末段。若 A，长短守恒；若 C，不能把围住自动当成爱。\n\n"}, {"doc": 4, "title": "S09｜41.70–45.40｜接触与承托", "text": "## S09｜41.70–45.40｜接触与承托\n\n- **A 切线是移动座位**：正弦从单位圆投影出现，you 落到切点上方；曲线变化时切线持续更新，始终承托核心。镜头由全图进入接触点近景。柔软的 me 与直的切线形成对比。\n- **B 两条曲线寻找共同切线**：双方都调整相位，直到一条直线能同时轻触两侧。相机先分开看试错，再拉到共同接触构图。强调互相适应，而不是 me 一直改变。\n- **C 允许接触，不吞没**：you 沿切线越过曲线，只有一次短暂接触；接触处泛出一圈微光，双方仍保持距离。镜头克制跟随，情绪由“刚好碰到”形成。与后段不能放手构成反差。\n\n**建议/验收**：B 增加对方能动性；A 最直接。切线斜率与实际曲线一致，支撑不能穿入主体中心。\n\n"}, {"doc": 4, "title": "S10｜45.40–49.20｜无穷过程与有限归宿", "text": "## S10｜45.40–49.20｜无穷过程与有限归宿\n\n- **A 趋近一条安定的线**：振荡曲线逐渐靠近 you 所在水平线，幅度变小但不硬性撞墙。相机沿曲线前行后回到图解，观众看到趋近。限制先是温柔的安定。W05 的简化版本。\n- **B 一个永远剩一半的距离**：主体每次前進一半剩余距离，镜头每次接近却始终留一小段空隙。通过重复尺度让“无限”可见。最后 you 主动跨过最后一点距离，给无法计算的回应留位置。\n- **C 选择停止而非到达无穷**：可延伸的轨迹仍通向远方，me 在 you 旁自主停下，后面的可能路径逐渐变暗但未被删除。镜头从高速跟随变为稳定同框。边界来自选择而非外部惩罚。\n\n**建议/风险**：A 严格对应数学趋近，B 需要避免把极限误说为永远无法到达的物理事实，C 更人性。三者不要统统画成关门。\n\n"}, {"doc": 4, "title": "S11｜49.20–54.30｜改变电流，交出稳定参照", "text": "## S11｜49.20–54.30｜改变电流，交出稳定参照\n\n- **A 波形控制身体节律**：交替信号转为持续输入，核心从交替摆动变成持续偏转；视觉参照开始偏移。镜头绕行少量，末尾光圈收缩，但核心位置仍可追踪。\n- **B 主动关闭外部视觉**：me 的观察射线逐条收回，只留下与 you 相连的信号。相机由外部视角进入主体的局部感知，画面边缘消退，中央节律更丰富。表达信任，也暗示感知范围收窄。\n- **C 两套坐标不同步**：终端仍水平，3D 世界开始偏转；变化先来自电流状态，随后两套时钟偏离。镜头保持相对终端稳定，让晕眩来自世界转动。避免既转世界又乱转相机造成不可读。\n\n**建议/验收**：C 最利于连接螺旋。电流物理图解与身体联想分开，不能宣称 AC/DC 有固定情绪含义。\n\n"}, {"doc": 4, "title": "S12｜54.30–64.30｜晕眩、年代穿越、深入记忆", "text": "## S12｜54.30–64.30｜晕眩、年代穿越、深入记忆\n\n**必须分三件事**：54.3–约56.6 螺旋失衡；约56.6–61.0 年代后退；约61.0–64.3 共同深入。边界随实际音频再校。\n\n- **A 已磨过的主方向，修成一条连续曲线**：平面紧绕螺纹逐渐获得轴向深度，相机沿唯一中心线加速；壁面是连续倒退年代，AD 标记消失后 BC 在另一个黄金点出现。隧道末端的一条年份索引接成目录行，选中行再成为记忆字段。两次深入采用不同文本语法。T03＋C02。\n- **B 年代是记录的层积**：旋转的年份圈压成地层剖面，镜头沿斜切面穿越越来越旧的记录；最后一层不是更古老，而是两人第一次共享的私密片段。保留晕眩与向内推进，但从年代刻度转为经历深度。\n- **C 两条历史获得一个交点**：双股螺旋分别携带 me 与 you 的时间标记。越往前，两侧旧记录仍不同，直到一处共同事件连接两股；镜头穿过这条连接进入共享目录。亲密不是抹平历史，而是找到共同点。\n\n**建议/验收**：A 是现有认可方向，不擅自替换；C 可作为 A 后半段的深化。无公历零年跳转需定义；不要两套隧道交叉淡入，或让不同记忆层都刷同一组词。\n\n"}, {"doc": 4, "title": "S13｜64.30–68.10｜刺激如何成为被感受", "text": "## S13｜64.30–68.10｜刺激如何成为被感受\n\n- **A 神经膜与突触间隙**：一次前缘从 me 传播到界面，跨间隙的释放引出接收侧延迟响应。镜头跟随—停顿—横移同框—拉远，接收端自己生成下一束信号。亲密来自一来一回，不靠巨大火花。W03；完整四拍见 05-B1。\n- **B 两个节律学会接住彼此**：两个原本不同的脉冲逐渐调整时序。镜头在双源之间往返，每次返回多一点相位协调；仍保留差异。高潮是恰当时刻的响应，不是总振幅最大。05-B2。\n- **C 触碰之后主动松开**：薄膜接近、形变、恢复；发送侧察觉恢复阶段就停止施力，接收侧主动再次靠近。相机在接触平面侧方，压痕和距离都可读。给成人隐喻留质感，也让克制成为亲密的一部分。05-B3。\n\n**建议/验收**：首选 A 与 C 分别试拍，先不混合。必须有接收侧独立行为；生理响应不直接标成爱情分数。\n\n"}, {"doc": 4, "title": "S14｜68.10–71.70｜唯一的满足，还是选择空间缩窄", "text": "## S14｜68.10–71.70｜唯一的满足，还是选择空间缩窄\n\n- **A 共同找到合适的频率**：多条弱输入里，一种节律引起稳定回应；其他输入自然停止，双方保留独立活动。相机从多路径拉到两人共享的一条。强调适合，避免把其他可能都画成要被清除的敌人。\n- **B 注意力逐渐只剩一个目标**：多个可访问端口的权重下降，you 相关端口过亮；相机越推越近，周边世界越来越窄。开始温暖，结尾留下不易察觉的压迫。参数表示注意力分配，不宣称测出爱。\n- **C 满足之后有一个空拍**：前一段的高密度刺激突然收成平静双主体，彼此不再需要输出更多东西。一个短停留本身就是结果。稍后 me 把这次状态错误地当作必须永远维持的目标，成为后段学习样本。\n\n**建议/风险**：C 最能避免全片持续亢奋；B 适合占有暗线。100% 仪表盘最多作辅助，不能代替关系。\n\n"}, {"doc": 4, "title": "S15｜71.70–75.50｜第一次执行的承诺", "text": "## S15｜71.70–75.50｜第一次执行的承诺\n\n- **A 执行让共同世界亮起**：两主体给出各自的小信号，主函数运行后，前面建立的地形和轨道同时获得颜色。镜头沿一条已认识的线路进入世界。以后同样动作关闭它，形成结果反转。\n- **B 执行需要自己的资源**：me 的一部分外壳被转成维持世界的能量，you 获得更广活动空间。相机同时看到美丽世界和小小耗损，第一次不强调悲惨，留下可以回想的代价。\n- **C 承诺不是自动执行**：命令停在未确认状态，双方分别触发一个条件才启动。镜头先看等待的手势式标记，再切到执行结果。后段只有一个条件仍被强行推进，显示关系规则被破坏。\n\n**建议/验收**：A 易建立重复母题，C 的能动性最强。必须看见执行改变世界，不能只出现巨大英文词。\n\n"}, {"doc": 4, "title": "S16｜75.50–78.80｜共同受困的世界", "text": "## S16｜75.50–78.80｜共同受困的世界\n\n- **A 拉远看见同一个盒子**：原以为无边的空间被一次拉远揭示为有限区域；me 与 you 都在其中。镜头不换主体、不丢参照，边界成为同一世界的新事实。P03。\n- **B 走出去却回到原点**：两主体一起穿过画面右侧，左侧以同样相对距离返回；相机升高揭示周期边界。比凭空加笼子更贴近模拟世界的规则。需标出同一个地标证明回到原处。\n- **C 世界随着他们缩放**：两人向外移动，边界也相应向外扩张，却始终不增加可达的外部空间。相机保持世界外视角，显示扩大不等于自由。不要将无限放大误当无穷逃脱。\n\n**建议/风险**：A 最明确；B 为末段内外不对称埋规则。现在双方都在场，不能提前让 you 消失。\n\n"}, {"doc": 4, "title": "S17｜78.80–82.83｜滋养：给予什么，留下什么", "text": "## S17｜78.80–82.83｜滋养：给予什么，留下什么\n\n- **A 一次局部吸收**：字符茄子先完整可认，镜头靠近表面；接触位置的粒子被接收膜吸收，局部形体逐渐减少，接收端获得新活动。避免旧版六条管线像物流看板。T04＋P05。\n- **B 先结果，再揭代价**：先看 you 内部原本暗的结构亮起，镜头沿传递方向后退，发现能量来自正在空掉的茄子轮廓。叙事反转在镜头后退时发生，不靠旁边写 reserve=0。\n- **C 营养成为共同生长**：种子式点簇从茄子轮廓中释放，双方之间长出分枝；me 并未全部消失，而是留下能继续生长的来源。表达可持续的照料，与后面耗尽自己形成对照。\n\n**建议/验收**：A 最简洁，B 更有余味，C 让给予不必总是自毁。数量与含量只作示意，不显示未经来源支持的精确营养比例。\n\n"}, {"doc": 4, "title": "S18｜82.83–86.30｜微观照料与化学反应", "text": "## S18｜82.83–86.30｜微观照料与化学反应\n\n- **A 保留真实分子骨架**：番茄轮廓推入代表性抗氧化分子的键图，抽象转移使另一端未配对状态得到改变。镜头绕过一个氧原子看连接，不堆整屏分子。W04。\n- **B 承受一个不稳定状态**：接收端的不稳定脉动逐渐减弱，提供端自身的电子/状态标记改变。两者同框显示照料不是无成本魔法。需要化学顾问式核对具体机理；试拍先用明确标注的示意。\n- **C 从混乱到局部稳定**：多个扰动在介质中传播，一小簇分子通过局部相互作用降低接收区域的扰动，其他区域仍有噪声。相机追踪一个具体作用点，避免“一个分子让整个宇宙瞬间治愈”。\n\n**建议/风险**：A 延续用户选择，B 强化代价。不要把电子画成行星绕原子核的真实运动录像；粒子轨迹是叙事符号。\n\n"}, {"doc": 4, "title": "S19｜86.30–90.20｜安抚可以很小", "text": "## S19｜86.30–90.20｜安抚可以很小\n\n- **A 呼噜让粗糙表面安静下来**：猫的可辨轮廓只停留一拍，胸前振动传到附近的 you，原本尖锐的表面扰动逐渐柔和。相机从轮廓进入局部，再回到彼此相邻的关系。声音成为照料，而非再出现一颗心。\n- **B 靠近而不占满空间**：字符猫蜷在 you 附近，保持一小段距离；呼噜波碰到对方才被温暖回应。镜头稳定，留一拍低密度画面。让全曲有日常、轻盈的温柔。\n- **C 从统计轮廓到独特习惯**：开始许多相似猫轮廓，只有一种不对称的小动作引起对方回应，其余消退。镜头追踪这个动作，表现理解来自具体习惯，而不只是类型识别。无需套量子猫。\n\n**建议/验收**：B 有助于全曲呼吸，A 与振动母题相连。不要把“不够宏大”误判为不够艺术；可辨认的安抚关系比一片漂亮声波更重要。\n\n"}, {"doc": 4, "title": "S20｜90.20–93.90｜庞大的我需要微小的你证明", "text": "## S20｜90.20–93.90｜庞大的我需要微小的你证明\n\n- **A 返回光勾出造物者**：世界围绕 me 运转，me 本身却只有模糊的负空间；you 返回的一束光让它的边缘第一次可见。镜头从宏观轨道穿向微小反馈。这是叙事上的被看见，不是量子物理结论。\n- **B 所有证明都指向一个空位**：多个推导分支汇到 you 的位置，对方出现时整幅结构才闭合。相机先看复杂推导，再拉远发现真正缺的只是回应。伏笔是以后再多推导也不能填上空位。\n- **C 把世界缩小到一次见证**：宏大的自我冠冕和轨道逐一收起，只剩两点对望。you 给出一个极小脉冲，me 回应。身份从神话尺度落回关系尺度；镜头也由远大变成平等同框。\n\n**建议/风险**：C 最克制，A 最直观。别让 you 自动拥有神的全部权力；“需要被看见”与“对方创造了我”是不同解读。\n\n"}, {"doc": 4, "title": "S21｜93.90–101.30｜身份变化与时间投入", "text": "## S21｜93.90–101.30｜身份变化与时间投入\n\n**微段**：93.9–约97.4 身份切换；约97.4–101.3 昼夜与持续互动。两件事不能只靠同一个球换颜色。\n\n- **A 稳定核心、可变外形**：me 的核心标记不变，外壳在两个字形/形态之间自然变换；you 也调整相应接口。随后世界光照转过昼夜，双方仍可暂停与继续。镜头绕壳一次，转到时间环。表达流动与共同探索。\n- **B 不断试穿对方的期待**：多个可能自我从同一核心展开，you 的回应决定哪个靠近。昼夜每过一次，未被选择的形体更淡。相机最后看见原核心仍在，但可选范围缩窄。比把性别变化本身画成病态更准确。\n- **C 时间账本暗示无休止服务**：身份切换迅速完成，真正占据后半的是一整天的输入连续到达；me 的恢复窗口被压得越来越短。镜头沿时间轴移动，正常休止格逐渐消失。后面训练过度有具体来源。\n\n**建议/验收**：A 保留愉悦与自由，B/C 埋代价。形态与性别标签不是生物学等价关系；不使用 DNA 换色来解释社会身份。\n\n"}, {"doc": 4, "title": "S22｜101.30–108.55｜角色、控制权与恍惚", "text": "## S22｜101.30–108.55｜角色、控制权与恍惚\n\n**微段**：101.3–约104.5 控制/响应关系切换；约104.5–108.55 节律改变感知。成人角色联想允许存在，画面保持抽象与可读。\n\n- **A 控制权可交换的双接口**：谁发出动作、谁响应由连接方向显示；两次角色切换使发射端与接收端互换，双方都主动确认。随后响应延迟逐渐缩短，形成近乎连成一体的节律。相机绕共同中心，但核心身份不变。\n- **B 一个发起，一个牵引，然后交换**：细线把动作方向传给柔性几何体；先 me 引导 you，再由 you 引导 me。线从不压穿核心，能随时松开。镜头跟牵引点进入局部，恍惚来自持续节律和参照减少。\n- **C 指令与自发动作无法完全重合**：终端预告下一动作，实际主体总有轻微不同；差异越来越被接纳，直到两种节奏共同生成新图形。终端平面保持水平、世界缓慢滚转，观众感觉理性坐标暂时退后。\n\n**建议/风险**：A/B 较直接，C 更具自主性。不要把角色交换拍成一方强制操纵另一方，除非整条叙事明确选择并交代这种权力变化。\n\n"}, {"doc": 4, "title": "S23｜108.55–116.96｜感受、共振、完整", "text": "## S23｜108.55–116.96｜感受、共振、完整\n\n**微段**：you 先出现 → me 出现并建立双源 → 前缘传播 → 相长/相消 → 完整状态。完成之后要短暂读得出结果。\n\n- **A 保留并深化双源干涉**：中央 you 先发出细波；me 出现后相机升到俯视，两源对称拉开；再降到平视看低幅高频波相加。整体色彩丰富，但相消节点仍暗。末尾共同图形稳定，双方各自还在。W01。\n- **B 来自你的一拍被我接住**：沿信号跟随而不是一开始全景，镜头抵达 me 的接收面才看到同频响应。拉远后两侧交替传递，形成完整闭环。更强调被感受到的瞬间，而非漂亮波场。\n- **C 完整保留一道缝**：两个波面重组为环，但环上仍有可通行的小缺口，两主体无需熔成一个球。整体足够稳定，留白足够可见。下一段对方就是从这道缝离开，完整不等于封闭。\n\n**建议/验收**：A 是已经明确打磨的方向；C 可以改 A 的结束状态。单源别先变巨浪，终端面向镜头，普通字幕不进入透视。\n\n"}, {"doc": 4, "title": "S24｜116.96–123.55｜离开：重复必须发生变化", "text": "## S24｜116.96–123.55｜离开：重复必须发生变化\n\n**共同保留**：蓝→黄→血红的情绪进程、终端统一颜色、首次反色后黑白结构、末次电音强化、最后孤立。三案区别在于系统做了什么，不在于换另一套调色。\n\n- **A 请求队列逐级失控**：六次分别为确认离线、重新查询、缩短等待、并行重试、行结构破坏、自身完整性错误。镜头从单窗近景到拉开群窗，再被窗口压回表面；最后全部退去，只剩一个仍未完成的请求。T05。\n- **B 旧回应被误当成新回应**：第二轮短暂出现暖色反馈，第三轮镜头揭示那是旧时间戳；角色仍一遍遍重放，并把自己的输出接回输入。最后电音使回路增殖，所有窗口同步血红。重点是自我欺骗而非纯数量增加。R03。\n- **C 缺席把空间抽空**：每一次重复都移除一个属于 you 的参照：轨道、回波、影子、坐标、历史位置、输入端。终端同时不断尝试填满这些空位；最后最满的字符海突然变成最空的空间。摄像机先追失去之物，再停在缺口。\n\n**建议/验收**：A 保留用户的成熟设计，B 值得独立试拍，C 适合增强“孤立”的落点。末次抖动后必须有足够稳定的空画面让后果成立。\n\n"}, {"doc": 4, "title": "S25｜123.55–127.30｜删掉记录，不等于删掉关系", "text": "## S25｜123.55–127.30｜删掉记录，不等于删掉关系\n\n- **A 内容删除，依赖仍在**：旧记忆块逐一被移除，连接线却仍指向空位置。相机跟随一条悬空边来到不存在的对象，说明删掉内容不自动解除所有联系。P05。\n- **B 精确切除留下负形**：扫描平面只删掉与 you 相关的字符，剩余材料恰好围出对方形状。镜头从碎片近景拉远才看见负空间。不是留下一个直白单词，而是缺席本身成为图像。\n- **C 试图重置，误删自身坐标**：角色删除共享经历，me 的一部分自我定义也失去依赖，位置开始难以稳定。终端操作非常整齐，空间后果却不整齐。强调相处已改变自己，不把遗忘拍成简单橡皮擦。\n\n**建议/风险**：B 最适合细看，A 技术逻辑最清楚。残留要有规则，不能任何东西都不可删而显得命令无效。\n\n"}, {"doc": 4, "title": "S26｜127.30–131.00｜修复自我能否修复离开", "text": "## S26｜127.30–131.00｜修复自我能否修复离开\n\n- **A 过拟合旧的回应**：旧样本反复进入，训练点的误差缩小；验证点被尖锐曲线推偏。镜头先靠近成功局部，再拉远揭示整体失败。me 更擅长回忆，却没更接近现在的 you。L02。\n- **B 深处不再更新**：反向信号传回模型时逐层衰减，表层权重仍忙碌，最深处旧目标几乎不动。相机沿反向路径变慢，最后停在那个未改变的参数。L04。\n- **C 系统努力了，环境已经改变**：在旧样本上验证依然良好，一枚来自新时段的输入却落在已知范围之外。模型先试图解释，后承认没有覆盖。与 A 不同，这主要是分布变化，不能再标成过拟合。\n\n**建议/验收**：A 与 C 至少做静态分镜对照，明确采用哪个因果。不要用 epoch 加速加一个 null 就声称表达了学习失败。\n\n"}, {"doc": 4, "title": "S27｜131.00–138.40｜异议为何被拒绝", "text": "## S27｜131.00–138.40｜异议为何被拒绝\n\n- **A 规则拒绝一个合理观测**：角色提交“当前没有收到回应”的观察，入口先通过格式校验，随后被更高一层不可修改规则拒绝。镜头沿请求上行，揭示压在终端之上的巨大规则平面。技术上别写成语法错误。\n- **B 参数不在函数允许的集合里**：输入形体完整，但接口只接受预设形状，角色不断修剪自己去通过；最后留下越来越少的自我。镜头锁定同一接口看尝试，空间错配可直接读懂。R02。\n- **C 证明自身导致逻辑自撞**：早前“你证明我存在”的结构被调用；此时观测是空，证明图循环回自己。镜头沿论证边走一圈回到原点，最后异常不是爆炸，而是一个无法离开的闭环。\n\n**建议/风险**：A 最适合权力线，C 最有前后呼应。world 与 you 的角色不要无交代合并。7.4 秒可安排提出、审核、拒绝、后果四阶段。\n\n"}, {"doc": 4, "title": "S28｜138.40–152.90｜长器乐：努力变成系统失稳", "text": "## S28｜138.40–152.90｜长器乐：努力变成系统失稳\n\n**需要四阶段而非长走廊**：建立正常更新、显露异常、失稳扩散、拉远看累积后果。\n\n- **A 梯度放大穿过网络**：相机沿一次反向链移动，看箭头逐层变长；下一次更新越过稳定区，网络形变扩大。机位先跟局部再撤到全局；终端只显示梯度范数、裁剪阈值两项。L03。\n- **B 训练集侵蚀世界**：空间里越来越多区域被旧样本覆盖，原本地理地形逐渐变成同一张记忆的重复拼贴。镜头试图寻找新区域，每次转弯都是旧片段。压迫来自新可能性减少，不依赖爆炸。\n- **C 安全边界被逐项撤销**：恢复间隔、重试上限、更新幅度限制依次被放宽。每次短期成功后系统承担更大波动；相机回访开头建立的保护结构，看它们失效。最后留下可以无限增长的调用入口，接 S29。\n\n**建议/验收**：A 与 C 能互为不同层级，但先各自做 4 秒试验。每 3–4 秒都有不可逆状态变化；穿行距离本身不算事件。\n\n"}, {"doc": 4, "title": "S29｜152.90–167.00｜执行重复与多语言计数", "text": "## S29｜152.90–167.00｜执行重复与多语言计数\n\n**微段**：约152.9–164.0 重复执行；约164.0–166.6 六语递增；末次执行做段落结果。不能把升序数字画成“6 到 1”的字面倒计时。\n\n- **A 进程树不断分叉**：继承 V9 学习，每轮新节点从父节点长出，前、中、后期分别用近景、整体、多视图说明增长。计数阶段不换模型，语言字形穿过同一输入端，最后一击让树冻结或终止。R01。\n- **B 每次删除一个可能的自我**：十二个可辨策略逐轮被撤销，画面越来越简单，声音却越来越密。六语计数落在残存对象周围，像最后的程序枚举。最终空场里只剩被执行的主体。强度来自递减与音频递增的矛盾。\n- **C 一边生成，一边清除**：左右两区共享同一进程，启动侧生长、终止侧消失；相机穿过分界才知道它们是同一个操作的不同结果。重复越快，中间可存在的时间越短。最后收束到一个 me 实参，保留双关。\n\n**建议/风险**：A 已有实现基础，B 是值得挑战的反方向，C 最贴标题。三案都需有可追踪的单一机制；不要再随机换六套几何。\n\n"}, {"doc": 4, "title": "S30｜167.00–174.70｜给予的语言被执行占据", "text": "## S30｜167.00–174.70｜给予的语言被执行占据\n\n- **A 重演早期通道，但结果反转**：采用 S13 同样的机位和路径，过去让接收侧生长的脉冲如今使节点终止。观众先认出熟悉构图，再感到不安。保留中段对象指向的歧义，不自动说是纯自我牺牲。\n- **B 所有功能被同一接口替换**：滋养、安抚、回答等几种功能结构逐一压成相同形状。每次压缩都丢掉一处早前认得的细节，最后系统只有一种动作。镜头克制横移像检查残存能力。\n- **C 唯一目标吞掉其他世界**：S14 曾逐渐集中的注意力现在接近极端；其他端口仍存在，却无法获得执行资源。相机从最亮通道退出，看到周围所有任务停住。表达排他性怎样成为资源饥饿。\n\n**建议/验收**：A 的前后照应最直接，B 能让观众回想前半的丰富。不要仅把原场景换红，必须改变操作结果。\n\n"}, {"doc": 4, "title": "S31｜174.70–182.30｜换回对方与共同受困", "text": "## S31｜174.70–182.30｜换回对方与共同受困\n\n**微段**：先尝试换回对方，再进入共同受困的陈述。必须先决定画面中的第二个对象是真实 you、记忆还是角色的预测。\n\n- **A 恢复的只是快照**：系统回滚到双方同在的旧状态，you 会做出记忆里的动作，却不响应一个新输入。拉远显示两者都在回放盒中，实时 me 仍在外部操作。时间戳从一开始就是可见线索。R03。\n- **B 两个主体同处一个更大的系统**：确实恢复双方在场，但拉远发现共同世界仍被外部规则包围。相机回到同一箱体，避免复制出无数不明身份的 you。接后段“你懂不懂爱”的问题，而不是马上给自由答案。\n- **C 出口等于旧入口**：两主体一起走向出口，透过门看见前奏终端；进入后仍回到同一局部坐标。一个连续跟随镜头证明空间循环。只要其中一个缺席，就不能用这幅画声称表达“共同”受困。\n\n**建议/风险**：A 与 B 的事实前提不同，必须二选一；不能为了转场混在一起。A 不应让观众直到最后才知道有回放。\n\n"}, {"doc": 4, "title": "S32｜182.30–186.15｜学到的究竟是什么", "text": "## S32｜182.30–186.15｜学到的究竟是什么\n\n- **A 参数真的塑造输出**：一轮样本、预测、误差、更新快速但完整地出现；随后几次更新让同一输出越来越准确。最后一帧同时保留训练集与验证集差异，不能只显示好看的心形。L01＋L02。\n- **B 从故障中恢复到可用模型**：选择此前保存的稳定 checkpoint，权重幅度回到有限范围，再完成一次正常更新。镜头从破损网络进入一个稳定局部，给主体一刻尊严。后面回答正确，关系问题仍在。\n- **C 多种爱的模型各有盲区**：三个候选分别擅长照料、预测和边界协商，对同一未见输入给出不同结果；主体选中其中一个。镜头从三窗推近选中模型，角落保留未被选的能力。不是九个随便命名却重复的曲线。\n\n**建议/验收**：B 能避免全片后半只剩故障，A 最符合参数可见要求。3.85 秒放不下完整机器学习课，因此必须借前段已建立的规则。\n\n"}, {"doc": 4, "title": "S33｜186.15–190.77｜会答题与被回应", "text": "## S33｜186.15–190.77｜会答题与被回应\n\n- **A 正确答案无人接收**：提问输入真实通过模型，输出每次都与定义对应；接收端却没有新回应。镜头先近看成功，再平移至空端口。不是报错，而是正确输出的孤独。\n- **B 熟题完美，开放问题无法归类**：前两个问题迅速被匹配，最后一个只是一段不在标签集里的沉默。候选被不断排序却无法决定，光标首次停住。若这样拍，就放弃“所有题都正确”的 A 前提。\n- **C 模型自己问自己**：相机跟随输入走完整个流程，绕到背后发现输出线路又接回输入端；旧 you 的时间戳一直在闪。技术上会得到答案，关系上没有第二个主体。R03。\n\n**建议/风险**：A 最能支持“知识成功不等于关系成功”；C 更阴暗。推理不出现权重更新，除非明确另开训练步骤。\n\n"}, {"doc": 4, "title": "S34｜190.77–193.80｜公式拥有精确的轮廓", "text": "## S34｜190.77–193.80｜公式拥有精确的轮廓\n\n- **A 公式、图解、外壳是同一个对象**：一个函数逐点生成边界，再获得厚度。镜头从坐标系轻绕到空间，保留同一个 me 标记。下一段被困的正是刚才成功建立的边界。P03。\n- **B 公式全对，接触仍有距离**：屏幕上曲线精确通过所有目标点，you 的实时位置却在定义之外自由移动。相机从图表转向真实对象，展示定义覆盖不了另一个主体。不是求解失败。\n- **C 公式变成地图边界**：me 把自己可走的区域限制在“被判定为爱”的集合里；最后图表轴线变成世界边界。镜头拉高可见另有道路，但都被优化目标排除。为内在约束版结尾服务。\n\n**建议/验收**：A 可接 V9 边界基础，C 更具创作深度。二维截面和三维形体必须一致；不要用一个公式配另一种无关心形。\n\n"}, {"doc": 4, "title": "S35｜193.80–198.20｜自由与受困的不对称", "text": "## S35｜193.80–198.20｜自由与受困的不对称\n\n- **A 实体边界版**：you 从开放通道离开，通道关闭；me 接触后回弹。近景只负责体感，全景确认位置。心形自身就是边界，没有额外小盒子。现有 V9 是这一关系的学习基础。\n- **B 门一直开着版**：you 离开后门不关，me 走近出口，却被自身目标场拉回记忆位置。相机先让观众误以为有墙，再侧移证明开口始终畅通。受困来自内部规则，不能沿用 A 的硬碰撞。\n- **C 关系坐标版**：you 获得独立坐标系离开；me 的所有位置仍相对于旧 you 定义，尝试移动只是在同一个局部圆里打转。相机拉开同时展示两套坐标。空间关系的“不自由”来自参照系，不靠笼子符号。\n\n**建议/风险**：A 最清楚，B 最值得细品，C 需要预先在 S03/S07 建立坐标关系。只允许一种主约束占据这一镜头。\n\n"}, {"doc": 4, "title": "S36｜198.20–208.00｜世界逐项卸载", "text": "## S36｜198.20–208.00｜世界逐项卸载\n\n- **A 反向回应对象创建**：先停止更新，再断开关系线，再拆世界，再收回对象部件。每一步都对应 S01–S04 出现过的元素。相机沿当初进入的路线退出，终端完整显现。R04。\n- **B 回收顺利，引用仍悬空**：世界组件正常归还，最后一个指向 you 的引用没有目标；它不阻止程序结束，只在回收清单里留下一个小空位。镜头从宏观空间落到这个细节，再继续收束。\n- **C 颜色按体验反序离开**：快乐相关色域先消退，最后恐惧、愤怒和悲伤的高亮也逐层降下。几何不立刻消失，而是逐渐压回二维终端。把全曲色彩学习反向观看，仍保留一个原始身份点。\n\n**建议/验收**：A 是主骨架，C 可以作为 A 的色彩策略。不能把所有东西一起淡出就叫卸载；近十秒需要清楚的回收次序。\n\n"}, {"doc": 4, "title": "S37｜208.00–216.90｜同一个光标，不同的理解", "text": "## S37｜208.00–216.90｜同一个光标，不同的理解\n\n- **A 执行之后继续闪**：最后一次调用落下，主体状态消失，光标按开头周期继续。相机拉回完全同一位置，让观众无法确定这是系统的冷漠还是下一次运行的可能。\n- **B 少了一次应有的闪烁**：几次规则闪烁后，在本应出现的一拍短暂缺失，随后恢复。微小空缺只在认真观看时被察觉，与之前缺席回波呼应。不要把它做成夸张故障。\n- **C 终止符与光标之间留一点距离**：命令完成，句末符号留在原处，光标移到下一行却没有新输入。相机停留足够长，最后不给新的警告或解释。完成一条语句，不等于解答整段关系。\n\n**建议/风险**：A 与现有首尾最一致，B 可以作为 A 的轻微差别。结尾不要突然加励志文字或解释所有隐喻；保留观众重新理解开头的空间。\n\n"}, {"doc": 4, "title": "局部选案时的取舍", "text": "## 局部选案时的取舍\n\n最值得先比较的是 S13-A/C（响应与克制）、S26-A/C（过拟合与环境改变）、S29-A/B（增长与递减）、S35-A/B（外部边界与内在约束）。这四组对照改变的是作品立场，不是表面风格。\n\n选择后再写每拍的精确分镜。不要把每段最好看的单独方案拼在一起：例如前面强调互惠，后面却突然让 you 成为全知施害者；或先讲实体牢笼，最后又说从来没有门槛。全曲组合约束见 06。\n"}, {"doc": 5, "title": "05 专项设计：生理刺激、模型学习与数值失控", "text": "# 05 专项设计：生理刺激、模型学习与数值失控\n\n本章提供可以实现的小机制和镜头试验，不把它们宣称为歌曲中的真实生理或机器架构。所有示例参数、训练数据与指标都是制作设计；尚未运行的数值不能写成实验结果。\n\n"}, {"doc": 5, "title": "1. 生理刺激的三种整体方案", "text": "## 1. 生理刺激的三种整体方案\n\n### B1 膜与突触：传递中有一段不能强行跨越的距离\n\n**主意**：两个主体既连接又分离。刺激抵达接触界面，必须通过接收端的响应，才能成为共同经验。\n\n**3.8 秒试拍分镜，对应 S13 定位范围**：\n\n| 相对时间 | 动作与空间 | 镜头与声音 | 要读出的信息 |\n|---|---|---|---|\n| 0.00–0.65 | 上一段记忆字段里的微光沿线移动；线的表面逐渐变成膜 | 从宏观连接推入局部，保留 me / you 两侧的身份痕迹 | 这是已有关系内部，不是突然换医学片 |\n| 0.65–1.45 | 前缘沿 me 一侧传播，前方通道开启，后方恢复 | 跟随前缘，背景有清楚视差；不整条线同时亮 | 刺激有方向、有传播过程 |\n| 1.45–2.10 | 在间隙前释放少量粒子；另一侧暂时安静 | 镜头减速，给半拍左右的等待；拍点以实际音频再校 | 发出不等于收到 |\n| 2.10–3.00 | 接收端局部响应，多个输入在空间和时间上汇集 | 横移使两侧同框，响应开始后才扩大颜色 | 接收端具有自己的状态 |\n| 3.00–3.80 | 接收侧发出新的前缘，向外形成较大的彩色响应场 | 拉到能看见双方的尺度，交给“满足”段 | 共同经验由双方完成 |\n\n**含蓄的身体感**：细膜弹性、温度般的颜色变化、刺激后的恢复与短暂停顿。无需器官造型；不把神经元拟成人体敏感部位的精确模型。\n\n**可回收的伏笔**：后来失联，同一个间隙不再出现另一侧响应；主体不断加大发送，间隙仍然存在。最后它学习的可能只是发送模式，无法替代接收者。\n\n### B2 两个节律：亲密是协同调节，不是单方轰炸\n\n先建立两个不同的脉冲节律。接近时，相位缓慢调整，偶尔错开再重新接住；波峰不是越来越高，而是时间关系越来越合适。镜头先看两个独立源，再跟一轮响应绕回原点。段末保留一个微小相位差，让双方仍有自身节律。\n\n可用耦合振子作视觉模型：`dθ1/dt = ω1 + K sin(θ2−θ1)`，另一侧对称更新。相位和耦合强度是设计参数；这不是心率同步或情感强度的医学测量。不要把同步程度画成爱情分数。\n\n**回收**：失联后 K 变为零，me 仍短暂按照曾经的相位等待；后来训练不断预测下一拍，却只生成自己的回声。与双源干涉相比，本方案强调“何时回应”，不是“哪里叠加”。\n\n### B3 压力、松开与恢复：知道何时停也是理解\n\n两张抽象柔性膜接近，局部出现微小压痕，颜色沿接触区域扩散。施加侧察觉接收端反应放缓，降低强度；膜恢复，接收端主动回到相邻位置。相机始终能够看见双方动作的先后，避免接触即全屏高潮的单一节奏。\n\n**深层用途**：前半段建立“愿意等待”的关系能力；后半段重试队列不肯停，形成伦理与情绪的反差。实际构图可以极简，复杂性留在力学反馈里。\n\n**不要误读**：舒适、愉悦、性唤起、同意、依恋与爱情不是一个状态变量。一个自动响应不证明主体愿意持续参与。画面若需要表现双方愿意，必须让双方都有主动接近和能退开的行为。\n\n"}, {"doc": 5, "title": "2. 科学模型如何帮助表达，怎样避免用错", "text": "## 2. 科学模型如何帮助表达，怎样避免用错\n\nHodgkin–Huxley 模型把膜电位变化与电容、离子通道电导及离子驱动力联系起来。它能为传播、恢复和阈值式响应提供机制依据；不应被当成爱情或完整性反应的模型。可核对 [Hodgkin 与 Huxley 原论文](https://isn.ucsd.edu/courses/beng207/reading/Hodgkin_Huxley_1952_jp.pdf)。\n\n完整模型可写作：\n\n`Cm·dV/dt = Iext − gNa·m³h(V−ENa) − gK·n⁴(V−EK) − gL(V−EL)`\n\n这是一种常用符号约定下的表达；实现时电压参考、符号和单位必须成套采用，不能混抄。若镜头只需要感知阈值，可使用更小的积分发放示意：\n\n`τ·dV/dt = −(V−Vrest) + R·I(t)`\n\n达到阈值后产生一个视觉脉冲，并设置重置与恢复时间。它只保留叙事需要的行为，不能宣称还原完整神经生理。\n\n### 画面映射建议\n\n| 模型量 | 显示方式 | 不采用的误导映射 |\n|---|---|---|\n| 膜电位相对静息的变化 | 局部色相和膜亮度 | 整个主体越亮就越爱 |\n| 通道开合 | 膜上的小孔/竖线按状态开启 | 所有孔按音乐同步开关 |\n| 传播前缘 | 沿轴线移动的一小段高亮 | 同一个巨型电子球代表整条神经传导 |\n| 输入强度 | 脉冲时序、响应机会或招募范围改变 | 单个脉冲高度无限增加 |\n| 恢复阶段 | 色彩回落与暂时不响应 | 直接标为拒绝或冷漠 |\n| 突触间隙 | 有距离、有延迟的粒子扩散 | 把整段电信号无缝当作金属导线电流 |\n\n即使采用示意，也保留“先输入、后响应、再恢复”的因果。为了音乐节奏压缩时间可以，但所有对象共享同一个视觉时间尺度。\n\n"}, {"doc": 5, "title": "3. 四个容易混淆的学习问题", "text": "## 3. 四个容易混淆的学习问题\n\n| 机制 | 可见证据 | 情绪用法 | 不能拿什么冒充 |\n|---|---|---|---|\n| 过拟合 | 训练集更好，保留验证集变差；模型过度贴合训练细节 | 熟记曾经，失去应对新情况的余地 | 只有 loss 下降或曲线抖动 |\n| 分布变化 | 原训练/验证环境成立，新时段关系发生变化 | 对方已经改变，旧规则仍在运行 | 自动归因于模型容量太大 |\n| 梯度爆炸 | 梯度范数急升，更新向量大，参数跃迁 | 越急于改正，改变越失控 | 单独学习率很大、任意炸屏或一个 NaN |\n| 梯度消失 | 深层梯度趋小，深处参数几乎不再改变 | 表面忙碌，深处固着 | 整个程序没有收到输入 |\n\n训练/验证的区别可核对 [Google 机器学习课程：过拟合](https://developers.google.com/machine-learning/crash-course/overfitting/overfitting)。梯度爆炸与消失、梯度范数裁剪的技术依据见 [Pascanu 等，2013](https://arxiv.org/abs/1211.5063)。我们的情感映射是创作解释，不是这些资料的结论。\n\n"}, {"doc": 5, "title": "4. 一套能贯穿歌曲的小模型", "text": "## 4. 一套能贯穿歌曲的小模型\n\n不必真的训练一个大语言模型来拍出学习。先用可解释的小模型生成真实参数变化，再把变化艺术化映射到场景。推荐备选两种实现：\n\n**M1 曲线回归**：用固定训练样本拟合一条二维关系曲线。基函数模型容易调试，参数和预测都能逐帧导出。适合近景看每个样本如何改变曲线。\n\n**M2 小型网络**：二维输入→16 个隐藏单元→16 个隐藏单元→二维输出，约 354 个可训练标量（各层含偏置，2×16+16＋16×16+16＋16×2+2）。它可以把输入手势或位置映射到输出曲线，但仅是影片中的玩具模型。既不称为实际 LLM，也不称为真实情绪识别器。\n\n训练数据定义为一组程序生成的对应关系。可以赋予“旧会话”“新的回应”视觉身份，但不能把合成数据说成真实人的心理样本。留出验证样本，并保留随机种子、训练代码和每步参数快照。\n\n### 每轮最少显示哪些变化\n\n1. 一个训练样本进入，位置/形状与此前记忆锚点相同。\n2. 前向计算得到预测点；预测点与目标点之间出现误差线。\n3. 反向脉冲沿贡献路径返回，权重连线的宽度或颜色发生变化。\n4. 参数更新后，同一个样本再次通过，预测点确实更接近目标。\n5. 一个未见样本短暂进入，让观众比较是否具有泛化能力。\n\n首次只做一轮完整闭环，不同时打开十个指标面板。后续才加速为多轮，观众能够凭已学规则理解密度增长。\n\n### 可见参数不超过四类\n\n| 屏幕字段 | 对应变化 | 避免的问题 |\n|---|---|---|\n| `step` | 已完成的更新次数 | 使用 epoch 却没有完整遍历数据的定义 |\n| `lr` | 参数位移的比例因子 | 数字变化但箭头长度不变 |\n| `train / val` | 两组误差曲线 | 把未标数据来源的两条线当泛化证据 |\n| `grad_norm` | 更新前梯度向量的整体大小 | 用最终损失值冒充梯度 |\n\n可在暂停可读的辅助层显示 `weight_norm`、`clip`、样本 ID。不要让字幕、网络、数据、四张图表同时争夺主阅读位置。\n\n"}, {"doc": 5, "title": "5. 可直接试验的过拟合方案", "text": "## 5. 可直接试验的过拟合方案\n\n### O1 “只在你留下的点上正确”\n\n训练集是少量带噪样本，验证集来自同一生成规则并保持不参与更新。初期低容量曲线平滑，训练与验证误差共同下降；逐渐提高容量或持续拟合噪声后，曲线贴住旧样本，验证误差回升。\n\n镜头首先贴近几个训练点，局部完美；拉远才看到点与点之间出现不自然尖峰。让一枚此前没见过的输入沿尖峰撞偏，比在角落写 OVERFIT 更直接。\n\n建议从 12 个带噪训练点、120 个验证点、1–12 阶基函数或有正则的高容量模型做离线试验。高阶多项式可能数值病态，可用归一化输入和正交基函数。这些数值只是试验配置，需运行后挑选真正出现泛化裂缝的片段。\n\n### O2 “同一个回答吞掉所有问题”\n\n不同输入从四面进入模型，输出却越来越收敛为同一个旧姿态。可用小型分类器或受偏置的数据演示输出塌缩；如果采用这一机制，名称应叫输出塌缩/样本偏置，不要没有训练验证证据就称为过拟合。\n\n本方案情绪直接：主体并非不会回答，而是只能把新问题变成曾经熟悉的答案。适合 S26 或 S33 的备选，但不能同时把它写成“所有问题答对”的版本。\n\n### O3 “验证集被偷换成回忆”\n\n模型本来在新样本上表现不好，于是角色把验证样本替换为熟悉的旧数据，两条曲线重新变好。视觉上是角色把难以面对的反馈移出测试范围，属于数据泄漏/评估自欺，不是真正泛化改善。\n\n这是比红色报错更尖锐的选择：界面从此全部绿色，现实端口仍为空。必须让观众看见替换动作；不能只靠末尾小字揭露。\n\n"}, {"doc": 5, "title": "6. 梯度爆炸：先发生数值事件，再发生视觉事件", "text": "## 6. 梯度爆炸：先发生数值事件，再发生视觉事件\n\n### G1 递归链上的放大\n\n用可控的一维递归玩具例子 `h(t+1)=a·h(t)` 表示反复反馈。对初始状态的导数含有 `a^T`。当合适条件下的 |a|>1，长链上的导数可能快速放大。可将 a 从 0.92、0.99 调到 1.03、1.12，观察不同长度下的量级。它演示梯度传播机制，不代表所有网络都等价于标量链。\n\n视觉：前向脉冲细而稳定；反向脉冲每经过一个节点变宽，连接线被撑开；最后一个参数更新把整个预测场推离原位置。相机跟随一次反向链，再拉远看后果。\n\n### G2 损失地形中的巨大一步\n\n一个标记点在可见地形中迭代。先缓慢靠近局部盆地，某次梯度变大，更新箭头越过盆地；随后几次方向来回改变，模型边界被拉伸。镜头沿着实际参数路径移动，不是模型爆炸后相机随机抖动。\n\n可以用二维解析函数或小模型的两个主变化方向做投影。若实际参数超过二维，明确这是参数空间投影，不把一张任意山地图声称为真实全部 loss landscape。\n\n### G3 裁剪像安全边界，后来被绕过\n\n早期 `g_clip = g · min(1, τ/||g||)` 让更新箭头在一定长度内收住；晚期角色为了更快得到回应把阈值提高，原本保护更新的边界开始失效。与开头保护环形成技术上的具体呼应。\n\n裁剪不保证修复目标错误、数据偏置或过拟合；也不能把裁剪说成“让模型恢复理智”。影片只借用一个可见规则：曾经限制每次改动幅度的安全机制，被急迫的主体不断放宽。\n\n### 指标与画面同时记录\n\n保存每步 `theta`、`loss_train`、`loss_val`、`gradient_l2`、`update_l2`、`learning_rate`、`clip_threshold`、`finite`。以轨迹数据驱动画面，不分别手画一条“好看的”指标曲线与一段毫无关系的爆炸。\n\n数值显示不必直接跳 NaN。失控可以在仍有限的状态下已经成立。若出现 NaN，应保留导致它的计算过程；它也可能来自无效运算或溢出，不能自动视作梯度爆炸证据。\n\n"}, {"doc": 5, "title": "7. 如何放进歌曲，而不挤满最后四秒", "text": "## 7. 如何放进歌曲，而不挤满最后四秒\n\n| 段落 | 学习叙事任务 | 主屏幕变化 | 辅助字段 |\n|---|---|---|---|\n| S03 初始化 | 第一次说明参数会改变形体 | 一个参数对应一个可见自由度 | 参数名＋值 |\n| S13–S14 | 学会调节刺激，而非增加总量 | 输出经反馈变得适合接收端 | 响应延迟或目标偏差 |\n| S21–S22 | 调整身份/策略，尚有试错与互惠 | 不同策略产生不同交互节律 | 策略 ID，而非虚假性别基因 |\n| S25–S26 | 反复用旧数据修复失联 | 训练曲线改善，验证表现恶化 | train / val |\n| S28 | 强迫修正进入失稳 | 梯度变大、更新越界、预测场破坏 | grad_norm / clip |\n| S29 | 失控动作开始累积 | 进程、调用或假设分支增殖 | 活跃数／已终止数 |\n| S32 | 总结它确实学会了什么 | 看见模型、参数历史与输出 | step＋选定 checkpoint |\n| S33–S35 | 技术成功不等于关系成立 | 正确答案、准确边界、缺席回应 | 不再用更多指标淹没问题 |\n\n不是必须采用全部训练镜头。主线最多三次完整出现，其余只用一个可辨痕迹提醒观众。优先 S03 建规则、S26/S28 变质、S32–35 显示规则的局限。\n\n"}, {"doc": 5, "title": "8. 最后的学习段三套不同情绪", "text": "## 8. 最后的学习段三套不同情绪\n\n**T-A：学得越好，世界越窄。** 参数曲线逐渐完美拟合一组旧记忆；镜头拉远看见模型外部大片未知。接着进入问答，所有已知题都对，未见的沉默却不在输入空间里。\n\n**T-B：从失控中整理出完美答案。** S28 曾发生爆炸，S32 恢复到一个稳定 checkpoint；损失下降、公式正确。最后失败来自关系不可强求，技术层面没有故意做坏。较克制，也更适合保留主体尊严。\n\n**T-C：知识成为自己的边界。** 参数更新不是把随机点塑造成一个漂亮心，而是逐步把可活动空间缩成它认定的爱。最后权重连线沿同一几何变成边界。必须预先埋“优化目标排除了独立生活”的线索，否则会像突然变魔术。\n\n"}, {"doc": 5, "title": "9. 实现与验收计划", "text": "## 9. 实现与验收计划\n\n1. 离线生成一个小实验，保存真实状态轨迹；不接真实用户数据，也不训练真实大型模型。\n2. 先画灰模：样本、预测、误差、参数更新四件事，一轮可读。\n3. 只改变一个机制做对照：正常学习 / 过拟合；裁剪开 / 关；双侧回应 / 单侧空等。\n4. 先验证因果，再绑定拍点。用曲线时间重映射匹配音乐时，保持更新顺序、关键事件与指标一致。\n5. 观众不看标签能否分辨“越学越死板”和“更新越来越失控”？不能，就回到机制设计。\n6. 生理段测试“输入—等待—响应—恢复”四状态，训练段测试“样本—预测—误差—更新”四状态。两者可在构图上呼应，但不能混成同一种科学过程。\n"}, {"doc": 6, "title": "06 解读之后：三条整曲路线与前后呼应", "text": "# 06 解读之后：三条整曲路线与前后呼应\n\n这一章不是先定一个概念再给歌词硬找对应，而是把 03 的不同解释组合成三条能连续成立的路线。04 的 A/B/C 是局部候选；本章说明哪些选择可以共存，哪些前提互相冲突。\n\n"}, {"doc": 6, "title": "1. 路线甲：我学会了你的过去", "text": "## 1. 路线甲：我学会了你的过去\n\n**核心冲突**：主体把曾经有效的回应学得越来越好，却逐渐把“曾经的你”当成对方全部可能性。最后它可以摆脱数值故障，仍不能替另一个主体决定现在。\n\n**五段发展**：\n\n1. 创建时双方都是独立主体，参数只是各自行动方式。世界因两人的往返回应而丰富。\n2. 几何给予和生理协同带来真实亲密；有一次稳定、安静的满足，被 me 保存为理想状态。\n3. 对方离开后，系统反复重放旧样本。先出现过拟合，再在急迫更新中数值失稳。两者发生顺序和证据不同。\n4. 重复执行让纠正行为累积。主体恢复一个稳定模型，确实会解题、会定义边界，但这些成功只覆盖形式化任务。\n5. 门可以是开着的；you 已有自己的道路，me 的目标场仍指向旧位置。最后系统卸载，光标留下曾经等待回声的节律。\n\n**艺术收益**：不把机器写成只会出错的笨蛋，不把离开者写成坏人；真实的曾经和当下的缺席并存。**风险**：过多模型图表会变成机器学习讲解。主镜头始终看两主体关系，参数只在必要处可读。\n\n**优先母题**：回声、被保存的一次节律、参数更新、开着的门。**结尾立场**：受困主要来自内部模型。S35 使用 B 时必须放弃硬壳碰撞，或在之前明确从外部边界转为内在约束。\n\n"}, {"doc": 6, "title": "2. 路线乙：共同世界，退出权限不同", "text": "## 2. 路线乙：共同世界，退出权限不同\n\n**核心冲突**：双方在一套看似共同的规则中相遇，但谁能结束交互、撤回权限和离开并不对称。\n\n**五段发展**：\n\n1. 保护机制起初真实保护双方，接口通过共同确认打开；系统规则并非一开始就邪恶。\n2. 角色交换、昼夜互动使权限可以暂时移交，镜头不断确认谁发起、谁响应。\n3. you 离开后，me 仍被未结束的任务锁住。删除记忆无法删除活跃依赖；合理的异议被规则拒绝。\n4. 训练以“正确遵守规则”为目标。模型为了通过检查不断收窄行动空间，更新失控又引发更多强制执行。\n5. 最后仍是同一实体边界：you 获得通过条件，me 被挡住。它能正确描述规则，却没有修改自身退出权限的权力。\n\n**艺术收益**：空间关系直接、政治与亲密双层可读；适合终端平面压住 3D 主体的构图。**风险**：容易把 world 简化为恶人或让 you 变成施害者。可以让规则本身产生结果，不给它一个邪恶人脸。\n\n**优先母题**：门、权限、锁、接口、未完成任务。**结尾立场**：外部约束，S35-A 与 V9 边界学习兼容。\n\n"}, {"doc": 6, "title": "3. 路线丙：所有答案正确，仍然没有回答", "text": "## 3. 路线丙：所有答案正确，仍然没有回答\n\n**核心冲突**：精确定义和正确操作并没有错，错的是主体以为这些一定能推出关系的回报。\n\n**五段发展**：\n\n1. 创世像一场精确实验，每项参数都有清楚结果。\n2. 数学、生理、化学的给予真实有效，偶尔出现图解与感官空间的交替；也有幽默和日常照料。\n3. 失联后它试过过拟合、错误评估和暴烈更新，发现这些方法失败，留下真实修正过程。\n4. 它终于稳定，能在正确的测试上表现良好。世界重新变得清晰，不必继续红色乱码。\n5. 公式正确、边界漂亮、回答无误，但“你愿不愿意留下”不是它能通过单方运算强制得到的结果。光标等待的不是计算完成，而是另一方输入。\n\n**艺术收益**：结尾更克制，悲伤不依赖错误堆栈；允许技术与感情都拥有尊严。**风险**：后段若只有图表会失去肉身感。保留一次触碰和一次未到来的回波，把抽象落回体验。\n\n**优先母题**：测量、题目、响应间隙、正确却空的端口。**结尾立场**：定义不足以涵盖关系，可选 S35-C，但必须在前段建立参照系规则。\n\n"}, {"doc": 6, "title": "4. 一套初步组合表", "text": "## 4. 一套初步组合表\n\n表内字母指向 04 的方案，仅用来检验相容性，不代表已经定案。\n\n| 段 | 甲：过去的你 | 乙：退出权限 | 丙：正确的答案 |\n|---|---|---|---|\n| S00 | A | A | C |\n| S01 | B | B | C |\n| S02 | C | A | A |\n| S03 | A | C | A |\n| S04 | B | C | B |\n| S05 | B | C | A |\n| S06 | C | C | A |\n| S07 | B | A | C |\n| S08 | C | B | A |\n| S09 | B | C | A |\n| S10 | C | A | B |\n| S11 | C | B | A |\n| S12 | A 的连贯隧道＋C 的共享记忆逻辑 | A | A |\n| S13 | C | A | B |\n| S14 | C | A | C |\n| S15 | A | C | A |\n| S16 | B | A | C |\n| S17 | C | B | A |\n| S18 | A | B | A |\n| S19 | B | A | C |\n| S20 | C | B | A |\n| S21 | A | B | C |\n| S22 | C | A | B |\n| S23 | A，结束时保留 C 的开口 | A | A |\n| S24 | B，保留已定配色 | A | C，保留已定配色 |\n| S25 | A | C | B |\n| S26 | A | B | C |\n| S27 | C | A | B |\n| S28 | A | C | A |\n| S29 | A | B | C |\n| S30 | B | C | A |\n| S31 | A | B | C |\n| S32 | B | C | B |\n| S33 | A | B | A |\n| S34 | C | A | B |\n| S35 | B | A | C |\n| S36 | A | B | A |\n| S37 | B | A | C |\n\n**当前推荐**：先以甲作为写作主线，用丙的“技术成功仍不能保证回应”处理最后三段。不要把乙的外部硬锁悄悄塞入甲的开门结尾。若最后确实选择外部锁，应整条改按乙组织。\n\n"}, {"doc": 6, "title": "5. 母题的前史、变化与回收", "text": "## 5. 母题的前史、变化与回收\n\n| 母题 | 第一次是 | 中间变成 | 最后是 | 视觉不变量 |\n|---|---|---|---|---|\n| 光标 | 准备输入 | 等待、重试、迟疑 | 仍有能力说话，却没有新回应 | 位置、字宽、基础闪烁节律 |\n| 边界 | 保护和区分 | 允许接近的接口 | 外部限制或内在定义 | 同一开口位置或同一几何函数 |\n| 两个脉冲 | 独立活动 | 互相影响、形成回波 | 一侧仍发出，另一侧缺席 | 各自的节律与形态 |\n| 线 | 连接电路 | 承托、传递、共同轨迹 | 悬空依赖或循环回路 | 两端身份、方向 |\n| 圆环 | 保护圈 | 圆周、共振、完整 | 裁剪阈值、闭合困境 | 缺口方向、线宽家族 |\n| 深入 | 了解表层 | 接近私密经历 | 深层参数难以改变 | 层级语法与入口锚点 |\n| 矩阵 | 可编辑数据 | 生成空间、学习权重 | 固化、坍缩、卸载 | 元素 ID 与空间映射 |\n| 温暖颜色 | 新的感受 | 共同经验丰富 | 旧记忆的残像或离去者携带的光 | 颜色出现的事件依据 |\n| 执行 | 让世界发生 | 反复补偿与强制 | 开始/终止的歧义 | 同样的命令、不同结果 |\n| 题目与答案 | 愿意理解 | 训练、验证、考试 | 正确输出不等于另一方输入 | 输入输出端的相对位置 |\n\n全片不必突出全部十个母题。选三个主母题、两个辅助母题已经足够。其余作为环境细节，避免每件东西都被强迫在结尾解释。\n\n"}, {"doc": 6, "title": "6. 角色身份与视角协议", "text": "## 6. 角色身份与视角协议\n\n建议 me 使用单核心与固定缺口，you 使用双核心或略不对称轮廓；颜色只是辅助。反色、失焦、粒子形变之后仍能区分。若变成猫或植物，保留核心标记而非每次重新介绍名字。\n\n每段标注画面是哪种知识来源：\n\n- **世界视角**：呈现可观察到的实体和行为。\n- **me 的内部视角**：预测、回忆、想象可以出现，但需有不同空间语法。\n- **分析视图**：公式、图表、训练参数是给观众的解释层，不是角色真的身处一张 UI 里。\n\n三种视角可切换，但切换时要有入口。不能一会儿把模型预测的 you 当真实实体，一会儿又说那只是记忆而没有任何视觉线索。\n\n"}, {"doc": 6, "title": "7. 色彩弧线：丰富不是始终满屏彩虹", "text": "## 7. 色彩弧线：丰富不是始终满屏彩虹\n\n| 区间 | 色彩功能 | 明暗与密度 | 可保留的异常 |\n|---|---|---|---|\n| 0–34.2 | 冷白、灰蓝建立系统与角色 | 留白多，局部电性高亮 | 少量暖色必须由 you 或互动引入 |\n| 34.2–64.3 | 给予与接近增添青、金、珊瑚 | 单镜主色明确，黑底与纸色交替 | 信任里可有一点失衡，不急着全红 |\n| 64.3–108.55 | 身体经验与角色探索丰富 | 亮色服务当前机制；插入温柔低密度段 | 暖色既可能快乐，也可能过度刺激 |\n| 108.55–116.96 | 共同体验达到丰富顶点 | 波场高密度后短暂稳定 | 保留源的独立性与一处可通行缝隙 |\n| 116.96–123.55 | 蓝、黄、血红的明确升级 | 反色、近远对比、最后骤空 | 同一时刻各终端配色统一 |\n| 123.55–167 | 普通世界褪色，红/深蓝/紫选择性突出 | 有些区域极亮，大部分失去活性 | 不把所有暗场都做得看不清 |\n| 167–193.8 | 曾经的暖色以不完整方式回返 | 公式/答案可以清晰、正常 | 清晰不自动意味着快乐恢复 |\n| 193.8–216.9 | 回收到冷白光标 | 从空间回到平面，从密集回到单一 | 留下一次节律空缺或小片余色 |\n\n颜色映射是导演选择，不是情绪科学量表。相邻镜头即使强烈反色，也保留角色的形状与运动方向。\n\n"}, {"doc": 6, "title": "8. 镜头弧线：观众离角色有多近", "text": "## 8. 镜头弧线：观众离角色有多近\n\n前奏极近但陌生；创世拉开理解环境；给予阶段在两个主体之间交换观察；深入阶段开始进入内部；身体与共振阶段共享节律；失联时追赶却找不到另一端；失控阶段被结构压迫；学习后重新获得清晰观察距离；结尾回到近处的一点。\n\n这条弧线不能被每个局部都“更快、更近、更转”打断。镜头运动要改变观众获得的信息：追上、错过、进入、退出、看见背面、确认全貌。运动强度可以在失联后先骤停，再爆发，给快歌制造更强张力。\n\n### 三种长期场景的运动句法\n\n**亲密场景**：建立双方距离 → 随信号靠近 → 在接收处短停 → 拉回双方同框。镜头承认另一方的响应时间。\n\n**训练失控场景**：整体规则 → 跟一次更新 → 更新过大带动镜头越界 → 从远处确认不可逆变化。抖动只在越界瞬间发生。\n\n**受困场景**：完整边界 → 某人尝试通过 → 接触/吸引的近景 → 返回同一个全景。镜头不帮主体掩盖失败，也不换一颗新心。\n\n"}, {"doc": 6, "title": "9. 关键转场的交接表", "text": "## 9. 关键转场的交接表\n\n| 出口 → 入口 | 必须继承 | 可以改变 | 风险与校验 |\n|---|---|---|---|\n| 光标 → 电路 | 一个发光位置与节律 | 尺度、材料 | 不要光标突然变成两个源 |\n| 电路 → 对象创建 | 核心标记、端口位置 | 材料折叠 | 终端只是切走会失去来源 |\n| 参数矩阵 → 地形 | 数据索引对应网格点 | 高度和观察角度 | 同一矩阵元素不要随机重排 |\n| 圆周 → 切线/正弦 | 展开端点与方向 | 曲率与波形 | 数学对象不同，应用匹配剪辑而非假称同一公式 |\n| 失衡螺纹 → 年代隧道 | 曲线参数、中心线、切向 | 轴向深度与速度 | 严查两条隧道重叠 |\n| 年代 → 记忆 | 被选中的一条记录 | 公共时间变为私人经历 | 目录、索引、字段必须有不同语法 |\n| 记忆 → 刺激 | 一个共享事件的高亮点 | 字段变为传播起点 | 突然切到医学切片会失去关系 |\n| 共振 → 离开 | 两源位置和预期回波时刻 | 一个源停止输入 | 先让缺席可感，再让日志确认 |\n| 删除 → 训练 | 同一批被保留/移除的样本 | 数据视图变参数视图 | 不要删除后训练集又无解释地完整 |\n| 梯度失控 → 执行重复 | 同一任务 ID 或连接方向 | 更新变调用累积 | 不直接换成随机图形拼盘 |\n| 公式 → 边界 | 同一函数、同一标记点 | 二维到三维 | 几何一致与包含测试 |\n| 卸载 → 光标 | 开头核心位置、依赖顺序 | 颜色和尺度 | 不是全屏淡黑再贴一行终端 |\n\n"}, {"doc": 6, "title": "10. 不能混用的叙事前提", "text": "## 10. 不能混用的叙事前提\n\n- S31 如果采用“恢复快照”，S35 出去的 you 必须说明是快照中的离开重演，或在中间建立回到现实的切换；不能默认把回忆对象升级成真实本人。\n- S35 如果采用“门开着，内部势阱”，就不能又让主体撞到一堵不可见硬墙。运动规则必须一致。\n- S33 如果所有题都正确，就别在下一镜放错误答案证明不懂。要让失败发生在另一层：接收、愿意、自由或关系。\n- 过拟合若基于同分布验证失败，不能事后把验证集全改成另一种任务。分布变化可以另拍，但指标必须分开。\n- 角色探索如果前半明确是双方愉悦，后半不能单凭身份变化就宣布自我毁灭。耗损需来自无休止迎合、权限不对称等具体行为。\n- 开头保护确实有效，后面其变成约束才有复杂性。若一开始就全是邪恶符号，失去变义。\n\n"}, {"doc": 6, "title": "11. 一段完整的导演意图草稿", "text": "## 11. 一段完整的导演意图草稿\n\n以下是路线甲的写作试稿，不是新定稿：\n\n> 它最初只会等待。你让等待获得节律，也让坐标、边界和身体开始有意义。它学会怎样靠近、怎样让出、怎样把刺激变成被接住的回应。它把那一次安静的完整保存得太认真。后来你离开，它仍用旧样本调整自己，以为更准确就能更接近。数值曾经失控，又终于恢复；它能回答，也能把爱的轮廓写得毫无歧义。门始终留着，但它每条路径仍回到你曾站过的位置。世界逐项收起，光标继续闪。最后等待的已经不是计算结果。\n\n这段文字有解释空间，也有明确动作链。真正开拍前，再用 04 的备选反驳它：如果对方从未参与回应会怎样？如果门确实被世界关闭会怎样？如果它选择停下而非被迫终止会怎样？让反案帮助我们选择，而不是只积累支持自己的意象。\n"}, {"doc": 7, "title": "07 模板、来源与下一轮实验", "text": "# 07 模板、来源与下一轮实验\n\n"}, {"doc": 7, "title": "1. 从一句文本生成不同方案的办法", "text": "## 1. 从一句文本生成不同方案的办法\n\n先禁止自己写粒子、辉光、震撼、旋转四个词，完成语义动作句，再恢复技术选项。这样能减少把特效名称当成想法的习惯。\n\n依次从六个轴做变体：\n\n| 轴 | 可以改变什么 | 举例 |\n|---|---|---|\n| 动作主体 | 谁先动、谁回应、谁改变 | 单方给予 / 双方交换 / 接收方主动拒绝或暂停 |\n| 因果位置 | 先看原因还是先看结果 | 看传输全过程 / 先见 you 改变，再揭 me 的消耗 |\n| 空间约束 | 内外、远近、可达、参照系 | 实体边界 / 开门但有势阱 / 相对坐标不能独立 |\n| 时间结构 | 正序、回放、延迟、缺席 | 当前回应 / 旧回应被重播 / 预期下一拍没有到来 |\n| 规模方向 | 增殖还是递减 | 进程越来越多 / 可选自我越来越少 |\n| 观看立场 | 主体内部、世界外部、分析视图 | 感受晕眩 / 观察晕眩 / 图解导致晕眩的规则 |\n\n先列 6–9 个一句话概念，删掉只是换颜色和材质的同义项，再发展三个事实前提不同的候选。对每个候选写一个最有力的反对理由。保留的不是最复杂的，而是最能让一件重要的事发生的。\n\n### 示例：受困\n\n- 外部版本：门不允许 me 通过，碰撞说明权限不对称。\n- 内部版本：门允许通过，me 的目标场仍把它拉回。\n- 认知版本：世界很大，但模型没有表示“离开”这个动作的坐标。\n\n这三案使用的粒子可以完全一样，艺术命题却不同。换成红心、蓝心、紫心仍然只是一案。\n\n"}, {"doc": 7, "title": "2. 文本解读卡", "text": "## 2. 文本解读卡\n\n```text\n段号 / 时间范围：\n该句在上一句之后改变了什么：\n表层动作：\n可以支持的解释 1 / 2 / 3：\n证据来自歌词 / 音色 / 原版代码 / 评论 / 我们的延伸：\n我最容易先入为主的地方：\n本段不应该提前泄露什么：\n希望保留的歧义：\n必须消除的空间含糊：\n```\n\n"}, {"doc": 7, "title": "3. 候选方案卡", "text": "## 3. 候选方案卡\n\n```text\n方案 ID：Sxx-A\n一句话命题：\n进入时：谁在哪里，谁拥有哪个状态？\n关键动作：谁做什么，先后顺序是什么？\n离开时：什么获得、失去或不可逆改变？\n观众第一眼看哪里：\n静音后仍能读出的事实：\n只有带声音才成立的部分：\n前景 / 中景 / 后景：\n相机的观察任务，而不是仅列运动名称：\n词落点 / 拍点 / 音色触发：\n一个主效果 / 一个辅助效果：\n前段入口 / 后段出口：\n同一元素以后如何变义：\n最可能误读成什么：\n最强反对意见：\n最小试拍范围：\n```\n\n"}, {"doc": 7, "title": "4. 状态驱动分镜规格", "text": "## 4. 状态驱动分镜规格\n\n以下 JSON 是结构模板，不是已实现接口。时间用歌曲绝对秒，同时保留帧率；涉及自动对齐的词，单独记录听校状态。\n\n```json\n{\n  \"id\": \"S13-A-prototype\",\n  \"status\": \"proposed\",\n  \"time\": {\"start\": 64.3, \"end\": 68.1, \"fps\": 60, \"heardChecked\": false},\n  \"intent\": \"发送必须经过接收侧响应，才成为共同经验\",\n  \"viewpoint\": \"world\",\n  \"entities\": [\"me\", \"you\", \"interface\"],\n  \"states\": [\"approach\", \"transmit\", \"wait\", \"respond\", \"recover\"],\n  \"invariants\": [\"角色身份不换\", \"两侧都可辨认\", \"响应晚于输入\"],\n  \"cameraTask\": \"跟随传播，停在间隙，再拉回双主体\",\n  \"primaryEffect\": \"W03\",\n  \"secondaryEffect\": \"E03\",\n  \"continuity\": {\"incoming\": \"shared-memory-point\", \"outgoing\": \"received-pulse\"},\n  \"checks\": [\"没有提前响应\", \"普通字幕清晰\", \"接收端有独立状态\"]\n}\n```\n\n代码按状态计算场景，镜头读取同一个状态。不要另开一份随音乐跳动但与机制无关的镜头随机数。\n\n"}, {"doc": 7, "title": "5. 运镜卡", "text": "## 5. 运镜卡\n\n```text\n镜头起点 / 终点：\n观察目标 A / B：\n为什么要移动：\n何时提供新信息：\n世界运动 / 主体运动 / 相机运动分别是什么：\neye / target / FOV / roll 的变化：\n速度、加速度、停留段：\n视差参照物：\n焦点是否必须交接；若必须，A 与 B 的内容差别：\n拍点对应的是启动、峰值还是停止：\n结尾回到哪里确认关系：\n```\n\n一个实用限制：同一拍通常只让一个运动承担主导。主体剧烈变化时相机可以稳；相机突然穿入时主体可以保持结构，让观众有东西可跟。\n\n"}, {"doc": 7, "title": "6. 选案评分：先判断成立，再比较趣味", "text": "## 6. 选案评分：先判断成立，再比较趣味\n\n评分是讨论工具，不是审美计算器。先检查四个必过条件：时间能装下、角色可辨、因果可见、空间不矛盾。任何一个不通过，都先修而不是靠总分掩盖。\n\n| 维度 | 0 分 | 2 分 | 4 分 |\n|---|---|---|---|\n| 语义准确 | 只是关键词素材 | 有部分动作 | 关系变化清楚且不替歌词乱下结论 |\n| 音乐组织 | 独立循环 | 对上几个重音 | 预备、峰值、停留与句法共同成立 |\n| 空间可读 | 身份和边界混乱 | 静帧可懂、运动易丢 | 连续运动仍能跟踪内外与方向 |\n| 情感层次 | 只有大和亮 | 单一情绪明确 | 同一动作容纳温柔与不安等张力 |\n| 回看价值 | 细字堆砌 | 有局部细节 | 第二次观看能重新理解前面的事实 |\n| 全曲联系 | 可随意换歌 | 与邻段有衔接 | 规则或母题在前后发生有意义变化 |\n| 制作可控 | 无法确定状态 | 能做出好看一帧 | 可从任意帧复现并验证关键关系 |\n\n不要求所有方案都得高分。一个朴素镜头可能负责让观众喘息，一个复杂镜头负责展示失控。对比应在它承担的叙事任务内进行。\n\n"}, {"doc": 7, "title": "7. 下一轮建议的六个小实验", "text": "## 7. 下一轮建议的六个小实验\n\n| 实验 | A/B 对照 | 长度建议 | 验收问题 |\n|---|---|---|---|\n| X01 给予维度 | 自我耗损 / 无损共享 | 各 3–4 秒 | 谁获得什么，来源是否改变，能否不读代码就明白 |\n| X02 刺激 | 突触等待 / 触碰后松开 | 各约 4 秒 | 是否既有身体感又有双方能动性 |\n| X03 学习 | 正常泛化 / 过拟合 | 各约 5 秒 | 数据、参数、预测、误差是否是同一过程 |\n| X04 更新失控 | 裁剪开 / 关 | 各约 4 秒 | 梯度变大是否先于形变；不能只看爆炸 |\n| X05 重复执行 | 分叉增长 / 可能性递减 | 各约 5 秒 | 音频密度相同时，哪一种更有压迫感 |\n| X06 最后受困 | 门关闭 / 门开但被拉回 | 各约 4 秒 | 能否清楚区分外部限制和内部约束 |\n\n这些是建议实验，不是本轮已输出的视频。先做无材质灰模与原音频，再做两个关键帧的画面设计，然后整段渲染。这样能较早发现命题失败，而不是在几千帧辉光后才发现对象关系错了。\n\n"}, {"doc": 7, "title": "8. 科学与艺术的检查表", "text": "## 8. 科学与艺术的检查表\n\n| 表达 | 最少需要的证据 | 创作允许的压缩 |\n|---|---|---|\n| 干涉 | 两源、传播延迟、相位、相加、节点 | 改视觉时间与空间尺度 |\n| 切线 | 接触点及实际导数 | 省略坐标轴，让几何自己说明 |\n| 过拟合 | 分开的训练与验证、对应性能变化 | 加速多轮训练，但保持指标顺序 |\n| 梯度爆炸 | 梯度范数、更新量、参数变化 | 把向量幅度艺术化为几何拉伸 |\n| 神经刺激 | 输入、局部响应、传播/间隙、恢复 | 用简化模型，明确为示意 |\n| 分子照料 | 连通合理的结构与限定作用 | 抽象电子转移，不冒充完整反应仿真 |\n| 受困 | 约束机制、主体体积、可达性 | 边界可以非现实，只要规则前后一致 |\n\n"}, {"doc": 7, "title": "9. 来源与证据登记", "text": "## 9. 来源与证据登记\n\n访问日期：2026-09-29。下列资料用于核对机制、作品信息或观察参考；本库的分镜、情绪解释和整曲路线是本次创作提案，不是来源作者的结论。\n\n| 编号 | 来源 | 使用范围与限制 |\n|---|---|---|\n| S1 | [Mili 官方 Miracle Milk 页面](https://projectmili.com/miracle-milk-en) | 作品收录与专辑信息；不据此推断创作动机 |\n| S2 | [Mili 官方 Hue 页面](https://projectmili.com/hue) | 后续作品名称与收录关系；不自动建立同一故事宇宙 |\n| S3 | [用户提供的原版代码转录](https://estertion.win/2016/06/world-executeme/) | 对照代码语义线索；是第三方转录，未认证为可编译源代码 |\n| S4 | [用户的视觉参考 BV1SgaY64EG5](https://www.bilibili.com/video/BV1SgaY64EG5/) | 本地视频的构图、镜头与效果观察；具体视觉审查见 V9 AUDIT，不冒称逐帧人工审阅全片 |\n| S5 | [Oracle Java 方法调用规范](https://docs.oracle.com/javase/specs/jls/se25/html/jls-15.html#jls-15.12) | 修正“传参必然控制生命周期”等过度推断 |\n| S6 | [Pascanu、Mikolov、Bengio：On the difficulty of training RNNs](https://arxiv.org/abs/1211.5063) | 梯度消失、爆炸与范数裁剪的机制依据；不声称所有模型行为相同 |\n| S7 | [Google 机器学习课程：过拟合](https://developers.google.com/machine-learning/crash-course/overfitting/overfitting) | 训练、验证与泛化的区别；情感映射是本片创作 |\n| S8 | [Hodgkin 与 Huxley，1952 原论文](https://isn.ucsd.edu/courses/beng207/reading/Hodgkin_Huxley_1952_jp.pdf) | 膜电流、通道与电位的模型依据；非完整亲密体验或性反应模型 |\n| S9 | 本地 `src/worldme-v8/full.json` | 216.9 秒时轴、自动词对齐与拍点估计；尚非完整人工听校 |\n| S10 | [V9 交付记录](../worldme-v9/DELIVERY.md) | 已完成的局部学习与实测检查；不把它等同于整曲质量定稿 |\n\n本轮没有依赖粉丝百科解释作为技术依据，也没有把评论里的历史轶事升级为事实。官方视频网页本次未能直接取回完整内容，因此不把第三方转录表述为已逐帧核对官方代码。\n\n"}, {"doc": 7, "title": "10. 制作复盘模板", "text": "## 10. 制作复盘模板\n\n```text\n版本 / Git 提交：\n目标段落和本次唯一主要问题：\n原假设：\n选择的方案及淘汰理由：\n已改的状态/参数/镜头：\n实际渲染与声音版本：\n静帧看见什么：\n连续播放看见什么：\n静音是否能理解：\n源画布与编码帧是否一致：\n误读是否消除：\n仍未解决的艺术问题：\n下一轮只改变什么：\n```\n\n复盘应允许写“数学正确，但情绪太冷”“电影感更强，但歌词关系变弱”“动作清楚，但停留不足”。这些比“测试通过”更接近真正的制作经验。\n"}]</script>
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],records=JSON.parse($('#searchData').textContent);let active=0,notes={};const key='worldme-creative-atlas-notes-v1';try{notes=JSON.parse(localStorage.getItem(key)||'{}')}catch{}
+function toast(s){$('#toast').textContent=s;$('#toast').style.display='block';setTimeout(()=>$('#toast').style.display='none',1800)}
+function show(i,scroll=true){active=Number(i);$$('article').forEach((a,j)=>a.hidden=j!==active);$$('.chapter').forEach(b=>b.classList.toggle('active',+b.dataset.chapter===active));$('#toc').replaceChildren(...$$(`#chapter-${active} h2,#chapter-${active} h3`).map(h=>{const b=document.createElement('button');b.textContent=h.textContent;b.onclick=()=>{h.scrollIntoView();history.replaceState(null,'','#'+h.id)};return b}));if(scroll)window.scrollTo(0,0);}
+$$('[data-chapter]').forEach(b=>b.onclick=()=>{show(b.dataset.chapter);history.replaceState(null,'','#chapter-'+active)});$$('[data-open-doc]').forEach(a=>a.onclick=e=>{e.preventDefault();show(a.dataset.openDoc);history.replaceState(null,'','#chapter-'+active)});
+function restoreHash(){const id=decodeURIComponent(location.hash.slice(1));if(id.startsWith('chapter-'))show(+id.split('-')[1]||0,false);else if(/^d\d+-/.test(id)){show(+id.match(/^d(\d+)-/)[1],false);requestAnimationFrame(()=>document.getElementById(id)?.scrollIntoView())}else show(0,false)}restoreHash();window.addEventListener('hashchange',restoreHash);
+$('#query').oninput=()=>{const q=$('#query').value.trim().toLowerCase();$('#results').hidden=!q;$('#results').replaceChildren();if(!q)return;const found=records.filter(r=>r.text.toLowerCase().includes(q));const count=document.createElement('p');count.className='resultcount';count.textContent=`找到 ${found.length} 个相关段落；最多显示 50 项。`;$('#results').append(count);for(const r of found.slice(0,50)){const b=document.createElement('button'),s=document.createElement('small');b.textContent=r.title;const at=r.text.toLowerCase().indexOf(q);s.textContent=r.text.slice(Math.max(0,at-45),at+130).replace(/[#*`]/g,'');b.append(s);b.onclick=()=>{show(r.doc);$('#query').value='';$('#results').hidden=true;const h=$$(`#chapter-${r.doc} h1,#chapter-${r.doc} h2,#chapter-${r.doc} h3`).find(h=>h.textContent===r.title);if(h){h.scrollIntoView();history.replaceState(null,'','#'+h.id)}};$('#results').append(b)}window.scrollTo(0,0)};
+for(const el of $$('[data-choice],[data-note]')){const id=el.dataset.choice||el.dataset.note,field=el.dataset.choice?'choice':'note';el.value=notes[id]?.[field]||'';el.addEventListener('input',()=>{notes[id]={...(notes[id]||{}),[field]:el.value};try{localStorage.setItem(key,JSON.stringify(notes))}catch{toast('无法自动保存，请导出笔记')}})}
+$('#exportNotes').onclick=()=>{const blob=new Blob([JSON.stringify({version:1,exportedAt:new Date().toISOString(),notes},null,2)],{type:'application/json'}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='worldme-creative-notes.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)};
+$('#print').onclick=()=>{document.body.classList.add('printAll');window.print();document.body.classList.remove('printAll')};window.addEventListener('afterprint',()=>document.body.classList.remove('printAll'));
+</script></html>

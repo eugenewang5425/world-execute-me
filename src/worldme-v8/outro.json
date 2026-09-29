@@ -1,0 +1,72 @@
+{
+  "id": "outro",
+  "start": 198.2,
+  "duration": 18.7,
+  "lines": [
+    {
+      "id": 0,
+      "text": "Execution",
+      "firstWord": 0,
+      "lastWord": 1,
+      "start": 13.03,
+      "end": 18.7
+    }
+  ],
+  "sourceStart": 198.2,
+  "fps": 60,
+  "bpm": 130.1,
+  "beats": [
+    0.018,
+    0.4792,
+    0.9404,
+    1.4016,
+    1.8627,
+    2.3239,
+    2.7851,
+    3.2463,
+    3.7075,
+    4.1687,
+    4.6298,
+    5.091,
+    5.5522,
+    6.0134,
+    6.4746,
+    6.9358,
+    7.3969,
+    7.8581,
+    8.3193,
+    8.7805,
+    9.2417,
+    9.7029,
+    10.164,
+    10.6252,
+    11.0864,
+    11.5476,
+    12.0088,
+    12.47,
+    12.9311,
+    13.3923,
+    13.8535,
+    14.3147,
+    14.7759,
+    15.2371,
+    15.6982,
+    16.1594,
+    16.6206,
+    17.0818,
+    17.543,
+    18.0042,
+    18.4653
+  ],
+  "words": [
+    {
+      "word": "Execution",
+      "ctcStart": 13.11,
+      "ctcEnd": 13.65,
+      "confidence": 0.0008,
+      "time": 13.03,
+      "end": 18.7
+    }
+  ],
+  "timingNote": "Local SenseVoice CTC, 60 ms resolution, 80 ms emission lead; singing onset estimates, no human listening certification."
+}

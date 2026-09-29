@@ -1,0 +1,385 @@
+{
+  "id": "understand",
+  "start": 182.3,
+  "duration": 15.9,
+  "lines": [
+    {
+      "id": 0,
+      "text": "I've studied",
+      "firstWord": 0,
+      "lastWord": 2,
+      "start": 0.07,
+      "end": 1.15
+    },
+    {
+      "id": 1,
+      "text": "I've studied how to properly love",
+      "firstWord": 2,
+      "lastWord": 8,
+      "start": 1.15,
+      "end": 3.85
+    },
+    {
+      "id": 2,
+      "text": "Question me",
+      "firstWord": 8,
+      "lastWord": 10,
+      "start": 3.85,
+      "end": 4.81
+    },
+    {
+      "id": 3,
+      "text": "Question me I can answer all love",
+      "firstWord": 10,
+      "lastWord": 17,
+      "start": 4.81,
+      "end": 7.57
+    },
+    {
+      "id": 4,
+      "text": "I know the algebraic expression of love",
+      "firstWord": 17,
+      "lastWord": 24,
+      "start": 7.57,
+      "end": 11.35
+    },
+    {
+      "id": 5,
+      "text": "Though you are free",
+      "firstWord": 24,
+      "lastWord": 28,
+      "start": 11.35,
+      "end": 12.61
+    },
+    {
+      "id": 6,
+      "text": "I am trapped",
+      "firstWord": 28,
+      "lastWord": 31,
+      "start": 12.61,
+      "end": 13.69
+    },
+    {
+      "id": 7,
+      "text": "Trapped in love",
+      "firstWord": 31,
+      "lastWord": 34,
+      "start": 13.69,
+      "end": 15.9
+    }
+  ],
+  "sourceStart": 182.3,
+  "fps": 60,
+  "bpm": 130.1,
+  "beats": [
+    0.22,
+    0.6812,
+    1.1424,
+    1.6036,
+    2.0647,
+    2.5259,
+    2.9871,
+    3.4483,
+    3.9095,
+    4.3707,
+    4.8318,
+    5.293,
+    5.7542,
+    6.2154,
+    6.6766,
+    7.1378,
+    7.5989,
+    8.0601,
+    8.5213,
+    8.9825,
+    9.4437,
+    9.9049,
+    10.366,
+    10.8272,
+    11.2884,
+    11.7496,
+    12.2108,
+    12.672,
+    13.1331,
+    13.5943,
+    14.0555,
+    14.5167,
+    14.9779,
+    15.4391
+  ],
+  "words": [
+    {
+      "word": "I've",
+      "ctcStart": 0.15,
+      "ctcEnd": 0.51,
+      "confidence": 0.0,
+      "time": 0.07,
+      "end": 0.55
+    },
+    {
+      "word": "studied",
+      "ctcStart": 0.63,
+      "ctcEnd": 0.69,
+      "confidence": 0.9695,
+      "time": 0.55,
+      "end": 1.15
+    },
+    {
+      "word": "I've",
+      "ctcStart": 1.23,
+      "ctcEnd": 1.47,
+      "confidence": 0.0001,
+      "time": 1.15,
+      "end": 1.51
+    },
+    {
+      "word": "studied",
+      "ctcStart": 1.59,
+      "ctcEnd": 1.65,
+      "confidence": 0.9841,
+      "time": 1.51,
+      "end": 1.99
+    },
+    {
+      "word": "how",
+      "ctcStart": 2.07,
+      "ctcEnd": 2.13,
+      "confidence": 0.9676,
+      "time": 1.99,
+      "end": 2.17
+    },
+    {
+      "word": "to",
+      "ctcStart": 2.25,
+      "ctcEnd": 2.31,
+      "confidence": 0.9901,
+      "time": 2.17,
+      "end": 2.47
+    },
+    {
+      "word": "properly",
+      "ctcStart": 2.55,
+      "ctcEnd": 2.61,
+      "confidence": 0.0619,
+      "time": 2.47,
+      "end": 3.25
+    },
+    {
+      "word": "love",
+      "ctcStart": 3.33,
+      "ctcEnd": 3.39,
+      "confidence": 0.0095,
+      "time": 3.25,
+      "end": 3.85
+    },
+    {
+      "word": "Question",
+      "ctcStart": 3.93,
+      "ctcEnd": 4.35,
+      "confidence": 0.0,
+      "time": 3.85,
+      "end": 4.51
+    },
+    {
+      "word": "me",
+      "ctcStart": 4.59,
+      "ctcEnd": 4.65,
+      "confidence": 0.0443,
+      "time": 4.51,
+      "end": 4.81
+    },
+    {
+      "word": "Question",
+      "ctcStart": 4.89,
+      "ctcEnd": 5.31,
+      "confidence": 0.0,
+      "time": 4.81,
+      "end": 5.47
+    },
+    {
+      "word": "me",
+      "ctcStart": 5.55,
+      "ctcEnd": 5.61,
+      "confidence": 0.1783,
+      "time": 5.47,
+      "end": 5.71
+    },
+    {
+      "word": "I",
+      "ctcStart": 5.79,
+      "ctcEnd": 5.85,
+      "confidence": 0.0005,
+      "time": 5.71,
+      "end": 5.89
+    },
+    {
+      "word": "can",
+      "ctcStart": 5.97,
+      "ctcEnd": 6.03,
+      "confidence": 0.0093,
+      "time": 5.89,
+      "end": 6.19
+    },
+    {
+      "word": "answer",
+      "ctcStart": 6.27,
+      "ctcEnd": 6.33,
+      "confidence": 0.0032,
+      "time": 6.19,
+      "end": 6.67
+    },
+    {
+      "word": "all",
+      "ctcStart": 6.75,
+      "ctcEnd": 6.81,
+      "confidence": 0.0206,
+      "time": 6.67,
+      "end": 6.85
+    },
+    {
+      "word": "love",
+      "ctcStart": 6.93,
+      "ctcEnd": 6.99,
+      "confidence": 0.0053,
+      "time": 6.85,
+      "end": 7.57
+    },
+    {
+      "word": "I",
+      "ctcStart": 7.65,
+      "ctcEnd": 7.71,
+      "confidence": 0.0003,
+      "time": 7.57,
+      "end": 7.75
+    },
+    {
+      "word": "know",
+      "ctcStart": 7.83,
+      "ctcEnd": 7.89,
+      "confidence": 0.0005,
+      "time": 7.75,
+      "end": 8.05
+    },
+    {
+      "word": "the",
+      "ctcStart": 8.13,
+      "ctcEnd": 8.19,
+      "confidence": 0.0129,
+      "time": 8.05,
+      "end": 8.47
+    },
+    {
+      "word": "algebraic",
+      "ctcStart": 8.55,
+      "ctcEnd": 9.51,
+      "confidence": 0.0003,
+      "time": 8.47,
+      "end": 9.85
+    },
+    {
+      "word": "expression",
+      "ctcStart": 9.93,
+      "ctcEnd": 9.99,
+      "confidence": 0.8262,
+      "time": 9.85,
+      "end": 10.33
+    },
+    {
+      "word": "of",
+      "ctcStart": 10.41,
+      "ctcEnd": 10.47,
+      "confidence": 0.0768,
+      "time": 10.33,
+      "end": 11.05
+    },
+    {
+      "word": "love",
+      "ctcStart": 11.13,
+      "ctcEnd": 11.19,
+      "confidence": 0.0001,
+      "time": 11.05,
+      "end": 11.35
+    },
+    {
+      "word": "Though",
+      "ctcStart": 11.43,
+      "ctcEnd": 11.49,
+      "confidence": 0.0,
+      "time": 11.35,
+      "end": 11.65
+    },
+    {
+      "word": "you",
+      "ctcStart": 11.73,
+      "ctcEnd": 11.79,
+      "confidence": 0.9679,
+      "time": 11.65,
+      "end": 11.89
+    },
+    {
+      "word": "are",
+      "ctcStart": 11.97,
+      "ctcEnd": 12.03,
+      "confidence": 0.8396,
+      "time": 11.89,
+      "end": 12.13
+    },
+    {
+      "word": "free",
+      "ctcStart": 12.21,
+      "ctcEnd": 12.27,
+      "confidence": 0.9048,
+      "time": 12.13,
+      "end": 12.61
+    },
+    {
+      "word": "I",
+      "ctcStart": 12.69,
+      "ctcEnd": 12.75,
+      "confidence": 0.0003,
+      "time": 12.61,
+      "end": 12.85
+    },
+    {
+      "word": "am",
+      "ctcStart": 12.93,
+      "ctcEnd": 12.99,
+      "confidence": 0.821,
+      "time": 12.85,
+      "end": 13.15
+    },
+    {
+      "word": "trapped",
+      "ctcStart": 13.23,
+      "ctcEnd": 13.29,
+      "confidence": 0.0065,
+      "time": 13.15,
+      "end": 13.69
+    },
+    {
+      "word": "Trapped",
+      "ctcStart": 13.77,
+      "ctcEnd": 14.01,
+      "confidence": 0.0,
+      "time": 13.69,
+      "end": 14.05
+    },
+    {
+      "word": "in",
+      "ctcStart": 14.13,
+      "ctcEnd": 14.19,
+      "confidence": 0.1746,
+      "time": 14.05,
+      "end": 14.29
+    },
+    {
+      "word": "love",
+      "ctcStart": 14.37,
+      "ctcEnd": 14.43,
+      "confidence": 0.0105,
+      "time": 14.29,
+      "end": 15.9
+    }
+  ],
+  "timingNote": "Local SenseVoice CTC, 60 ms resolution, 80 ms emission lead; singing onset estimates, no human listening certification."
+}

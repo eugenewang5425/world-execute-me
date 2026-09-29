@@ -1,0 +1,268 @@
+{
+  "id": "travel",
+  "start": 54.3,
+  "duration": 10.0,
+  "lines": [
+    {
+      "id": 0,
+      "text": "So dizzy",
+      "firstWord": 0,
+      "lastWord": 2,
+      "start": 0.43,
+      "end": 1.39
+    },
+    {
+      "id": 1,
+      "text": "So dizzy",
+      "firstWord": 2,
+      "lastWord": 4,
+      "start": 1.39,
+      "end": 2.23
+    },
+    {
+      "id": 2,
+      "text": "Oh we can travel",
+      "firstWord": 4,
+      "lastWord": 8,
+      "start": 2.23,
+      "end": 4.09
+    },
+    {
+      "id": 3,
+      "text": "To A D To B C",
+      "firstWord": 8,
+      "lastWord": 14,
+      "start": 4.09,
+      "end": 5.83
+    },
+    {
+      "id": 4,
+      "text": "And we can unite",
+      "firstWord": 14,
+      "lastWord": 18,
+      "start": 5.83,
+      "end": 7.93
+    },
+    {
+      "id": 5,
+      "text": "So deeply",
+      "firstWord": 18,
+      "lastWord": 20,
+      "start": 7.93,
+      "end": 8.83
+    },
+    {
+      "id": 6,
+      "text": "So deeply",
+      "firstWord": 20,
+      "lastWord": 22,
+      "start": 8.83,
+      "end": 10.0
+    }
+  ],
+  "sourceStart": 54.3,
+  "fps": 60,
+  "bpm": 130.1,
+  "beats": [
+    0.378,
+    0.8392,
+    1.3004,
+    1.7616,
+    2.2227,
+    2.6839,
+    3.1451,
+    3.6063,
+    4.0675,
+    4.5287,
+    4.9898,
+    5.451,
+    5.9122,
+    6.3734,
+    6.8346,
+    7.2958,
+    7.7569,
+    8.2181,
+    8.6793,
+    9.1405,
+    9.6017
+  ],
+  "words": [
+    {
+      "word": "So",
+      "ctcStart": 0.51,
+      "ctcEnd": 0.57,
+      "confidence": 0.0005,
+      "time": 0.43,
+      "end": 0.79
+    },
+    {
+      "word": "dizzy",
+      "ctcStart": 0.87,
+      "ctcEnd": 1.17,
+      "confidence": 0.0008,
+      "time": 0.79,
+      "end": 1.39
+    },
+    {
+      "word": "So",
+      "ctcStart": 1.47,
+      "ctcEnd": 1.53,
+      "confidence": 0.0004,
+      "time": 1.39,
+      "end": 1.69
+    },
+    {
+      "word": "dizzy",
+      "ctcStart": 1.77,
+      "ctcEnd": 2.13,
+      "confidence": 0.0009,
+      "time": 1.69,
+      "end": 2.23
+    },
+    {
+      "word": "Oh",
+      "ctcStart": 2.31,
+      "ctcEnd": 2.37,
+      "confidence": 0.0,
+      "time": 2.23,
+      "end": 2.65
+    },
+    {
+      "word": "we",
+      "ctcStart": 2.73,
+      "ctcEnd": 2.79,
+      "confidence": 0.747,
+      "time": 2.65,
+      "end": 2.95
+    },
+    {
+      "word": "can",
+      "ctcStart": 3.03,
+      "ctcEnd": 3.09,
+      "confidence": 0.9453,
+      "time": 2.95,
+      "end": 3.43
+    },
+    {
+      "word": "travel",
+      "ctcStart": 3.51,
+      "ctcEnd": 3.57,
+      "confidence": 0.9854,
+      "time": 3.43,
+      "end": 4.09
+    },
+    {
+      "word": "To",
+      "ctcStart": 4.17,
+      "ctcEnd": 4.23,
+      "confidence": 0.0,
+      "time": 4.09,
+      "end": 4.51
+    },
+    {
+      "word": "A",
+      "ctcStart": 4.59,
+      "ctcEnd": 4.65,
+      "confidence": 0.0,
+      "time": 4.51,
+      "end": 4.69
+    },
+    {
+      "word": "D",
+      "ctcStart": 4.77,
+      "ctcEnd": 4.83,
+      "confidence": 0.0,
+      "time": 4.69,
+      "end": 5.05
+    },
+    {
+      "word": "To",
+      "ctcStart": 5.13,
+      "ctcEnd": 5.19,
+      "confidence": 0.0,
+      "time": 5.05,
+      "end": 5.29
+    },
+    {
+      "word": "B",
+      "ctcStart": 5.37,
+      "ctcEnd": 5.43,
+      "confidence": 0.0002,
+      "time": 5.29,
+      "end": 5.59
+    },
+    {
+      "word": "C",
+      "ctcStart": 5.67,
+      "ctcEnd": 5.73,
+      "confidence": 0.0003,
+      "time": 5.59,
+      "end": 5.83
+    },
+    {
+      "word": "And",
+      "ctcStart": 5.91,
+      "ctcEnd": 5.97,
+      "confidence": 0.0002,
+      "time": 5.83,
+      "end": 6.37
+    },
+    {
+      "word": "we",
+      "ctcStart": 6.45,
+      "ctcEnd": 6.51,
+      "confidence": 0.651,
+      "time": 6.37,
+      "end": 6.67
+    },
+    {
+      "word": "can",
+      "ctcStart": 6.75,
+      "ctcEnd": 6.81,
+      "confidence": 0.903,
+      "time": 6.67,
+      "end": 7.33
+    },
+    {
+      "word": "unite",
+      "ctcStart": 7.41,
+      "ctcEnd": 7.71,
+      "confidence": 0.8504,
+      "time": 7.33,
+      "end": 7.93
+    },
+    {
+      "word": "So",
+      "ctcStart": 8.01,
+      "ctcEnd": 8.07,
+      "confidence": 0.0003,
+      "time": 7.93,
+      "end": 8.17
+    },
+    {
+      "word": "deeply",
+      "ctcStart": 8.25,
+      "ctcEnd": 8.31,
+      "confidence": 0.0266,
+      "time": 8.17,
+      "end": 8.83
+    },
+    {
+      "word": "So",
+      "ctcStart": 8.91,
+      "ctcEnd": 8.97,
+      "confidence": 0.0006,
+      "time": 8.83,
+      "end": 9.07
+    },
+    {
+      "word": "deeply",
+      "ctcStart": 9.15,
+      "ctcEnd": 9.21,
+      "confidence": 0.0307,
+      "time": 9.07,
+      "end": 10.0
+    }
+  ],
+  "timingNote": "Local SenseVoice CTC, 60 ms resolution, 80 ms emission lead; singing onset estimates, no human listening certification."
+}

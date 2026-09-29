@@ -1,0 +1,107 @@
+{
+  "fps": 60,
+  "cuts": [
+    {
+      "name": "opening",
+      "source": "output/worldme-v12-opening.mp4",
+      "sourceFrame": 0,
+      "startFrame": 0,
+      "frames": 2052,
+      "file": "output/v12-assembly/part-00.mp4"
+    },
+    {
+      "name": "base",
+      "source": "output/worldme-v11-full.mp4",
+      "sourceFrame": 2052,
+      "startFrame": 2052,
+      "frames": 6660,
+      "file": "output/v12-assembly/part-01.mp4"
+    },
+    {
+      "name": "boundary",
+      "source": "output/worldme-v12-boundary.mp4",
+      "sourceFrame": 0,
+      "startFrame": 8712,
+      "frames": 462,
+      "file": "output/v12-assembly/part-02.mp4"
+    },
+    {
+      "name": "base",
+      "source": "output/worldme-v11-full.mp4",
+      "sourceFrame": 9174,
+      "startFrame": 9174,
+      "frames": 2718,
+      "file": "output/v12-assembly/part-03.mp4"
+    },
+    {
+      "name": "ending",
+      "source": "output/worldme-v12-ending.mp4",
+      "sourceFrame": 0,
+      "startFrame": 11892,
+      "frames": 1122,
+      "file": "output/v12-assembly/part-04.mp4"
+    }
+  ],
+  "newFrames": 3636,
+  "totalFrames": 13014,
+  "outputs": [
+    {
+      "file": "output/worldme-v12-full.mp4",
+      "meta": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1920,
+            "height": 1080,
+            "r_frame_rate": "60/1",
+            "duration": "216.900000",
+            "nb_frames": "13014"
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "r_frame_rate": "0/0",
+            "duration": "216.900000",
+            "nb_frames": "10169"
+          }
+        ],
+        "format": {
+          "duration": "216.900000",
+          "size": "486543621"
+        }
+      },
+      "decode": "passed"
+    },
+    {
+      "file": "output/worldme-v12-studies.mp4",
+      "meta": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1920,
+            "height": 1080,
+            "r_frame_rate": "60/1",
+            "duration": "60.600000",
+            "nb_frames": "3636"
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "r_frame_rate": "0/0",
+            "duration": "60.600000",
+            "nb_frames": "2842"
+          }
+        ],
+        "format": {
+          "duration": "60.600000",
+          "size": "142036994"
+        }
+      },
+      "decode": "passed"
+    }
+  ]
+}

@@ -1,0 +1,1001 @@
+{
+  "fps": 60,
+  "shake": [
+    {
+      "frame": 3284,
+      "duration": 12,
+      "gain": 0.72,
+      "word": "So",
+      "phrase": "so dizzy"
+    },
+    {
+      "frame": 3305,
+      "duration": 12,
+      "gain": 0.72,
+      "word": "dizzy",
+      "phrase": "so dizzy"
+    },
+    {
+      "frame": 3341,
+      "duration": 12,
+      "gain": 0.72,
+      "word": "So",
+      "phrase": "so dizzy"
+    },
+    {
+      "frame": 3359,
+      "duration": 12,
+      "gain": 0.72,
+      "word": "dizzy",
+      "phrase": "so dizzy"
+    },
+    {
+      "frame": 3734,
+      "duration": 12,
+      "gain": 0.72,
+      "word": "So",
+      "phrase": "so deeply"
+    },
+    {
+      "frame": 3748,
+      "duration": 12,
+      "gain": 0.72,
+      "word": "deeply",
+      "phrase": "so deeply"
+    },
+    {
+      "frame": 3788,
+      "duration": 12,
+      "gain": 0.72,
+      "word": "So",
+      "phrase": "so deeply"
+    },
+    {
+      "frame": 3802,
+      "duration": 12,
+      "gain": 0.72,
+      "word": "deeply",
+      "phrase": "so deeply"
+    },
+    {
+      "frame": 3862,
+      "duration": 12,
+      "gain": 0.72,
+      "word": "If",
+      "phrase": "if i can"
+    },
+    {
+      "frame": 3880,
+      "duration": 12,
+      "gain": 0.72,
+      "word": "I",
+      "phrase": "if i can"
+    },
+    {
+      "frame": 3895,
+      "duration": 12,
+      "gain": 0.72,
+      "word": "can",
+      "phrase": "if i can"
+    },
+    {
+      "frame": 3916,
+      "duration": 12,
+      "gain": 0.72,
+      "word": "If",
+      "phrase": "if i can"
+    },
+    {
+      "frame": 3938,
+      "duration": 12,
+      "gain": 0.72,
+      "word": "I",
+      "phrase": "if i can"
+    },
+    {
+      "frame": 3949,
+      "duration": 12,
+      "gain": 0.72,
+      "word": "can",
+      "phrase": "if i can"
+    },
+    {
+      "frame": 4085,
+      "duration": 12,
+      "gain": 0.72,
+      "word": "Then",
+      "phrase": "then i can"
+    },
+    {
+      "frame": 4107,
+      "duration": 12,
+      "gain": 0.72,
+      "word": "I",
+      "phrase": "then i can"
+    },
+    {
+      "frame": 4121,
+      "duration": 12,
+      "gain": 0.72,
+      "word": "can",
+      "phrase": "then i can"
+    },
+    {
+      "frame": 4139,
+      "duration": 12,
+      "gain": 0.72,
+      "word": "Then",
+      "phrase": "then i can"
+    },
+    {
+      "frame": 4161,
+      "duration": 12,
+      "gain": 0.72,
+      "word": "I",
+      "phrase": "then i can"
+    },
+    {
+      "frame": 4175,
+      "duration": 12,
+      "gain": 0.72,
+      "word": "can",
+      "phrase": "then i can"
+    },
+    {
+      "frame": 4301,
+      "duration": 12,
+      "gain": 0.72,
+      "word": "If",
+      "phrase": "if i can"
+    },
+    {
+      "frame": 4327,
+      "duration": 12,
+      "gain": 0.72,
+      "word": "I",
+      "phrase": "if i can"
+    },
+    {
+      "frame": 4341,
+      "duration": 12,
+      "gain": 0.72,
+      "word": "can",
+      "phrase": "if i can"
+    },
+    {
+      "frame": 4474,
+      "duration": 12,
+      "gain": 1,
+      "word": "execution",
+      "phrase": "execution"
+    },
+    {
+      "frame": 4582,
+      "duration": 12,
+      "gain": 0.72,
+      "word": "trapped",
+      "phrase": "trapped"
+    },
+    {
+      "frame": 4636,
+      "duration": 12,
+      "gain": 0.72,
+      "word": "strange",
+      "phrase": "strange"
+    },
+    {
+      "frame": 4665,
+      "duration": 12,
+      "gain": 0.72,
+      "word": "strange",
+      "phrase": "strange"
+    },
+    {
+      "frame": 6385,
+      "duration": 12,
+      "gain": 0.72,
+      "word": "The",
+      "phrase": "the trance"
+    },
+    {
+      "frame": 6406,
+      "duration": 12,
+      "gain": 0.72,
+      "word": "trance",
+      "phrase": "the trance"
+    },
+    {
+      "frame": 6442,
+      "duration": 12,
+      "gain": 0.72,
+      "word": "the",
+      "phrase": "the trance"
+    },
+    {
+      "frame": 6457,
+      "duration": 12,
+      "gain": 0.72,
+      "word": "trance",
+      "phrase": "the trance"
+    },
+    {
+      "frame": 6521,
+      "duration": 12,
+      "gain": 0.72,
+      "word": "If",
+      "phrase": "if i can"
+    },
+    {
+      "frame": 6539,
+      "duration": 12,
+      "gain": 0.72,
+      "word": "I",
+      "phrase": "if i can"
+    },
+    {
+      "frame": 6553,
+      "duration": 12,
+      "gain": 0.72,
+      "word": "can",
+      "phrase": "if i can"
+    },
+    {
+      "frame": 6575,
+      "duration": 12,
+      "gain": 0.72,
+      "word": "If",
+      "phrase": "if i can"
+    },
+    {
+      "frame": 6596,
+      "duration": 12,
+      "gain": 0.72,
+      "word": "I",
+      "phrase": "if i can"
+    },
+    {
+      "frame": 6607,
+      "duration": 12,
+      "gain": 0.72,
+      "word": "can",
+      "phrase": "if i can"
+    },
+    {
+      "frame": 6740,
+      "duration": 12,
+      "gain": 0.72,
+      "word": "Then",
+      "phrase": "then i can"
+    },
+    {
+      "frame": 6766,
+      "duration": 12,
+      "gain": 0.72,
+      "word": "I",
+      "phrase": "then i can"
+    },
+    {
+      "frame": 6776,
+      "duration": 12,
+      "gain": 0.72,
+      "word": "can",
+      "phrase": "then i can"
+    },
+    {
+      "frame": 6798,
+      "duration": 12,
+      "gain": 0.72,
+      "word": "Then",
+      "phrase": "then i can"
+    },
+    {
+      "frame": 6823,
+      "duration": 12,
+      "gain": 0.72,
+      "word": "I",
+      "phrase": "then i can"
+    },
+    {
+      "frame": 6834,
+      "duration": 12,
+      "gain": 0.72,
+      "word": "can",
+      "phrase": "then i can"
+    },
+    {
+      "frame": 6982,
+      "duration": 12,
+      "gain": 0.72,
+      "word": "you",
+      "phrase": "you have left"
+    },
+    {
+      "frame": 6996,
+      "duration": 12,
+      "gain": 0.72,
+      "word": "have",
+      "phrase": "you have left"
+    },
+    {
+      "frame": 7018,
+      "duration": 12,
+      "gain": 0.72,
+      "word": "left",
+      "phrase": "you have left"
+    },
+    {
+      "frame": 7036,
+      "duration": 12,
+      "gain": 0.72,
+      "word": "You",
+      "phrase": "you have left"
+    },
+    {
+      "frame": 7054,
+      "duration": 12,
+      "gain": 0.72,
+      "word": "have",
+      "phrase": "you have left"
+    },
+    {
+      "frame": 7075,
+      "duration": 12,
+      "gain": 0.72,
+      "word": "left",
+      "phrase": "you have left"
+    },
+    {
+      "frame": 7093,
+      "duration": 12,
+      "gain": 0.72,
+      "word": "You",
+      "phrase": "you have left"
+    },
+    {
+      "frame": 7111,
+      "duration": 12,
+      "gain": 0.72,
+      "word": "have",
+      "phrase": "you have left"
+    },
+    {
+      "frame": 7133,
+      "duration": 12,
+      "gain": 0.72,
+      "word": "left",
+      "phrase": "you have left"
+    },
+    {
+      "frame": 7147,
+      "duration": 12,
+      "gain": 0.72,
+      "word": "You",
+      "phrase": "you have left"
+    },
+    {
+      "frame": 7165,
+      "duration": 12,
+      "gain": 0.72,
+      "word": "have",
+      "phrase": "you have left"
+    },
+    {
+      "frame": 7187,
+      "duration": 12,
+      "gain": 0.72,
+      "word": "left",
+      "phrase": "you have left"
+    },
+    {
+      "frame": 7208,
+      "duration": 12,
+      "gain": 0.72,
+      "word": "You",
+      "phrase": "you have left"
+    },
+    {
+      "frame": 7223,
+      "duration": 12,
+      "gain": 0.72,
+      "word": "have",
+      "phrase": "you have left"
+    },
+    {
+      "frame": 7241,
+      "duration": 12,
+      "gain": 0.72,
+      "word": "left",
+      "phrase": "you have left"
+    },
+    {
+      "frame": 7259,
+      "duration": 12,
+      "gain": 0.72,
+      "word": "You",
+      "phrase": "you have left"
+    },
+    {
+      "frame": 7277,
+      "duration": 12,
+      "gain": 0.72,
+      "word": "have",
+      "phrase": "you have left"
+    },
+    {
+      "frame": 7291,
+      "duration": 12,
+      "gain": 0.72,
+      "word": "left",
+      "phrase": "you have left"
+    },
+    {
+      "frame": 7414,
+      "duration": 12,
+      "gain": 0.72,
+      "word": "If",
+      "phrase": "if i can"
+    },
+    {
+      "frame": 7428,
+      "duration": 12,
+      "gain": 0.72,
+      "word": "I",
+      "phrase": "if i can"
+    },
+    {
+      "frame": 7439,
+      "duration": 12,
+      "gain": 0.72,
+      "word": "can",
+      "phrase": "if i can"
+    },
+    {
+      "frame": 7460,
+      "duration": 12,
+      "gain": 0.72,
+      "word": "If",
+      "phrase": "if i can"
+    },
+    {
+      "frame": 7486,
+      "duration": 12,
+      "gain": 0.72,
+      "word": "I",
+      "phrase": "if i can"
+    },
+    {
+      "frame": 7496,
+      "duration": 12,
+      "gain": 0.72,
+      "word": "can",
+      "phrase": "if i can"
+    },
+    {
+      "frame": 7633,
+      "duration": 12,
+      "gain": 0.72,
+      "word": "Then",
+      "phrase": "then maybe"
+    },
+    {
+      "frame": 7651,
+      "duration": 12,
+      "gain": 0.72,
+      "word": "maybe",
+      "phrase": "then maybe"
+    },
+    {
+      "frame": 7680,
+      "duration": 12,
+      "gain": 0.72,
+      "word": "Then",
+      "phrase": "then maybe"
+    },
+    {
+      "frame": 7709,
+      "duration": 12,
+      "gain": 0.72,
+      "word": "maybe",
+      "phrase": "then maybe"
+    },
+    {
+      "frame": 9179,
+      "duration": 12,
+      "gain": 1,
+      "word": "Execution",
+      "phrase": "execution"
+    },
+    {
+      "frame": 9237,
+      "duration": 12,
+      "gain": 1,
+      "word": "Execution",
+      "phrase": "execution"
+    },
+    {
+      "frame": 9291,
+      "duration": 12,
+      "gain": 1,
+      "word": "Execution",
+      "phrase": "execution"
+    },
+    {
+      "frame": 9345,
+      "duration": 12,
+      "gain": 1,
+      "word": "Execution",
+      "phrase": "execution"
+    },
+    {
+      "frame": 9403,
+      "duration": 12,
+      "gain": 1,
+      "word": "Execution",
+      "phrase": "execution"
+    },
+    {
+      "frame": 9457,
+      "duration": 12,
+      "gain": 1,
+      "word": "Execution",
+      "phrase": "execution"
+    },
+    {
+      "frame": 9514,
+      "duration": 12,
+      "gain": 1,
+      "word": "Execution",
+      "phrase": "execution"
+    },
+    {
+      "frame": 9568,
+      "duration": 12,
+      "gain": 1,
+      "word": "Execution",
+      "phrase": "execution"
+    },
+    {
+      "frame": 9622,
+      "duration": 12,
+      "gain": 1,
+      "word": "Execution",
+      "phrase": "execution"
+    },
+    {
+      "frame": 9680,
+      "duration": 12,
+      "gain": 1,
+      "word": "Execution",
+      "phrase": "execution"
+    },
+    {
+      "frame": 9734,
+      "duration": 12,
+      "gain": 1,
+      "word": "Execution",
+      "phrase": "execution"
+    },
+    {
+      "frame": 9788,
+      "duration": 12,
+      "gain": 1,
+      "word": "Execution",
+      "phrase": "execution"
+    },
+    {
+      "frame": 9997,
+      "duration": 12,
+      "gain": 1,
+      "word": "Execution",
+      "phrase": "execution"
+    },
+    {
+      "frame": 10020,
+      "duration": 12,
+      "gain": 0.72,
+      "word": "If",
+      "phrase": "if i can"
+    },
+    {
+      "frame": 10085,
+      "duration": 12,
+      "gain": 0.72,
+      "word": "I",
+      "phrase": "if i can"
+    },
+    {
+      "frame": 10100,
+      "duration": 12,
+      "gain": 0.72,
+      "word": "can",
+      "phrase": "if i can"
+    },
+    {
+      "frame": 10121,
+      "duration": 12,
+      "gain": 0.72,
+      "word": "If",
+      "phrase": "if i can"
+    },
+    {
+      "frame": 10143,
+      "duration": 12,
+      "gain": 0.72,
+      "word": "I",
+      "phrase": "if i can"
+    },
+    {
+      "frame": 10154,
+      "duration": 12,
+      "gain": 0.72,
+      "word": "can",
+      "phrase": "if i can"
+    },
+    {
+      "frame": 10233,
+      "duration": 12,
+      "gain": 1,
+      "word": "Execution",
+      "phrase": "execution"
+    },
+    {
+      "frame": 10291,
+      "duration": 12,
+      "gain": 0.72,
+      "word": "Then",
+      "phrase": "then i can"
+    },
+    {
+      "frame": 10312,
+      "duration": 12,
+      "gain": 0.72,
+      "word": "I",
+      "phrase": "then i can"
+    },
+    {
+      "frame": 10323,
+      "duration": 12,
+      "gain": 0.72,
+      "word": "can",
+      "phrase": "then i can"
+    },
+    {
+      "frame": 10345,
+      "duration": 12,
+      "gain": 0.72,
+      "word": "Then",
+      "phrase": "then i can"
+    },
+    {
+      "frame": 10370,
+      "duration": 12,
+      "gain": 0.72,
+      "word": "I",
+      "phrase": "then i can"
+    },
+    {
+      "frame": 10381,
+      "duration": 12,
+      "gain": 0.72,
+      "word": "can",
+      "phrase": "then i can"
+    },
+    {
+      "frame": 10456,
+      "duration": 12,
+      "gain": 1,
+      "word": "Execution",
+      "phrase": "execution"
+    },
+    {
+      "frame": 10507,
+      "duration": 12,
+      "gain": 0.72,
+      "word": "If",
+      "phrase": "if i can"
+    },
+    {
+      "frame": 10528,
+      "duration": 12,
+      "gain": 0.72,
+      "word": "I",
+      "phrase": "if i can"
+    },
+    {
+      "frame": 10539,
+      "duration": 12,
+      "gain": 0.72,
+      "word": "can",
+      "phrase": "if i can"
+    },
+    {
+      "frame": 10679,
+      "duration": 12,
+      "gain": 1,
+      "word": "Execution",
+      "phrase": "execution"
+    },
+    {
+      "frame": 10780,
+      "duration": 12,
+      "gain": 0.72,
+      "word": "trapped",
+      "phrase": "trapped"
+    },
+    {
+      "frame": 10838,
+      "duration": 12,
+      "gain": 0.72,
+      "word": "trapped",
+      "phrase": "trapped"
+    },
+    {
+      "frame": 10942,
+      "duration": 12,
+      "gain": 0.72,
+      "word": "I've",
+      "phrase": "i've studied"
+    },
+    {
+      "frame": 10971,
+      "duration": 12,
+      "gain": 0.72,
+      "word": "studied",
+      "phrase": "i've studied"
+    },
+    {
+      "frame": 11007,
+      "duration": 12,
+      "gain": 0.72,
+      "word": "I've",
+      "phrase": "i've studied"
+    },
+    {
+      "frame": 11029,
+      "duration": 12,
+      "gain": 0.72,
+      "word": "studied",
+      "phrase": "i've studied"
+    },
+    {
+      "frame": 11169,
+      "duration": 15,
+      "gain": 1,
+      "word": "Question",
+      "phrase": "question me"
+    },
+    {
+      "frame": 11209,
+      "duration": 15,
+      "gain": 1,
+      "word": "me",
+      "phrase": "question me"
+    },
+    {
+      "frame": 11227,
+      "duration": 15,
+      "gain": 1,
+      "word": "Question",
+      "phrase": "question me"
+    },
+    {
+      "frame": 11266,
+      "duration": 15,
+      "gain": 1,
+      "word": "me",
+      "phrase": "question me"
+    },
+    {
+      "frame": 11727,
+      "duration": 12,
+      "gain": 0.72,
+      "word": "trapped",
+      "phrase": "trapped"
+    },
+    {
+      "frame": 11759,
+      "duration": 12,
+      "gain": 0.72,
+      "word": "Trapped",
+      "phrase": "trapped"
+    },
+    {
+      "frame": 12674,
+      "duration": 12,
+      "gain": 1,
+      "word": "Execution",
+      "phrase": "execution"
+    }
+  ],
+  "inversions": [
+    [
+      11133,
+      11135
+    ],
+    [
+      11138,
+      11141
+    ],
+    [
+      11143,
+      11145
+    ],
+    [
+      11147,
+      11150
+    ],
+    [
+      11153,
+      11156
+    ],
+    [
+      11160,
+      11163
+    ],
+    [
+      11166,
+      11168
+    ],
+    [
+      11349,
+      11352
+    ],
+    [
+      11355,
+      11357
+    ],
+    [
+      11360,
+      11362
+    ],
+    [
+      11365,
+      11367
+    ],
+    [
+      11371,
+      11374
+    ],
+    [
+      11378,
+      11381
+    ],
+    [
+      11384,
+      11387
+    ],
+    [
+      11390,
+      11392
+    ],
+    [
+      11601,
+      11604
+    ],
+    [
+      11606,
+      11608
+    ],
+    [
+      11610,
+      11612
+    ],
+    [
+      11615,
+      11617
+    ],
+    [
+      11795,
+      11798
+    ],
+    [
+      11801,
+      11804
+    ],
+    [
+      11807,
+      11810
+    ],
+    [
+      11813,
+      11816
+    ],
+    [
+      11819,
+      11822
+    ],
+    [
+      11825,
+      11827
+    ],
+    [
+      11829,
+      11831
+    ],
+    [
+      11834,
+      11836
+    ],
+    [
+      11838,
+      11841
+    ],
+    [
+      11844,
+      11847
+    ],
+    [
+      11850,
+      11854
+    ],
+    [
+      11858,
+      11862
+    ],
+    [
+      11866,
+      11870
+    ],
+    [
+      11874,
+      11878
+    ],
+    [
+      11882,
+      11886
+    ],
+    [
+      11890,
+      11892
+    ]
+  ],
+  "loveWindows": [
+    {
+      "startFrame": 11133,
+      "endFrame": 11169,
+      "word": "love",
+      "highBandPeak": 109.13561408251661
+    },
+    {
+      "startFrame": 11349,
+      "endFrame": 11392,
+      "word": "love",
+      "highBandPeak": 125.557970517063
+    },
+    {
+      "startFrame": 11601,
+      "endFrame": 11619,
+      "word": "love",
+      "highBandPeak": 110.88214865023185
+    },
+    {
+      "startFrame": 11795,
+      "endFrame": 11892,
+      "word": "love",
+      "highBandPeak": 135.79339642549343
+    }
+  ],
+  "method": "Repeated lyric onsets drive decaying impulses. Love inversion dwell is 2-4 frames from mixed-audio 1.8-10kHz energy, not an isolated synth stem.",
+  "patchedRanges": [
+    [
+      0,
+      2052
+    ],
+    [
+      2052,
+      3258
+    ],
+    [
+      7638,
+      7860
+    ],
+    [
+      9174,
+      10020
+    ],
+    [
+      11169,
+      13014
+    ]
+  ]
+}

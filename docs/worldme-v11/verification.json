@@ -1,0 +1,37 @@
+{
+  "passed": true,
+  "frameSize": [
+    1920,
+    1080
+  ],
+  "fps": 60,
+  "totalFrames": 13014,
+  "newFrames": 7748,
+  "rendererRequired": "NVIDIA GeForce RTX 5070 Laptop GPU / ANGLE D3D11",
+  "encoder": "h264_nvenc",
+  "browserSamples": 1067,
+  "encodedKeyframes": 37,
+  "joinFrames": 22,
+  "audioCorrelationMinimum": 0.9990704677873415,
+  "maxEncodedSourceMAE": 3.366216563786008,
+  "maxEncodedJoinMAE": 0.45933706275720165,
+  "fullDecode": true,
+  "reviewPlayer": true,
+  "visualReview": "Keyframes and dense reference contact sheets inspected; not a claim of frame-by-frame review of the entire MV.",
+  "sources": {
+    "src/worldme-v11/anim.js": "bff63b235e80087812bfe9a29c3e79e4890ffc56c789660ccb076b9b5ea8d0e0",
+    "src/worldme-v11/common.js": "bcd0ccb60c16204d5974d517c434be1751a17128669ec871150bf543a1eaa814",
+    "src/worldme-v11/crisis.js": "89a211e6b4e27a0e10cae6620dac2863be75d1d6e10d10fbaf89f7ff93c2e514",
+    "src/worldme-v11/execution.js": "8f727223984e1c06388e9083bf316b0525b5df3e65a3ff9c0a354da188410e3b",
+    "src/worldme-v11/geometry.js": "9cd3ca0b027bb1968803b1835f15e7000db1819b6819f3a8e9d15313957b9f07",
+    "src/worldme-v11/life.js": "6ad8b97743a4868de528c4ddd1c624264559553cb1a266703962a38e839bbf4c",
+    "src/worldme-v11/music.js": "ec27c5722d5c7e2a34119b70abf9da153347d590cc912cb6e642bd4403941e00",
+    "src/worldme-v11/opening.js": "c7f480dcc73031709e17c6ccefa2277cf52e0993fcc9234bacff750fffa304ac",
+    "src/worldme-v11/overflow.json": "11a83427fc5345f9d60cb2e969c48a92fe39190e3c06f7f9c328c00a5823a6d1",
+    "src/worldme-v11/targets.json": "b538a275bb40aca83888c53883ced239d504b30a76ec8aa7e987494891915020",
+    "src/worldme-v11/timeline.js": "55ee2da317cae8e83b5dfa18728dbe086e991da946060374ebfcfdc377203775",
+    "src/worldme-v8/full.wav": "7acaf15afdb2724704fe28fd6482987c5325f760b4bafdf425669a09916727b7",
+    "output/worldme-v11-full.mp4": "6b19a1d8101f26069cf4eadaefcf6543f152849a61f34174431a004216320078",
+    "output/worldme-v11-studies.mp4": "eafc50c953feb7cc1fc989e2511082861af61223ad99f6d75d1488797cf5eeae"
+  }
+}

@@ -1,0 +1,3024 @@
+{
+  "fingerprint": "5be2af09d91146ba45ac4018e9bbce27411e0422c15f4e65841c48536a48b837",
+  "qa": [
+    {
+      "globalFrame": 240,
+      "film": "worldme-v13-opening",
+      "sourceFrame": 240,
+      "scale": 1,
+      "file": ".\\output\\v13-4k\\qa-1x-f240.png",
+      "width": 1920,
+      "height": 1080,
+      "surfaces": [
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 1920,
+          "height": 1080,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 1920,
+          "height": 1080,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 1920,
+          "height": 1080,
+          "type": "webgl2",
+          "drawingBufferWidth": 1920,
+          "drawingBufferHeight": 1080
+        },
+        {
+          "logicalWidth": 1024,
+          "logicalHeight": 512,
+          "width": 1024,
+          "height": 512,
+          "type": "2d"
+        }
+      ],
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 Laptop GPU (0x00002D58) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    {
+      "globalFrame": 720,
+      "film": "worldme-v13-opening",
+      "sourceFrame": 720,
+      "scale": 1,
+      "file": ".\\output\\v13-4k\\qa-1x-f720.png",
+      "width": 1920,
+      "height": 1080,
+      "surfaces": [
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 1920,
+          "height": 1080,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 1920,
+          "height": 1080,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 1920,
+          "height": 1080,
+          "type": "webgl2",
+          "drawingBufferWidth": 1920,
+          "drawingBufferHeight": 1080
+        },
+        {
+          "logicalWidth": 1024,
+          "logicalHeight": 512,
+          "width": 1024,
+          "height": 512,
+          "type": "2d"
+        }
+      ],
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 Laptop GPU (0x00002D58) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    {
+      "globalFrame": 1260,
+      "film": "worldme-v13-opening",
+      "sourceFrame": 1260,
+      "scale": 1,
+      "file": ".\\output\\v13-4k\\qa-1x-f1260.png",
+      "width": 1920,
+      "height": 1080,
+      "surfaces": [
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 1920,
+          "height": 1080,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 1920,
+          "height": 1080,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 1920,
+          "height": 1080,
+          "type": "webgl2",
+          "drawingBufferWidth": 1920,
+          "drawingBufferHeight": 1080
+        },
+        {
+          "logicalWidth": 1024,
+          "logicalHeight": 512,
+          "width": 1024,
+          "height": 512,
+          "type": "2d"
+        }
+      ],
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 Laptop GPU (0x00002D58) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    {
+      "globalFrame": 1800,
+      "film": "worldme-v13-opening",
+      "sourceFrame": 1800,
+      "scale": 1,
+      "file": ".\\output\\v13-4k\\qa-1x-f1800.png",
+      "width": 1920,
+      "height": 1080,
+      "surfaces": [
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 1920,
+          "height": 1080,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 1920,
+          "height": 1080,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 1920,
+          "height": 1080,
+          "type": "webgl2",
+          "drawingBufferWidth": 1920,
+          "drawingBufferHeight": 1080
+        },
+        {
+          "logicalWidth": 1024,
+          "logicalHeight": 512,
+          "width": 1024,
+          "height": 512,
+          "type": "2d"
+        }
+      ],
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 Laptop GPU (0x00002D58) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    {
+      "globalFrame": 2340,
+      "film": "worldme-v13-geometry",
+      "sourceFrame": 288,
+      "scale": 1,
+      "file": ".\\output\\v13-4k\\qa-1x-f2340.png",
+      "width": 1920,
+      "height": 1080,
+      "surfaces": [
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 1920,
+          "height": 1080,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 1920,
+          "height": 1080,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 1920,
+          "height": 1080,
+          "type": "webgl2",
+          "drawingBufferWidth": 1920,
+          "drawingBufferHeight": 1080
+        },
+        {
+          "logicalWidth": 1024,
+          "logicalHeight": 512,
+          "width": 1024,
+          "height": 512,
+          "type": "2d"
+        }
+      ],
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 Laptop GPU (0x00002D58) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    {
+      "globalFrame": 2820,
+      "film": "worldme-v13-geometry",
+      "sourceFrame": 768,
+      "scale": 1,
+      "file": ".\\output\\v13-4k\\qa-1x-f2820.png",
+      "width": 1920,
+      "height": 1080,
+      "surfaces": [
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 1920,
+          "height": 1080,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 1920,
+          "height": 1080,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 1920,
+          "height": 1080,
+          "type": "webgl2",
+          "drawingBufferWidth": 1920,
+          "drawingBufferHeight": 1080
+        },
+        {
+          "logicalWidth": 1024,
+          "logicalHeight": 512,
+          "width": 1024,
+          "height": 512,
+          "type": "2d"
+        }
+      ],
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 Laptop GPU (0x00002D58) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    {
+      "globalFrame": 3192,
+      "film": "worldme-v13-geometry",
+      "sourceFrame": 1140,
+      "scale": 1,
+      "file": ".\\output\\v13-4k\\qa-1x-f3192.png",
+      "width": 1920,
+      "height": 1080,
+      "surfaces": [
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 1920,
+          "height": 1080,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 1920,
+          "height": 1080,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 1920,
+          "height": 1080,
+          "type": "webgl2",
+          "drawingBufferWidth": 1920,
+          "drawingBufferHeight": 1080
+        },
+        {
+          "logicalWidth": 1024,
+          "logicalHeight": 512,
+          "width": 1024,
+          "height": 512,
+          "type": "2d"
+        }
+      ],
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 Laptop GPU (0x00002D58) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    {
+      "globalFrame": 3294,
+      "film": "worldme-v11-geometry",
+      "sourceFrame": 1242,
+      "scale": 1,
+      "file": ".\\output\\v13-4k\\qa-1x-f3294.png",
+      "width": 1920,
+      "height": 1080,
+      "surfaces": [
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 1920,
+          "height": 1080,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 1920,
+          "height": 1080,
+          "type": "webgl2",
+          "drawingBufferWidth": 1920,
+          "drawingBufferHeight": 1080
+        },
+        {
+          "logicalWidth": 1024,
+          "logicalHeight": 512,
+          "width": 1024,
+          "height": 512,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 1920,
+          "height": 1080,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 1920,
+          "height": 1080,
+          "type": "webgl2",
+          "drawingBufferWidth": 1920,
+          "drawingBufferHeight": 1080
+        },
+        {
+          "logicalWidth": 1024,
+          "logicalHeight": 512,
+          "width": 1024,
+          "height": 512,
+          "type": "2d"
+        }
+      ],
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 Laptop GPU (0x00002D58) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    {
+      "globalFrame": 3480,
+      "film": "worldme-v8",
+      "sourceFrame": 3480,
+      "scale": 1,
+      "file": ".\\output\\v13-4k\\qa-1x-f3480.png",
+      "width": 1920,
+      "height": 1080,
+      "surfaces": [
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 1920,
+          "height": 1080,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 1920,
+          "height": 1080,
+          "type": "webgl2",
+          "drawingBufferWidth": 1920,
+          "drawingBufferHeight": 1080
+        },
+        {
+          "logicalWidth": 1024,
+          "logicalHeight": 512,
+          "width": 1024,
+          "height": 512,
+          "type": "2d"
+        }
+      ],
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 Laptop GPU (0x00002D58) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    {
+      "globalFrame": 3960,
+      "film": "worldme-v11-sensation",
+      "sourceFrame": 102,
+      "scale": 1,
+      "file": ".\\output\\v13-4k\\qa-1x-f3960.png",
+      "width": 1920,
+      "height": 1080,
+      "surfaces": [
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 1920,
+          "height": 1080,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 1920,
+          "height": 1080,
+          "type": "webgl2",
+          "drawingBufferWidth": 1920,
+          "drawingBufferHeight": 1080
+        },
+        {
+          "logicalWidth": 1024,
+          "logicalHeight": 512,
+          "width": 1024,
+          "height": 512,
+          "type": "2d"
+        }
+      ],
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 Laptop GPU (0x00002D58) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    {
+      "globalFrame": 4680,
+      "film": "worldme-v8",
+      "sourceFrame": 4680,
+      "scale": 1,
+      "file": ".\\output\\v13-4k\\qa-1x-f4680.png",
+      "width": 1920,
+      "height": 1080,
+      "surfaces": [
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 1920,
+          "height": 1080,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 1920,
+          "height": 1080,
+          "type": "webgl2",
+          "drawingBufferWidth": 1920,
+          "drawingBufferHeight": 1080
+        },
+        {
+          "logicalWidth": 1024,
+          "logicalHeight": 512,
+          "width": 1024,
+          "height": 512,
+          "type": "2d"
+        }
+      ],
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 Laptop GPU (0x00002D58) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    {
+      "globalFrame": 4920,
+      "film": "worldme-v8",
+      "sourceFrame": 4920,
+      "scale": 1,
+      "file": ".\\output\\v13-4k\\qa-1x-f4920.png",
+      "width": 1920,
+      "height": 1080,
+      "surfaces": [
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 1920,
+          "height": 1080,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 1920,
+          "height": 1080,
+          "type": "webgl2",
+          "drawingBufferWidth": 1920,
+          "drawingBufferHeight": 1080
+        },
+        {
+          "logicalWidth": 1024,
+          "logicalHeight": 512,
+          "width": 1024,
+          "height": 512,
+          "type": "2d"
+        }
+      ],
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 Laptop GPU (0x00002D58) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    {
+      "globalFrame": 5760,
+      "film": "worldme-v11-roles",
+      "sourceFrame": 126,
+      "scale": 1,
+      "file": ".\\output\\v13-4k\\qa-1x-f5760.png",
+      "width": 1920,
+      "height": 1080,
+      "surfaces": [
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 1920,
+          "height": 1080,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 1920,
+          "height": 1080,
+          "type": "webgl2",
+          "drawingBufferWidth": 1920,
+          "drawingBufferHeight": 1080
+        },
+        {
+          "logicalWidth": 1024,
+          "logicalHeight": 512,
+          "width": 1024,
+          "height": 512,
+          "type": "2d"
+        }
+      ],
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 Laptop GPU (0x00002D58) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    {
+      "globalFrame": 6420,
+      "film": "worldme-v11-roles",
+      "sourceFrame": 786,
+      "scale": 1,
+      "file": ".\\output\\v13-4k\\qa-1x-f6420.png",
+      "width": 1920,
+      "height": 1080,
+      "surfaces": [
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 1920,
+          "height": 1080,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 1920,
+          "height": 1080,
+          "type": "webgl2",
+          "drawingBufferWidth": 1920,
+          "drawingBufferHeight": 1080
+        },
+        {
+          "logicalWidth": 1024,
+          "logicalHeight": 512,
+          "width": 1024,
+          "height": 512,
+          "type": "2d"
+        }
+      ],
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 Laptop GPU (0x00002D58) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    {
+      "globalFrame": 6660,
+      "film": "worldme-v8",
+      "sourceFrame": 6660,
+      "scale": 1,
+      "file": ".\\output\\v13-4k\\qa-1x-f6660.png",
+      "width": 1920,
+      "height": 1080,
+      "surfaces": [
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 1920,
+          "height": 1080,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 1920,
+          "height": 1080,
+          "type": "webgl2",
+          "drawingBufferWidth": 1920,
+          "drawingBufferHeight": 1080
+        },
+        {
+          "logicalWidth": 1024,
+          "logicalHeight": 512,
+          "width": 1024,
+          "height": 512,
+          "type": "2d"
+        }
+      ],
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 Laptop GPU (0x00002D58) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    {
+      "globalFrame": 7200,
+      "film": "worldme-v8",
+      "sourceFrame": 7200,
+      "scale": 1,
+      "file": ".\\output\\v13-4k\\qa-1x-f7200.png",
+      "width": 1920,
+      "height": 1080,
+      "surfaces": [
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 1920,
+          "height": 1080,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 1920,
+          "height": 1080,
+          "type": "webgl2",
+          "drawingBufferWidth": 1920,
+          "drawingBufferHeight": 1080
+        },
+        {
+          "logicalWidth": 1024,
+          "logicalHeight": 512,
+          "width": 1024,
+          "height": 512,
+          "type": "2d"
+        }
+      ],
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 Laptop GPU (0x00002D58) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    {
+      "globalFrame": 7500,
+      "film": "worldme-v10-collapse",
+      "sourceFrame": 87,
+      "scale": 1,
+      "file": ".\\output\\v13-4k\\qa-1x-f7500.png",
+      "width": 1920,
+      "height": 1080,
+      "surfaces": [
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 1920,
+          "height": 1080,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 1920,
+          "height": 1080,
+          "type": "webgl2",
+          "drawingBufferWidth": 1920,
+          "drawingBufferHeight": 1080
+        },
+        {
+          "logicalWidth": 1024,
+          "logicalHeight": 512,
+          "width": 1024,
+          "height": 512,
+          "type": "2d"
+        }
+      ],
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 Laptop GPU (0x00002D58) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    {
+      "globalFrame": 7710,
+      "film": "worldme-v13-training",
+      "sourceFrame": 72,
+      "scale": 1,
+      "file": ".\\output\\v13-4k\\qa-1x-f7710.png",
+      "width": 1920,
+      "height": 1080,
+      "surfaces": [
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 1920,
+          "height": 1080,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 1920,
+          "height": 1080,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 1920,
+          "height": 1080,
+          "type": "webgl2",
+          "drawingBufferWidth": 1920,
+          "drawingBufferHeight": 1080
+        },
+        {
+          "logicalWidth": 1024,
+          "logicalHeight": 512,
+          "width": 1024,
+          "height": 512,
+          "type": "2d"
+        }
+      ],
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 Laptop GPU (0x00002D58) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    {
+      "globalFrame": 8160,
+      "film": "worldme-v11-systems",
+      "sourceFrame": 300,
+      "scale": 1,
+      "file": ".\\output\\v13-4k\\qa-1x-f8160.png",
+      "width": 1920,
+      "height": 1080,
+      "surfaces": [
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 1920,
+          "height": 1080,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 1920,
+          "height": 1080,
+          "type": "webgl2",
+          "drawingBufferWidth": 1920,
+          "drawingBufferHeight": 1080
+        },
+        {
+          "logicalWidth": 1024,
+          "logicalHeight": 512,
+          "width": 1024,
+          "height": 512,
+          "type": "2d"
+        }
+      ],
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 Laptop GPU (0x00002D58) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    {
+      "globalFrame": 8640,
+      "film": "worldme-v11-systems",
+      "sourceFrame": 780,
+      "scale": 1,
+      "file": ".\\output\\v13-4k\\qa-1x-f8640.png",
+      "width": 1920,
+      "height": 1080,
+      "surfaces": [
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 1920,
+          "height": 1080,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 1920,
+          "height": 1080,
+          "type": "webgl2",
+          "drawingBufferWidth": 1920,
+          "drawingBufferHeight": 1080
+        },
+        {
+          "logicalWidth": 1024,
+          "logicalHeight": 512,
+          "width": 1024,
+          "height": 512,
+          "type": "2d"
+        }
+      ],
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 Laptop GPU (0x00002D58) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    {
+      "globalFrame": 9000,
+      "film": "worldme-v12-boundary",
+      "sourceFrame": 288,
+      "scale": 1,
+      "file": ".\\output\\v13-4k\\qa-1x-f9000.png",
+      "width": 1920,
+      "height": 1080,
+      "surfaces": [
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 1920,
+          "height": 1080,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 1920,
+          "height": 1080,
+          "type": "webgl2",
+          "drawingBufferWidth": 1920,
+          "drawingBufferHeight": 1080
+        },
+        {
+          "logicalWidth": 1024,
+          "logicalHeight": 512,
+          "width": 1024,
+          "height": 512,
+          "type": "2d"
+        }
+      ],
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 Laptop GPU (0x00002D58) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    {
+      "globalFrame": 9240,
+      "film": "worldme-v13-execution",
+      "sourceFrame": 66,
+      "scale": 1,
+      "file": ".\\output\\v13-4k\\qa-1x-f9240.png",
+      "width": 1920,
+      "height": 1080,
+      "surfaces": [
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 1920,
+          "height": 1080,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 1920,
+          "height": 1080,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 1920,
+          "height": 1080,
+          "type": "webgl2",
+          "drawingBufferWidth": 1920,
+          "drawingBufferHeight": 1080
+        },
+        {
+          "logicalWidth": 1024,
+          "logicalHeight": 512,
+          "width": 1024,
+          "height": 512,
+          "type": "2d"
+        }
+      ],
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 Laptop GPU (0x00002D58) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    {
+      "globalFrame": 9780,
+      "film": "worldme-v13-execution",
+      "sourceFrame": 606,
+      "scale": 1,
+      "file": ".\\output\\v13-4k\\qa-1x-f9780.png",
+      "width": 1920,
+      "height": 1080,
+      "surfaces": [
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 1920,
+          "height": 1080,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 1920,
+          "height": 1080,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 1920,
+          "height": 1080,
+          "type": "webgl2",
+          "drawingBufferWidth": 1920,
+          "drawingBufferHeight": 1080
+        },
+        {
+          "logicalWidth": 1024,
+          "logicalHeight": 512,
+          "width": 1024,
+          "height": 512,
+          "type": "2d"
+        }
+      ],
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 Laptop GPU (0x00002D58) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    {
+      "globalFrame": 10380,
+      "film": "worldme-v11-systems",
+      "sourceFrame": 2520,
+      "scale": 1,
+      "file": ".\\output\\v13-4k\\qa-1x-f10380.png",
+      "width": 1920,
+      "height": 1080,
+      "surfaces": [
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 1920,
+          "height": 1080,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 1920,
+          "height": 1080,
+          "type": "webgl2",
+          "drawingBufferWidth": 1920,
+          "drawingBufferHeight": 1080
+        },
+        {
+          "logicalWidth": 1024,
+          "logicalHeight": 512,
+          "width": 1024,
+          "height": 512,
+          "type": "2d"
+        }
+      ],
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 Laptop GPU (0x00002D58) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    {
+      "globalFrame": 10680,
+      "film": "worldme-v11-systems",
+      "sourceFrame": 2820,
+      "scale": 1,
+      "file": ".\\output\\v13-4k\\qa-1x-f10680.png",
+      "width": 1920,
+      "height": 1080,
+      "surfaces": [
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 1920,
+          "height": 1080,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 1920,
+          "height": 1080,
+          "type": "webgl2",
+          "drawingBufferWidth": 1920,
+          "drawingBufferHeight": 1080
+        },
+        {
+          "logicalWidth": 1024,
+          "logicalHeight": 512,
+          "width": 1024,
+          "height": 512,
+          "type": "2d"
+        }
+      ],
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 Laptop GPU (0x00002D58) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    {
+      "globalFrame": 10800,
+      "film": "worldme-v8",
+      "sourceFrame": 10800,
+      "scale": 1,
+      "file": ".\\output\\v13-4k\\qa-1x-f10800.png",
+      "width": 1920,
+      "height": 1080,
+      "surfaces": [
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 1920,
+          "height": 1080,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 1920,
+          "height": 1080,
+          "type": "webgl2",
+          "drawingBufferWidth": 1920,
+          "drawingBufferHeight": 1080
+        },
+        {
+          "logicalWidth": 1024,
+          "logicalHeight": 512,
+          "width": 1024,
+          "height": 512,
+          "type": "2d"
+        }
+      ],
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 Laptop GPU (0x00002D58) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    {
+      "globalFrame": 11040,
+      "film": "worldme-v11-learning",
+      "sourceFrame": 102,
+      "scale": 1,
+      "file": ".\\output\\v13-4k\\qa-1x-f11040.png",
+      "width": 1920,
+      "height": 1080,
+      "surfaces": [
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 1920,
+          "height": 1080,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 1920,
+          "height": 1080,
+          "type": "webgl2",
+          "drawingBufferWidth": 1920,
+          "drawingBufferHeight": 1080
+        },
+        {
+          "logicalWidth": 1024,
+          "logicalHeight": 512,
+          "width": 1024,
+          "height": 512,
+          "type": "2d"
+        }
+      ],
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 Laptop GPU (0x00002D58) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    {
+      "globalFrame": 11340,
+      "film": "worldme-v13-love",
+      "sourceFrame": 171,
+      "scale": 1,
+      "file": ".\\output\\v13-4k\\qa-1x-f11340.png",
+      "width": 1920,
+      "height": 1080,
+      "surfaces": [
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 1920,
+          "height": 1080,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 1920,
+          "height": 1080,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 1920,
+          "height": 1080,
+          "type": "webgl2",
+          "drawingBufferWidth": 1920,
+          "drawingBufferHeight": 1080
+        },
+        {
+          "logicalWidth": 1024,
+          "logicalHeight": 512,
+          "width": 1024,
+          "height": 512,
+          "type": "2d"
+        }
+      ],
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 Laptop GPU (0x00002D58) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    {
+      "globalFrame": 11760,
+      "film": "worldme-v13-love",
+      "sourceFrame": 591,
+      "scale": 1,
+      "file": ".\\output\\v13-4k\\qa-1x-f11760.png",
+      "width": 1920,
+      "height": 1080,
+      "surfaces": [
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 1920,
+          "height": 1080,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 1920,
+          "height": 1080,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 1920,
+          "height": 1080,
+          "type": "webgl2",
+          "drawingBufferWidth": 1920,
+          "drawingBufferHeight": 1080
+        },
+        {
+          "logicalWidth": 1024,
+          "logicalHeight": 512,
+          "width": 1024,
+          "height": 512,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 1920,
+          "height": 1080,
+          "type": "webgl2",
+          "drawingBufferWidth": 1920,
+          "drawingBufferHeight": 1080
+        }
+      ],
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 Laptop GPU (0x00002D58) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    {
+      "globalFrame": 12060,
+      "film": "worldme-v13-love",
+      "sourceFrame": 891,
+      "scale": 1,
+      "file": ".\\output\\v13-4k\\qa-1x-f12060.png",
+      "width": 1920,
+      "height": 1080,
+      "surfaces": [
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 1920,
+          "height": 1080,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 1920,
+          "height": 1080,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 1920,
+          "height": 1080,
+          "type": "webgl2",
+          "drawingBufferWidth": 1920,
+          "drawingBufferHeight": 1080
+        },
+        {
+          "logicalWidth": 1024,
+          "logicalHeight": 512,
+          "width": 1024,
+          "height": 512,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 1920,
+          "height": 1080,
+          "type": "webgl2",
+          "drawingBufferWidth": 1920,
+          "drawingBufferHeight": 1080
+        }
+      ],
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 Laptop GPU (0x00002D58) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    {
+      "globalFrame": 12240,
+      "film": "worldme-v13-love",
+      "sourceFrame": 1071,
+      "scale": 1,
+      "file": ".\\output\\v13-4k\\qa-1x-f12240.png",
+      "width": 1920,
+      "height": 1080,
+      "surfaces": [
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 1920,
+          "height": 1080,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 1920,
+          "height": 1080,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 1920,
+          "height": 1080,
+          "type": "webgl2",
+          "drawingBufferWidth": 1920,
+          "drawingBufferHeight": 1080
+        },
+        {
+          "logicalWidth": 1024,
+          "logicalHeight": 512,
+          "width": 1024,
+          "height": 512,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 1920,
+          "height": 1080,
+          "type": "webgl2",
+          "drawingBufferWidth": 1920,
+          "drawingBufferHeight": 1080
+        }
+      ],
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 Laptop GPU (0x00002D58) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    {
+      "globalFrame": 12420,
+      "film": "worldme-v13-love",
+      "sourceFrame": 1251,
+      "scale": 1,
+      "file": ".\\output\\v13-4k\\qa-1x-f12420.png",
+      "width": 1920,
+      "height": 1080,
+      "surfaces": [
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 1920,
+          "height": 1080,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 1920,
+          "height": 1080,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 1920,
+          "height": 1080,
+          "type": "webgl2",
+          "drawingBufferWidth": 1920,
+          "drawingBufferHeight": 1080
+        },
+        {
+          "logicalWidth": 1024,
+          "logicalHeight": 512,
+          "width": 1024,
+          "height": 512,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 1920,
+          "height": 1080,
+          "type": "webgl2",
+          "drawingBufferWidth": 1920,
+          "drawingBufferHeight": 1080
+        }
+      ],
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 Laptop GPU (0x00002D58) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    {
+      "globalFrame": 12666,
+      "film": "worldme-v13-love",
+      "sourceFrame": 1497,
+      "scale": 1,
+      "file": ".\\output\\v13-4k\\qa-1x-f12666.png",
+      "width": 1920,
+      "height": 1080,
+      "surfaces": [
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 1920,
+          "height": 1080,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 1920,
+          "height": 1080,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 1920,
+          "height": 1080,
+          "type": "webgl2",
+          "drawingBufferWidth": 1920,
+          "drawingBufferHeight": 1080
+        },
+        {
+          "logicalWidth": 1024,
+          "logicalHeight": 512,
+          "width": 1024,
+          "height": 512,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 1920,
+          "height": 1080,
+          "type": "webgl2",
+          "drawingBufferWidth": 1920,
+          "drawingBufferHeight": 1080
+        }
+      ],
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 Laptop GPU (0x00002D58) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    {
+      "globalFrame": 12684,
+      "film": "worldme-v13-love",
+      "sourceFrame": 1515,
+      "scale": 1,
+      "file": ".\\output\\v13-4k\\qa-1x-f12684.png",
+      "width": 1920,
+      "height": 1080,
+      "surfaces": [
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 1920,
+          "height": 1080,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 1920,
+          "height": 1080,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 1920,
+          "height": 1080,
+          "type": "webgl2",
+          "drawingBufferWidth": 1920,
+          "drawingBufferHeight": 1080
+        },
+        {
+          "logicalWidth": 1024,
+          "logicalHeight": 512,
+          "width": 1024,
+          "height": 512,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 1920,
+          "height": 1080,
+          "type": "webgl2",
+          "drawingBufferWidth": 1920,
+          "drawingBufferHeight": 1080
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 1920,
+          "height": 1080,
+          "type": "2d"
+        }
+      ],
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 Laptop GPU (0x00002D58) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    {
+      "globalFrame": 12780,
+      "film": "worldme-v13-love",
+      "sourceFrame": 1611,
+      "scale": 1,
+      "file": ".\\output\\v13-4k\\qa-1x-f12780.png",
+      "width": 1920,
+      "height": 1080,
+      "surfaces": [
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 1920,
+          "height": 1080,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 1920,
+          "height": 1080,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 1920,
+          "height": 1080,
+          "type": "webgl2",
+          "drawingBufferWidth": 1920,
+          "drawingBufferHeight": 1080
+        },
+        {
+          "logicalWidth": 1024,
+          "logicalHeight": 512,
+          "width": 1024,
+          "height": 512,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 1920,
+          "height": 1080,
+          "type": "webgl2",
+          "drawingBufferWidth": 1920,
+          "drawingBufferHeight": 1080
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 1920,
+          "height": 1080,
+          "type": "2d"
+        }
+      ],
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 Laptop GPU (0x00002D58) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    {
+      "globalFrame": 13013,
+      "film": "worldme-v13-love",
+      "sourceFrame": 1844,
+      "scale": 1,
+      "file": ".\\output\\v13-4k\\qa-1x-f13013.png",
+      "width": 1920,
+      "height": 1080,
+      "surfaces": [
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 1920,
+          "height": 1080,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 1920,
+          "height": 1080,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 1920,
+          "height": 1080,
+          "type": "webgl2",
+          "drawingBufferWidth": 1920,
+          "drawingBufferHeight": 1080
+        },
+        {
+          "logicalWidth": 1024,
+          "logicalHeight": 512,
+          "width": 1024,
+          "height": 512,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 1920,
+          "height": 1080,
+          "type": "webgl2",
+          "drawingBufferWidth": 1920,
+          "drawingBufferHeight": 1080
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 1920,
+          "height": 1080,
+          "type": "2d"
+        }
+      ],
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 Laptop GPU (0x00002D58) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    {
+      "globalFrame": 240,
+      "film": "worldme-v13-opening",
+      "sourceFrame": 240,
+      "scale": 2,
+      "file": ".\\output\\v13-4k\\qa-2x-f240.png",
+      "width": 3840,
+      "height": 2160,
+      "surfaces": [
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "webgl2",
+          "drawingBufferWidth": 3840,
+          "drawingBufferHeight": 2160
+        },
+        {
+          "logicalWidth": 1024,
+          "logicalHeight": 512,
+          "width": 2048,
+          "height": 1024,
+          "type": "2d"
+        }
+      ],
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 Laptop GPU (0x00002D58) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    {
+      "globalFrame": 720,
+      "film": "worldme-v13-opening",
+      "sourceFrame": 720,
+      "scale": 2,
+      "file": ".\\output\\v13-4k\\qa-2x-f720.png",
+      "width": 3840,
+      "height": 2160,
+      "surfaces": [
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "webgl2",
+          "drawingBufferWidth": 3840,
+          "drawingBufferHeight": 2160
+        },
+        {
+          "logicalWidth": 1024,
+          "logicalHeight": 512,
+          "width": 2048,
+          "height": 1024,
+          "type": "2d"
+        }
+      ],
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 Laptop GPU (0x00002D58) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    {
+      "globalFrame": 1260,
+      "film": "worldme-v13-opening",
+      "sourceFrame": 1260,
+      "scale": 2,
+      "file": ".\\output\\v13-4k\\qa-2x-f1260.png",
+      "width": 3840,
+      "height": 2160,
+      "surfaces": [
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "webgl2",
+          "drawingBufferWidth": 3840,
+          "drawingBufferHeight": 2160
+        },
+        {
+          "logicalWidth": 1024,
+          "logicalHeight": 512,
+          "width": 2048,
+          "height": 1024,
+          "type": "2d"
+        }
+      ],
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 Laptop GPU (0x00002D58) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    {
+      "globalFrame": 1800,
+      "film": "worldme-v13-opening",
+      "sourceFrame": 1800,
+      "scale": 2,
+      "file": ".\\output\\v13-4k\\qa-2x-f1800.png",
+      "width": 3840,
+      "height": 2160,
+      "surfaces": [
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "webgl2",
+          "drawingBufferWidth": 3840,
+          "drawingBufferHeight": 2160
+        },
+        {
+          "logicalWidth": 1024,
+          "logicalHeight": 512,
+          "width": 2048,
+          "height": 1024,
+          "type": "2d"
+        }
+      ],
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 Laptop GPU (0x00002D58) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    {
+      "globalFrame": 2340,
+      "film": "worldme-v13-geometry",
+      "sourceFrame": 288,
+      "scale": 2,
+      "file": ".\\output\\v13-4k\\qa-2x-f2340.png",
+      "width": 3840,
+      "height": 2160,
+      "surfaces": [
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "webgl2",
+          "drawingBufferWidth": 3840,
+          "drawingBufferHeight": 2160
+        },
+        {
+          "logicalWidth": 1024,
+          "logicalHeight": 512,
+          "width": 2048,
+          "height": 1024,
+          "type": "2d"
+        }
+      ],
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 Laptop GPU (0x00002D58) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    {
+      "globalFrame": 2820,
+      "film": "worldme-v13-geometry",
+      "sourceFrame": 768,
+      "scale": 2,
+      "file": ".\\output\\v13-4k\\qa-2x-f2820.png",
+      "width": 3840,
+      "height": 2160,
+      "surfaces": [
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "webgl2",
+          "drawingBufferWidth": 3840,
+          "drawingBufferHeight": 2160
+        },
+        {
+          "logicalWidth": 1024,
+          "logicalHeight": 512,
+          "width": 2048,
+          "height": 1024,
+          "type": "2d"
+        }
+      ],
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 Laptop GPU (0x00002D58) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    {
+      "globalFrame": 3192,
+      "film": "worldme-v13-geometry",
+      "sourceFrame": 1140,
+      "scale": 2,
+      "file": ".\\output\\v13-4k\\qa-2x-f3192.png",
+      "width": 3840,
+      "height": 2160,
+      "surfaces": [
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "webgl2",
+          "drawingBufferWidth": 3840,
+          "drawingBufferHeight": 2160
+        },
+        {
+          "logicalWidth": 1024,
+          "logicalHeight": 512,
+          "width": 2048,
+          "height": 1024,
+          "type": "2d"
+        }
+      ],
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 Laptop GPU (0x00002D58) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    {
+      "globalFrame": 3294,
+      "film": "worldme-v11-geometry",
+      "sourceFrame": 1242,
+      "scale": 2,
+      "file": ".\\output\\v13-4k\\qa-2x-f3294.png",
+      "width": 3840,
+      "height": 2160,
+      "surfaces": [
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "webgl2",
+          "drawingBufferWidth": 3840,
+          "drawingBufferHeight": 2160
+        },
+        {
+          "logicalWidth": 1024,
+          "logicalHeight": 512,
+          "width": 2048,
+          "height": 1024,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "webgl2",
+          "drawingBufferWidth": 3840,
+          "drawingBufferHeight": 2160
+        },
+        {
+          "logicalWidth": 1024,
+          "logicalHeight": 512,
+          "width": 2048,
+          "height": 1024,
+          "type": "2d"
+        }
+      ],
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 Laptop GPU (0x00002D58) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    {
+      "globalFrame": 3480,
+      "film": "worldme-v8",
+      "sourceFrame": 3480,
+      "scale": 2,
+      "file": ".\\output\\v13-4k\\qa-2x-f3480.png",
+      "width": 3840,
+      "height": 2160,
+      "surfaces": [
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "webgl2",
+          "drawingBufferWidth": 3840,
+          "drawingBufferHeight": 2160
+        },
+        {
+          "logicalWidth": 1024,
+          "logicalHeight": 512,
+          "width": 2048,
+          "height": 1024,
+          "type": "2d"
+        }
+      ],
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 Laptop GPU (0x00002D58) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    {
+      "globalFrame": 3960,
+      "film": "worldme-v11-sensation",
+      "sourceFrame": 102,
+      "scale": 2,
+      "file": ".\\output\\v13-4k\\qa-2x-f3960.png",
+      "width": 3840,
+      "height": 2160,
+      "surfaces": [
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "webgl2",
+          "drawingBufferWidth": 3840,
+          "drawingBufferHeight": 2160
+        },
+        {
+          "logicalWidth": 1024,
+          "logicalHeight": 512,
+          "width": 2048,
+          "height": 1024,
+          "type": "2d"
+        }
+      ],
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 Laptop GPU (0x00002D58) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    {
+      "globalFrame": 4680,
+      "film": "worldme-v8",
+      "sourceFrame": 4680,
+      "scale": 2,
+      "file": ".\\output\\v13-4k\\qa-2x-f4680.png",
+      "width": 3840,
+      "height": 2160,
+      "surfaces": [
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "webgl2",
+          "drawingBufferWidth": 3840,
+          "drawingBufferHeight": 2160
+        },
+        {
+          "logicalWidth": 1024,
+          "logicalHeight": 512,
+          "width": 2048,
+          "height": 1024,
+          "type": "2d"
+        }
+      ],
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 Laptop GPU (0x00002D58) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    {
+      "globalFrame": 4920,
+      "film": "worldme-v8",
+      "sourceFrame": 4920,
+      "scale": 2,
+      "file": ".\\output\\v13-4k\\qa-2x-f4920.png",
+      "width": 3840,
+      "height": 2160,
+      "surfaces": [
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "webgl2",
+          "drawingBufferWidth": 3840,
+          "drawingBufferHeight": 2160
+        },
+        {
+          "logicalWidth": 1024,
+          "logicalHeight": 512,
+          "width": 2048,
+          "height": 1024,
+          "type": "2d"
+        }
+      ],
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 Laptop GPU (0x00002D58) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    {
+      "globalFrame": 5760,
+      "film": "worldme-v11-roles",
+      "sourceFrame": 126,
+      "scale": 2,
+      "file": ".\\output\\v13-4k\\qa-2x-f5760.png",
+      "width": 3840,
+      "height": 2160,
+      "surfaces": [
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "webgl2",
+          "drawingBufferWidth": 3840,
+          "drawingBufferHeight": 2160
+        },
+        {
+          "logicalWidth": 1024,
+          "logicalHeight": 512,
+          "width": 2048,
+          "height": 1024,
+          "type": "2d"
+        }
+      ],
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 Laptop GPU (0x00002D58) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    {
+      "globalFrame": 6420,
+      "film": "worldme-v11-roles",
+      "sourceFrame": 786,
+      "scale": 2,
+      "file": ".\\output\\v13-4k\\qa-2x-f6420.png",
+      "width": 3840,
+      "height": 2160,
+      "surfaces": [
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "webgl2",
+          "drawingBufferWidth": 3840,
+          "drawingBufferHeight": 2160
+        },
+        {
+          "logicalWidth": 1024,
+          "logicalHeight": 512,
+          "width": 2048,
+          "height": 1024,
+          "type": "2d"
+        }
+      ],
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 Laptop GPU (0x00002D58) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    {
+      "globalFrame": 6660,
+      "film": "worldme-v8",
+      "sourceFrame": 6660,
+      "scale": 2,
+      "file": ".\\output\\v13-4k\\qa-2x-f6660.png",
+      "width": 3840,
+      "height": 2160,
+      "surfaces": [
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "webgl2",
+          "drawingBufferWidth": 3840,
+          "drawingBufferHeight": 2160
+        },
+        {
+          "logicalWidth": 1024,
+          "logicalHeight": 512,
+          "width": 2048,
+          "height": 1024,
+          "type": "2d"
+        }
+      ],
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 Laptop GPU (0x00002D58) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    {
+      "globalFrame": 7200,
+      "film": "worldme-v8",
+      "sourceFrame": 7200,
+      "scale": 2,
+      "file": ".\\output\\v13-4k\\qa-2x-f7200.png",
+      "width": 3840,
+      "height": 2160,
+      "surfaces": [
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "webgl2",
+          "drawingBufferWidth": 3840,
+          "drawingBufferHeight": 2160
+        },
+        {
+          "logicalWidth": 1024,
+          "logicalHeight": 512,
+          "width": 2048,
+          "height": 1024,
+          "type": "2d"
+        }
+      ],
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 Laptop GPU (0x00002D58) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    {
+      "globalFrame": 7500,
+      "film": "worldme-v10-collapse",
+      "sourceFrame": 87,
+      "scale": 2,
+      "file": ".\\output\\v13-4k\\qa-2x-f7500.png",
+      "width": 3840,
+      "height": 2160,
+      "surfaces": [
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "webgl2",
+          "drawingBufferWidth": 3840,
+          "drawingBufferHeight": 2160
+        },
+        {
+          "logicalWidth": 1024,
+          "logicalHeight": 512,
+          "width": 2048,
+          "height": 1024,
+          "type": "2d"
+        }
+      ],
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 Laptop GPU (0x00002D58) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    {
+      "globalFrame": 7710,
+      "film": "worldme-v13-training",
+      "sourceFrame": 72,
+      "scale": 2,
+      "file": ".\\output\\v13-4k\\qa-2x-f7710.png",
+      "width": 3840,
+      "height": 2160,
+      "surfaces": [
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "webgl2",
+          "drawingBufferWidth": 3840,
+          "drawingBufferHeight": 2160
+        },
+        {
+          "logicalWidth": 1024,
+          "logicalHeight": 512,
+          "width": 2048,
+          "height": 1024,
+          "type": "2d"
+        }
+      ],
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 Laptop GPU (0x00002D58) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    {
+      "globalFrame": 8160,
+      "film": "worldme-v11-systems",
+      "sourceFrame": 300,
+      "scale": 2,
+      "file": ".\\output\\v13-4k\\qa-2x-f8160.png",
+      "width": 3840,
+      "height": 2160,
+      "surfaces": [
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "webgl2",
+          "drawingBufferWidth": 3840,
+          "drawingBufferHeight": 2160
+        },
+        {
+          "logicalWidth": 1024,
+          "logicalHeight": 512,
+          "width": 2048,
+          "height": 1024,
+          "type": "2d"
+        }
+      ],
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 Laptop GPU (0x00002D58) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    {
+      "globalFrame": 8640,
+      "film": "worldme-v11-systems",
+      "sourceFrame": 780,
+      "scale": 2,
+      "file": ".\\output\\v13-4k\\qa-2x-f8640.png",
+      "width": 3840,
+      "height": 2160,
+      "surfaces": [
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "webgl2",
+          "drawingBufferWidth": 3840,
+          "drawingBufferHeight": 2160
+        },
+        {
+          "logicalWidth": 1024,
+          "logicalHeight": 512,
+          "width": 2048,
+          "height": 1024,
+          "type": "2d"
+        }
+      ],
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 Laptop GPU (0x00002D58) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    {
+      "globalFrame": 9000,
+      "film": "worldme-v12-boundary",
+      "sourceFrame": 288,
+      "scale": 2,
+      "file": ".\\output\\v13-4k\\qa-2x-f9000.png",
+      "width": 3840,
+      "height": 2160,
+      "surfaces": [
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "webgl2",
+          "drawingBufferWidth": 3840,
+          "drawingBufferHeight": 2160
+        },
+        {
+          "logicalWidth": 1024,
+          "logicalHeight": 512,
+          "width": 2048,
+          "height": 1024,
+          "type": "2d"
+        }
+      ],
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 Laptop GPU (0x00002D58) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    {
+      "globalFrame": 9240,
+      "film": "worldme-v13-execution",
+      "sourceFrame": 66,
+      "scale": 2,
+      "file": ".\\output\\v13-4k\\qa-2x-f9240.png",
+      "width": 3840,
+      "height": 2160,
+      "surfaces": [
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "webgl2",
+          "drawingBufferWidth": 3840,
+          "drawingBufferHeight": 2160
+        },
+        {
+          "logicalWidth": 1024,
+          "logicalHeight": 512,
+          "width": 2048,
+          "height": 1024,
+          "type": "2d"
+        }
+      ],
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 Laptop GPU (0x00002D58) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    {
+      "globalFrame": 9780,
+      "film": "worldme-v13-execution",
+      "sourceFrame": 606,
+      "scale": 2,
+      "file": ".\\output\\v13-4k\\qa-2x-f9780.png",
+      "width": 3840,
+      "height": 2160,
+      "surfaces": [
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "webgl2",
+          "drawingBufferWidth": 3840,
+          "drawingBufferHeight": 2160
+        },
+        {
+          "logicalWidth": 1024,
+          "logicalHeight": 512,
+          "width": 2048,
+          "height": 1024,
+          "type": "2d"
+        }
+      ],
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 Laptop GPU (0x00002D58) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    {
+      "globalFrame": 10380,
+      "film": "worldme-v11-systems",
+      "sourceFrame": 2520,
+      "scale": 2,
+      "file": ".\\output\\v13-4k\\qa-2x-f10380.png",
+      "width": 3840,
+      "height": 2160,
+      "surfaces": [
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "webgl2",
+          "drawingBufferWidth": 3840,
+          "drawingBufferHeight": 2160
+        },
+        {
+          "logicalWidth": 1024,
+          "logicalHeight": 512,
+          "width": 2048,
+          "height": 1024,
+          "type": "2d"
+        }
+      ],
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 Laptop GPU (0x00002D58) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    {
+      "globalFrame": 10680,
+      "film": "worldme-v11-systems",
+      "sourceFrame": 2820,
+      "scale": 2,
+      "file": ".\\output\\v13-4k\\qa-2x-f10680.png",
+      "width": 3840,
+      "height": 2160,
+      "surfaces": [
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "webgl2",
+          "drawingBufferWidth": 3840,
+          "drawingBufferHeight": 2160
+        },
+        {
+          "logicalWidth": 1024,
+          "logicalHeight": 512,
+          "width": 2048,
+          "height": 1024,
+          "type": "2d"
+        }
+      ],
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 Laptop GPU (0x00002D58) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    {
+      "globalFrame": 10800,
+      "film": "worldme-v8",
+      "sourceFrame": 10800,
+      "scale": 2,
+      "file": ".\\output\\v13-4k\\qa-2x-f10800.png",
+      "width": 3840,
+      "height": 2160,
+      "surfaces": [
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "webgl2",
+          "drawingBufferWidth": 3840,
+          "drawingBufferHeight": 2160
+        },
+        {
+          "logicalWidth": 1024,
+          "logicalHeight": 512,
+          "width": 2048,
+          "height": 1024,
+          "type": "2d"
+        }
+      ],
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 Laptop GPU (0x00002D58) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    {
+      "globalFrame": 11040,
+      "film": "worldme-v11-learning",
+      "sourceFrame": 102,
+      "scale": 2,
+      "file": ".\\output\\v13-4k\\qa-2x-f11040.png",
+      "width": 3840,
+      "height": 2160,
+      "surfaces": [
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "webgl2",
+          "drawingBufferWidth": 3840,
+          "drawingBufferHeight": 2160
+        },
+        {
+          "logicalWidth": 1024,
+          "logicalHeight": 512,
+          "width": 2048,
+          "height": 1024,
+          "type": "2d"
+        }
+      ],
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 Laptop GPU (0x00002D58) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    {
+      "globalFrame": 11340,
+      "film": "worldme-v13-love",
+      "sourceFrame": 171,
+      "scale": 2,
+      "file": ".\\output\\v13-4k\\qa-2x-f11340.png",
+      "width": 3840,
+      "height": 2160,
+      "surfaces": [
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "webgl2",
+          "drawingBufferWidth": 3840,
+          "drawingBufferHeight": 2160
+        },
+        {
+          "logicalWidth": 1024,
+          "logicalHeight": 512,
+          "width": 2048,
+          "height": 1024,
+          "type": "2d"
+        }
+      ],
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 Laptop GPU (0x00002D58) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    {
+      "globalFrame": 11760,
+      "film": "worldme-v13-love",
+      "sourceFrame": 591,
+      "scale": 2,
+      "file": ".\\output\\v13-4k\\qa-2x-f11760.png",
+      "width": 3840,
+      "height": 2160,
+      "surfaces": [
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "webgl2",
+          "drawingBufferWidth": 3840,
+          "drawingBufferHeight": 2160
+        },
+        {
+          "logicalWidth": 1024,
+          "logicalHeight": 512,
+          "width": 2048,
+          "height": 1024,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "webgl2",
+          "drawingBufferWidth": 3840,
+          "drawingBufferHeight": 2160
+        }
+      ],
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 Laptop GPU (0x00002D58) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    {
+      "globalFrame": 12060,
+      "film": "worldme-v13-love",
+      "sourceFrame": 891,
+      "scale": 2,
+      "file": ".\\output\\v13-4k\\qa-2x-f12060.png",
+      "width": 3840,
+      "height": 2160,
+      "surfaces": [
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "webgl2",
+          "drawingBufferWidth": 3840,
+          "drawingBufferHeight": 2160
+        },
+        {
+          "logicalWidth": 1024,
+          "logicalHeight": 512,
+          "width": 2048,
+          "height": 1024,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "webgl2",
+          "drawingBufferWidth": 3840,
+          "drawingBufferHeight": 2160
+        }
+      ],
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 Laptop GPU (0x00002D58) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    {
+      "globalFrame": 12240,
+      "film": "worldme-v13-love",
+      "sourceFrame": 1071,
+      "scale": 2,
+      "file": ".\\output\\v13-4k\\qa-2x-f12240.png",
+      "width": 3840,
+      "height": 2160,
+      "surfaces": [
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "webgl2",
+          "drawingBufferWidth": 3840,
+          "drawingBufferHeight": 2160
+        },
+        {
+          "logicalWidth": 1024,
+          "logicalHeight": 512,
+          "width": 2048,
+          "height": 1024,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "webgl2",
+          "drawingBufferWidth": 3840,
+          "drawingBufferHeight": 2160
+        }
+      ],
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 Laptop GPU (0x00002D58) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    {
+      "globalFrame": 12420,
+      "film": "worldme-v13-love",
+      "sourceFrame": 1251,
+      "scale": 2,
+      "file": ".\\output\\v13-4k\\qa-2x-f12420.png",
+      "width": 3840,
+      "height": 2160,
+      "surfaces": [
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "webgl2",
+          "drawingBufferWidth": 3840,
+          "drawingBufferHeight": 2160
+        },
+        {
+          "logicalWidth": 1024,
+          "logicalHeight": 512,
+          "width": 2048,
+          "height": 1024,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "webgl2",
+          "drawingBufferWidth": 3840,
+          "drawingBufferHeight": 2160
+        }
+      ],
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 Laptop GPU (0x00002D58) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    {
+      "globalFrame": 12666,
+      "film": "worldme-v13-love",
+      "sourceFrame": 1497,
+      "scale": 2,
+      "file": ".\\output\\v13-4k\\qa-2x-f12666.png",
+      "width": 3840,
+      "height": 2160,
+      "surfaces": [
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "webgl2",
+          "drawingBufferWidth": 3840,
+          "drawingBufferHeight": 2160
+        },
+        {
+          "logicalWidth": 1024,
+          "logicalHeight": 512,
+          "width": 2048,
+          "height": 1024,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "webgl2",
+          "drawingBufferWidth": 3840,
+          "drawingBufferHeight": 2160
+        }
+      ],
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 Laptop GPU (0x00002D58) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    {
+      "globalFrame": 12684,
+      "film": "worldme-v13-love",
+      "sourceFrame": 1515,
+      "scale": 2,
+      "file": ".\\output\\v13-4k\\qa-2x-f12684.png",
+      "width": 3840,
+      "height": 2160,
+      "surfaces": [
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "webgl2",
+          "drawingBufferWidth": 3840,
+          "drawingBufferHeight": 2160
+        },
+        {
+          "logicalWidth": 1024,
+          "logicalHeight": 512,
+          "width": 2048,
+          "height": 1024,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "webgl2",
+          "drawingBufferWidth": 3840,
+          "drawingBufferHeight": 2160
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "2d"
+        }
+      ],
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 Laptop GPU (0x00002D58) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    {
+      "globalFrame": 12780,
+      "film": "worldme-v13-love",
+      "sourceFrame": 1611,
+      "scale": 2,
+      "file": ".\\output\\v13-4k\\qa-2x-f12780.png",
+      "width": 3840,
+      "height": 2160,
+      "surfaces": [
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "webgl2",
+          "drawingBufferWidth": 3840,
+          "drawingBufferHeight": 2160
+        },
+        {
+          "logicalWidth": 1024,
+          "logicalHeight": 512,
+          "width": 2048,
+          "height": 1024,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "webgl2",
+          "drawingBufferWidth": 3840,
+          "drawingBufferHeight": 2160
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "2d"
+        }
+      ],
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 Laptop GPU (0x00002D58) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    {
+      "globalFrame": 13013,
+      "film": "worldme-v13-love",
+      "sourceFrame": 1844,
+      "scale": 2,
+      "file": ".\\output\\v13-4k\\qa-2x-f13013.png",
+      "width": 3840,
+      "height": 2160,
+      "surfaces": [
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "webgl2",
+          "drawingBufferWidth": 3840,
+          "drawingBufferHeight": 2160
+        },
+        {
+          "logicalWidth": 1024,
+          "logicalHeight": 512,
+          "width": 2048,
+          "height": 1024,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "webgl2",
+          "drawingBufferWidth": 3840,
+          "drawingBufferHeight": 2160
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "2d"
+        }
+      ],
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 Laptop GPU (0x00002D58) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    }
+  ],
+  "errors": []
+}

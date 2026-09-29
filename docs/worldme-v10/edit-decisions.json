@@ -1,0 +1,101 @@
+{
+  "fps": 60,
+  "cuts": [
+    {
+      "index": 0,
+      "start": 0,
+      "end": 34.2,
+      "source": "base",
+      "sourceStart": 0,
+      "frames": 2052
+    },
+    {
+      "index": 1,
+      "start": 34.2,
+      "end": 49.2,
+      "source": "geometry",
+      "sourceStart": 0,
+      "frames": 900
+    },
+    {
+      "index": 2,
+      "start": 49.2,
+      "end": 64.3,
+      "source": "base",
+      "sourceStart": 49.2,
+      "frames": 906
+    },
+    {
+      "index": 3,
+      "start": 64.3,
+      "end": 71.7,
+      "source": "sensation",
+      "sourceStart": 0,
+      "frames": 444
+    },
+    {
+      "index": 4,
+      "start": 71.7,
+      "end": 123.55,
+      "source": "base",
+      "sourceStart": 71.7,
+      "frames": 3111
+    },
+    {
+      "index": 5,
+      "start": 123.55,
+      "end": 152.9,
+      "source": "collapse",
+      "sourceStart": 0,
+      "frames": 1761
+    },
+    {
+      "index": 6,
+      "start": 152.9,
+      "end": 167,
+      "source": "execution",
+      "sourceStart": 0,
+      "frames": 846
+    },
+    {
+      "index": 7,
+      "start": 167,
+      "end": 182.3,
+      "source": "base",
+      "sourceStart": 167,
+      "frames": 918
+    },
+    {
+      "index": 8,
+      "start": 182.3,
+      "end": 186.15,
+      "source": "learning",
+      "sourceStart": 0,
+      "frames": 231
+    },
+    {
+      "index": 9,
+      "start": 186.15,
+      "end": 198.2,
+      "source": "love",
+      "sourceStart": 3.85,
+      "frames": 723
+    },
+    {
+      "index": 10,
+      "start": 198.2,
+      "end": 216.9,
+      "source": "base",
+      "sourceStart": 198.2,
+      "frames": 1122
+    }
+  ],
+  "totalFrames": 13014,
+  "newFrames": 2436,
+  "hashes": {
+    "src/worldme-v10/anim.js": "e7b8524cb198e938ce30e09f525a399a3d8255bdb9873167735c0e72acd1f249",
+    "src/worldme-v10/learning.json": "169208aa326f14e80248b9e2ebaadc8627586715a5d8fb0cb402e9b929e17fd3",
+    "src/worldme-v10/gradient.json": "ef5d4465ecad1206dc2b2e88aa6633967c94f7f413f7c2653af021fdb1003042",
+    "src/worldme-v8/full.wav": "7acaf15afdb2724704fe28fd6482987c5325f760b4bafdf425669a09916727b7"
+  }
+}

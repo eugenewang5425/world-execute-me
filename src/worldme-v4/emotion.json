@@ -1,0 +1,448 @@
+{
+  "id": "emotion",
+  "start": 108.55,
+  "duration": 15.0,
+  "lines": [
+    {
+      "id": 0,
+      "text": "If I can",
+      "firstWord": 0,
+      "lastWord": 3,
+      "start": 0.13,
+      "end": 1.03
+    },
+    {
+      "id": 1,
+      "text": "If I can feel your vibrations",
+      "firstWord": 3,
+      "lastWord": 9,
+      "start": 1.03,
+      "end": 3.79
+    },
+    {
+      "id": 2,
+      "text": "Then I can",
+      "firstWord": 9,
+      "lastWord": 12,
+      "start": 3.79,
+      "end": 4.75
+    },
+    {
+      "id": 3,
+      "text": "Then I can finally be completion",
+      "firstWord": 12,
+      "lastWord": 18,
+      "start": 4.75,
+      "end": 7.51
+    },
+    {
+      "id": 4,
+      "text": "Though you have left",
+      "firstWord": 18,
+      "lastWord": 22,
+      "start": 7.51,
+      "end": 8.71
+    },
+    {
+      "id": 5,
+      "text": "You have left",
+      "firstWord": 22,
+      "lastWord": 25,
+      "start": 8.71,
+      "end": 9.67
+    },
+    {
+      "id": 6,
+      "text": "You have left",
+      "firstWord": 25,
+      "lastWord": 28,
+      "start": 9.67,
+      "end": 10.57
+    },
+    {
+      "id": 7,
+      "text": "You have left",
+      "firstWord": 28,
+      "lastWord": 31,
+      "start": 10.57,
+      "end": 11.59
+    },
+    {
+      "id": 8,
+      "text": "You have left",
+      "firstWord": 31,
+      "lastWord": 34,
+      "start": 11.59,
+      "end": 12.43
+    },
+    {
+      "id": 9,
+      "text": "You have left me in isolation",
+      "firstWord": 34,
+      "lastWord": 40,
+      "start": 12.43,
+      "end": 15.0
+    }
+  ],
+  "sourceStart": 108.55,
+  "fps": 60,
+  "bpm": 130.1,
+  "beats": [
+    0.134,
+    0.5952,
+    1.0564,
+    1.5176,
+    1.9787,
+    2.4399,
+    2.9011,
+    3.3623,
+    3.8235,
+    4.2847,
+    4.7458,
+    5.207,
+    5.6682,
+    6.1294,
+    6.5906,
+    7.0518,
+    7.5129,
+    7.9741,
+    8.4353,
+    8.8965,
+    9.3577,
+    9.8189,
+    10.28,
+    10.7412,
+    11.2024,
+    11.6636,
+    12.1248,
+    12.586,
+    13.0471,
+    13.5083,
+    13.9695,
+    14.4307,
+    14.8919
+  ],
+  "words": [
+    {
+      "word": "If",
+      "ctcStart": 0.21,
+      "ctcEnd": 0.27,
+      "confidence": 0.0006,
+      "time": 0.13,
+      "end": 0.43
+    },
+    {
+      "word": "I",
+      "ctcStart": 0.51,
+      "ctcEnd": 0.57,
+      "confidence": 0.0005,
+      "time": 0.43,
+      "end": 0.67
+    },
+    {
+      "word": "can",
+      "ctcStart": 0.75,
+      "ctcEnd": 0.81,
+      "confidence": 0.7165,
+      "time": 0.67,
+      "end": 1.03
+    },
+    {
+      "word": "If",
+      "ctcStart": 1.11,
+      "ctcEnd": 1.17,
+      "confidence": 0.0001,
+      "time": 1.03,
+      "end": 1.39
+    },
+    {
+      "word": "I",
+      "ctcStart": 1.47,
+      "ctcEnd": 1.53,
+      "confidence": 0.0003,
+      "time": 1.39,
+      "end": 1.57
+    },
+    {
+      "word": "can",
+      "ctcStart": 1.65,
+      "ctcEnd": 1.71,
+      "confidence": 0.7789,
+      "time": 1.57,
+      "end": 1.87
+    },
+    {
+      "word": "feel",
+      "ctcStart": 1.95,
+      "ctcEnd": 2.01,
+      "confidence": 0.7058,
+      "time": 1.87,
+      "end": 2.29
+    },
+    {
+      "word": "your",
+      "ctcStart": 2.37,
+      "ctcEnd": 2.43,
+      "confidence": 0.8336,
+      "time": 2.29,
+      "end": 2.89
+    },
+    {
+      "word": "vibrations",
+      "ctcStart": 2.97,
+      "ctcEnd": 3.57,
+      "confidence": 0.6204,
+      "time": 2.89,
+      "end": 3.79
+    },
+    {
+      "word": "Then",
+      "ctcStart": 3.87,
+      "ctcEnd": 3.93,
+      "confidence": 0.0001,
+      "time": 3.79,
+      "end": 4.21
+    },
+    {
+      "word": "I",
+      "ctcStart": 4.29,
+      "ctcEnd": 4.35,
+      "confidence": 0.0003,
+      "time": 4.21,
+      "end": 4.39
+    },
+    {
+      "word": "can",
+      "ctcStart": 4.47,
+      "ctcEnd": 4.53,
+      "confidence": 0.6521,
+      "time": 4.39,
+      "end": 4.75
+    },
+    {
+      "word": "Then",
+      "ctcStart": 4.83,
+      "ctcEnd": 4.89,
+      "confidence": 0.0004,
+      "time": 4.75,
+      "end": 5.17
+    },
+    {
+      "word": "I",
+      "ctcStart": 5.25,
+      "ctcEnd": 5.31,
+      "confidence": 0.0005,
+      "time": 5.17,
+      "end": 5.35
+    },
+    {
+      "word": "can",
+      "ctcStart": 5.43,
+      "ctcEnd": 5.49,
+      "confidence": 0.6338,
+      "time": 5.35,
+      "end": 5.83
+    },
+    {
+      "word": "finally",
+      "ctcStart": 5.91,
+      "ctcEnd": 5.97,
+      "confidence": 0.49,
+      "time": 5.83,
+      "end": 6.55
+    },
+    {
+      "word": "be",
+      "ctcStart": 6.63,
+      "ctcEnd": 6.69,
+      "confidence": 0.1293,
+      "time": 6.55,
+      "end": 6.79
+    },
+    {
+      "word": "completion",
+      "ctcStart": 6.87,
+      "ctcEnd": 6.93,
+      "confidence": 0.0853,
+      "time": 6.79,
+      "end": 7.51
+    },
+    {
+      "word": "Though",
+      "ctcStart": 7.59,
+      "ctcEnd": 7.65,
+      "confidence": 0.0001,
+      "time": 7.51,
+      "end": 7.81
+    },
+    {
+      "word": "you",
+      "ctcStart": 7.89,
+      "ctcEnd": 7.95,
+      "confidence": 0.8216,
+      "time": 7.81,
+      "end": 8.05
+    },
+    {
+      "word": "have",
+      "ctcStart": 8.13,
+      "ctcEnd": 8.19,
+      "confidence": 0.8159,
+      "time": 8.05,
+      "end": 8.41
+    },
+    {
+      "word": "left",
+      "ctcStart": 8.49,
+      "ctcEnd": 8.55,
+      "confidence": 0.6888,
+      "time": 8.41,
+      "end": 8.71
+    },
+    {
+      "word": "You",
+      "ctcStart": 8.79,
+      "ctcEnd": 8.85,
+      "confidence": 0.0004,
+      "time": 8.71,
+      "end": 9.01
+    },
+    {
+      "word": "have",
+      "ctcStart": 9.09,
+      "ctcEnd": 9.15,
+      "confidence": 0.751,
+      "time": 9.01,
+      "end": 9.37
+    },
+    {
+      "word": "left",
+      "ctcStart": 9.45,
+      "ctcEnd": 9.51,
+      "confidence": 0.6528,
+      "time": 9.37,
+      "end": 9.67
+    },
+    {
+      "word": "You",
+      "ctcStart": 9.75,
+      "ctcEnd": 9.81,
+      "confidence": 0.0004,
+      "time": 9.67,
+      "end": 9.97
+    },
+    {
+      "word": "have",
+      "ctcStart": 10.05,
+      "ctcEnd": 10.11,
+      "confidence": 0.562,
+      "time": 9.97,
+      "end": 10.33
+    },
+    {
+      "word": "left",
+      "ctcStart": 10.41,
+      "ctcEnd": 10.47,
+      "confidence": 0.0817,
+      "time": 10.33,
+      "end": 10.57
+    },
+    {
+      "word": "You",
+      "ctcStart": 10.65,
+      "ctcEnd": 10.71,
+      "confidence": 0.0002,
+      "time": 10.57,
+      "end": 10.87
+    },
+    {
+      "word": "have",
+      "ctcStart": 10.95,
+      "ctcEnd": 11.01,
+      "confidence": 0.6701,
+      "time": 10.87,
+      "end": 11.23
+    },
+    {
+      "word": "left",
+      "ctcStart": 11.31,
+      "ctcEnd": 11.37,
+      "confidence": 0.7443,
+      "time": 11.23,
+      "end": 11.59
+    },
+    {
+      "word": "You",
+      "ctcStart": 11.67,
+      "ctcEnd": 11.73,
+      "confidence": 0.0003,
+      "time": 11.59,
+      "end": 11.83
+    },
+    {
+      "word": "have",
+      "ctcStart": 11.91,
+      "ctcEnd": 11.97,
+      "confidence": 0.6076,
+      "time": 11.83,
+      "end": 12.13
+    },
+    {
+      "word": "left",
+      "ctcStart": 12.21,
+      "ctcEnd": 12.27,
+      "confidence": 0.5815,
+      "time": 12.13,
+      "end": 12.43
+    },
+    {
+      "word": "You",
+      "ctcStart": 12.51,
+      "ctcEnd": 12.57,
+      "confidence": 0.0003,
+      "time": 12.43,
+      "end": 12.73
+    },
+    {
+      "word": "have",
+      "ctcStart": 12.81,
+      "ctcEnd": 12.87,
+      "confidence": 0.5376,
+      "time": 12.73,
+      "end": 12.97
+    },
+    {
+      "word": "left",
+      "ctcStart": 13.05,
+      "ctcEnd": 13.11,
+      "confidence": 0.0512,
+      "time": 12.97,
+      "end": 13.93
+    },
+    {
+      "word": "me",
+      "ctcStart": 14.01,
+      "ctcEnd": 14.07,
+      "confidence": 0.0031,
+      "time": 13.93,
+      "end": 13.99
+    },
+    {
+      "word": "in",
+      "ctcStart": 14.07,
+      "ctcEnd": 14.13,
+      "confidence": 0.0006,
+      "time": 13.99,
+      "end": 14.23
+    },
+    {
+      "word": "isolation",
+      "ctcStart": 14.31,
+      "ctcEnd": 14.37,
+      "confidence": 0.0016,
+      "time": 14.23,
+      "end": 15.0
+    }
+  ],
+  "timingNote": "Local SenseVoice CTC, 60 ms resolution, 80 ms emission lead; singing onset estimates, no human listening certification."
+}

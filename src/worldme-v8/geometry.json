@@ -1,0 +1,619 @@
+{
+  "id": "geometry",
+  "start": 34.2,
+  "duration": 20.1,
+  "lines": [
+    {
+      "id": 0,
+      "text": "If I'm a set of points",
+      "firstWord": 0,
+      "lastWord": 6,
+      "start": 0.61,
+      "end": 2.17
+    },
+    {
+      "id": 1,
+      "text": "Then I will give you my dimension",
+      "firstWord": 6,
+      "lastWord": 13,
+      "start": 2.17,
+      "end": 4.33
+    },
+    {
+      "id": 2,
+      "text": "If I'm a circle",
+      "firstWord": 13,
+      "lastWord": 17,
+      "start": 4.33,
+      "end": 5.83
+    },
+    {
+      "id": 3,
+      "text": "Then I will give you my circumference",
+      "firstWord": 17,
+      "lastWord": 24,
+      "start": 5.83,
+      "end": 8.11
+    },
+    {
+      "id": 4,
+      "text": "If I'm a sine wave",
+      "firstWord": 24,
+      "lastWord": 29,
+      "start": 8.11,
+      "end": 9.55
+    },
+    {
+      "id": 5,
+      "text": "Then you can sit on all my tangents",
+      "firstWord": 29,
+      "lastWord": 37,
+      "start": 9.55,
+      "end": 11.59
+    },
+    {
+      "id": 6,
+      "text": "If I approach infinity",
+      "firstWord": 37,
+      "lastWord": 41,
+      "start": 11.59,
+      "end": 13.27
+    },
+    {
+      "id": 7,
+      "text": "Then you can be my limitations",
+      "firstWord": 41,
+      "lastWord": 47,
+      "start": 13.27,
+      "end": 15.37
+    },
+    {
+      "id": 8,
+      "text": "Switch my current",
+      "firstWord": 47,
+      "lastWord": 50,
+      "start": 15.37,
+      "end": 16.93
+    },
+    {
+      "id": 9,
+      "text": "To AC to DC",
+      "firstWord": 50,
+      "lastWord": 54,
+      "start": 16.93,
+      "end": 18.55
+    },
+    {
+      "id": 10,
+      "text": "And then blind my vision",
+      "firstWord": 54,
+      "lastWord": 59,
+      "start": 18.55,
+      "end": 20.1
+    }
+  ],
+  "sourceStart": 34.2,
+  "fps": 60,
+  "bpm": 130.1,
+  "beats": [
+    0.17,
+    0.6312,
+    1.0924,
+    1.5536,
+    2.0147,
+    2.4759,
+    2.9371,
+    3.3983,
+    3.8595,
+    4.3207,
+    4.7818,
+    5.243,
+    5.7042,
+    6.1654,
+    6.6266,
+    7.0878,
+    7.5489,
+    8.0101,
+    8.4713,
+    8.9325,
+    9.3937,
+    9.8549,
+    10.316,
+    10.7772,
+    11.2384,
+    11.6996,
+    12.1608,
+    12.622,
+    13.0831,
+    13.5443,
+    14.0055,
+    14.4667,
+    14.9279,
+    15.3891,
+    15.8502,
+    16.3114,
+    16.7726,
+    17.2338,
+    17.695,
+    18.1562,
+    18.6173,
+    19.0785,
+    19.5397,
+    20.0009
+  ],
+  "words": [
+    {
+      "word": "If",
+      "ctcStart": 0.69,
+      "ctcEnd": 0.75,
+      "confidence": 0.0005,
+      "time": 0.61,
+      "end": 0.91
+    },
+    {
+      "word": "I'm",
+      "ctcStart": 0.99,
+      "ctcEnd": 1.29,
+      "confidence": 0.0002,
+      "time": 0.91,
+      "end": 1.27
+    },
+    {
+      "word": "a",
+      "ctcStart": 1.35,
+      "ctcEnd": 1.41,
+      "confidence": 0.7411,
+      "time": 1.27,
+      "end": 1.45
+    },
+    {
+      "word": "set",
+      "ctcStart": 1.53,
+      "ctcEnd": 1.59,
+      "confidence": 0.8937,
+      "time": 1.45,
+      "end": 1.63
+    },
+    {
+      "word": "of",
+      "ctcStart": 1.71,
+      "ctcEnd": 1.77,
+      "confidence": 0.499,
+      "time": 1.63,
+      "end": 1.81
+    },
+    {
+      "word": "points",
+      "ctcStart": 1.89,
+      "ctcEnd": 1.95,
+      "confidence": 0.8298,
+      "time": 1.81,
+      "end": 2.17
+    },
+    {
+      "word": "Then",
+      "ctcStart": 2.25,
+      "ctcEnd": 2.31,
+      "confidence": 0.0002,
+      "time": 2.17,
+      "end": 2.41
+    },
+    {
+      "word": "I",
+      "ctcStart": 2.49,
+      "ctcEnd": 2.55,
+      "confidence": 0.0004,
+      "time": 2.41,
+      "end": 2.59
+    },
+    {
+      "word": "will",
+      "ctcStart": 2.67,
+      "ctcEnd": 2.73,
+      "confidence": 0.8091,
+      "time": 2.59,
+      "end": 2.83
+    },
+    {
+      "word": "give",
+      "ctcStart": 2.91,
+      "ctcEnd": 2.97,
+      "confidence": 0.8301,
+      "time": 2.83,
+      "end": 3.01
+    },
+    {
+      "word": "you",
+      "ctcStart": 3.09,
+      "ctcEnd": 3.15,
+      "confidence": 0.6843,
+      "time": 3.01,
+      "end": 3.25
+    },
+    {
+      "word": "my",
+      "ctcStart": 3.33,
+      "ctcEnd": 3.39,
+      "confidence": 0.4825,
+      "time": 3.25,
+      "end": 3.67
+    },
+    {
+      "word": "dimension",
+      "ctcStart": 3.75,
+      "ctcEnd": 3.81,
+      "confidence": 0.2564,
+      "time": 3.67,
+      "end": 4.33
+    },
+    {
+      "word": "If",
+      "ctcStart": 4.41,
+      "ctcEnd": 4.47,
+      "confidence": 0.0003,
+      "time": 4.33,
+      "end": 4.63
+    },
+    {
+      "word": "I'm",
+      "ctcStart": 4.71,
+      "ctcEnd": 5.01,
+      "confidence": 0.0002,
+      "time": 4.63,
+      "end": 4.99
+    },
+    {
+      "word": "a",
+      "ctcStart": 5.07,
+      "ctcEnd": 5.13,
+      "confidence": 0.6878,
+      "time": 4.99,
+      "end": 5.17
+    },
+    {
+      "word": "circle",
+      "ctcStart": 5.25,
+      "ctcEnd": 5.31,
+      "confidence": 0.5644,
+      "time": 5.17,
+      "end": 5.83
+    },
+    {
+      "word": "Then",
+      "ctcStart": 5.91,
+      "ctcEnd": 5.97,
+      "confidence": 0.0005,
+      "time": 5.83,
+      "end": 6.07
+    },
+    {
+      "word": "I",
+      "ctcStart": 6.15,
+      "ctcEnd": 6.21,
+      "confidence": 0.0004,
+      "time": 6.07,
+      "end": 6.25
+    },
+    {
+      "word": "will",
+      "ctcStart": 6.33,
+      "ctcEnd": 6.39,
+      "confidence": 0.7628,
+      "time": 6.25,
+      "end": 6.55
+    },
+    {
+      "word": "give",
+      "ctcStart": 6.63,
+      "ctcEnd": 6.69,
+      "confidence": 0.7645,
+      "time": 6.55,
+      "end": 6.73
+    },
+    {
+      "word": "you",
+      "ctcStart": 6.81,
+      "ctcEnd": 6.87,
+      "confidence": 0.6609,
+      "time": 6.73,
+      "end": 7.03
+    },
+    {
+      "word": "my",
+      "ctcStart": 7.11,
+      "ctcEnd": 7.17,
+      "confidence": 0.303,
+      "time": 7.03,
+      "end": 7.33
+    },
+    {
+      "word": "circumference",
+      "ctcStart": 7.41,
+      "ctcEnd": 7.95,
+      "confidence": 0.3817,
+      "time": 7.33,
+      "end": 8.11
+    },
+    {
+      "word": "If",
+      "ctcStart": 8.19,
+      "ctcEnd": 8.25,
+      "confidence": 0.0005,
+      "time": 8.11,
+      "end": 8.35
+    },
+    {
+      "word": "I'm",
+      "ctcStart": 8.43,
+      "ctcEnd": 8.67,
+      "confidence": 0.0003,
+      "time": 8.35,
+      "end": 8.71
+    },
+    {
+      "word": "a",
+      "ctcStart": 8.79,
+      "ctcEnd": 8.85,
+      "confidence": 0.583,
+      "time": 8.71,
+      "end": 8.89
+    },
+    {
+      "word": "sine",
+      "ctcStart": 8.97,
+      "ctcEnd": 9.15,
+      "confidence": 0.0069,
+      "time": 8.89,
+      "end": 9.25
+    },
+    {
+      "word": "wave",
+      "ctcStart": 9.33,
+      "ctcEnd": 9.39,
+      "confidence": 0.4561,
+      "time": 9.25,
+      "end": 9.55
+    },
+    {
+      "word": "Then",
+      "ctcStart": 9.63,
+      "ctcEnd": 9.69,
+      "confidence": 0.0004,
+      "time": 9.55,
+      "end": 9.73
+    },
+    {
+      "word": "you",
+      "ctcStart": 9.81,
+      "ctcEnd": 9.87,
+      "confidence": 0.7828,
+      "time": 9.73,
+      "end": 9.91
+    },
+    {
+      "word": "can",
+      "ctcStart": 9.99,
+      "ctcEnd": 10.05,
+      "confidence": 0.6531,
+      "time": 9.91,
+      "end": 10.21
+    },
+    {
+      "word": "sit",
+      "ctcStart": 10.29,
+      "ctcEnd": 10.35,
+      "confidence": 0.0575,
+      "time": 10.21,
+      "end": 10.51
+    },
+    {
+      "word": "on",
+      "ctcStart": 10.59,
+      "ctcEnd": 10.65,
+      "confidence": 0.1999,
+      "time": 10.51,
+      "end": 10.75
+    },
+    {
+      "word": "all",
+      "ctcStart": 10.83,
+      "ctcEnd": 10.89,
+      "confidence": 0.0105,
+      "time": 10.75,
+      "end": 10.99
+    },
+    {
+      "word": "my",
+      "ctcStart": 11.07,
+      "ctcEnd": 11.13,
+      "confidence": 0.4395,
+      "time": 10.99,
+      "end": 11.23
+    },
+    {
+      "word": "tangents",
+      "ctcStart": 11.31,
+      "ctcEnd": 11.67,
+      "confidence": 0.0019,
+      "time": 11.23,
+      "end": 11.59
+    },
+    {
+      "word": "If",
+      "ctcStart": 11.67,
+      "ctcEnd": 11.73,
+      "confidence": 0.0,
+      "time": 11.59,
+      "end": 11.89
+    },
+    {
+      "word": "I",
+      "ctcStart": 11.97,
+      "ctcEnd": 12.03,
+      "confidence": 0.0001,
+      "time": 11.89,
+      "end": 12.07
+    },
+    {
+      "word": "approach",
+      "ctcStart": 12.15,
+      "ctcEnd": 12.21,
+      "confidence": 0.0005,
+      "time": 12.07,
+      "end": 12.37
+    },
+    {
+      "word": "infinity",
+      "ctcStart": 12.45,
+      "ctcEnd": 12.99,
+      "confidence": 0.0542,
+      "time": 12.37,
+      "end": 13.27
+    },
+    {
+      "word": "Then",
+      "ctcStart": 13.35,
+      "ctcEnd": 13.41,
+      "confidence": 0.001,
+      "time": 13.27,
+      "end": 13.45
+    },
+    {
+      "word": "you",
+      "ctcStart": 13.53,
+      "ctcEnd": 13.59,
+      "confidence": 0.8545,
+      "time": 13.45,
+      "end": 13.63
+    },
+    {
+      "word": "can",
+      "ctcStart": 13.71,
+      "ctcEnd": 13.77,
+      "confidence": 0.851,
+      "time": 13.63,
+      "end": 13.87
+    },
+    {
+      "word": "be",
+      "ctcStart": 13.95,
+      "ctcEnd": 14.01,
+      "confidence": 0.8677,
+      "time": 13.87,
+      "end": 14.17
+    },
+    {
+      "word": "my",
+      "ctcStart": 14.25,
+      "ctcEnd": 14.31,
+      "confidence": 0.8319,
+      "time": 14.17,
+      "end": 14.53
+    },
+    {
+      "word": "limitations",
+      "ctcStart": 14.61,
+      "ctcEnd": 14.67,
+      "confidence": 0.0536,
+      "time": 14.53,
+      "end": 15.37
+    },
+    {
+      "word": "Switch",
+      "ctcStart": 15.45,
+      "ctcEnd": 15.69,
+      "confidence": 0.0,
+      "time": 15.37,
+      "end": 15.85
+    },
+    {
+      "word": "my",
+      "ctcStart": 15.93,
+      "ctcEnd": 15.99,
+      "confidence": 0.7403,
+      "time": 15.85,
+      "end": 16.27
+    },
+    {
+      "word": "current",
+      "ctcStart": 16.35,
+      "ctcEnd": 16.41,
+      "confidence": 0.8275,
+      "time": 16.27,
+      "end": 16.93
+    },
+    {
+      "word": "To",
+      "ctcStart": 17.01,
+      "ctcEnd": 17.07,
+      "confidence": 0.0,
+      "time": 16.93,
+      "end": 17.23
+    },
+    {
+      "word": "AC",
+      "ctcStart": 17.31,
+      "ctcEnd": 17.37,
+      "confidence": 0.001,
+      "time": 17.23,
+      "end": 17.83
+    },
+    {
+      "word": "to",
+      "ctcStart": 17.91,
+      "ctcEnd": 17.97,
+      "confidence": 0.3482,
+      "time": 17.83,
+      "end": 18.13
+    },
+    {
+      "word": "DC",
+      "ctcStart": 18.21,
+      "ctcEnd": 18.27,
+      "confidence": 0.0001,
+      "time": 18.13,
+      "end": 18.55
+    },
+    {
+      "word": "And",
+      "ctcStart": 18.63,
+      "ctcEnd": 18.69,
+      "confidence": 0.0003,
+      "time": 18.55,
+      "end": 18.79
+    },
+    {
+      "word": "then",
+      "ctcStart": 18.87,
+      "ctcEnd": 18.93,
+      "confidence": 0.1583,
+      "time": 18.79,
+      "end": 19.15
+    },
+    {
+      "word": "blind",
+      "ctcStart": 19.23,
+      "ctcEnd": 19.29,
+      "confidence": 0.0339,
+      "time": 19.15,
+      "end": 19.51
+    },
+    {
+      "word": "my",
+      "ctcStart": 19.59,
+      "ctcEnd": 19.65,
+      "confidence": 0.1119,
+      "time": 19.51,
+      "end": 19.75
+    },
+    {
+      "word": "vision",
+      "ctcStart": 19.83,
+      "ctcEnd": 19.89,
+      "confidence": 0.0002,
+      "time": 19.75,
+      "end": 20.1
+    }
+  ],
+  "timingNote": "Local SenseVoice CTC, 60 ms resolution, 80 ms emission lead; singing onset estimates, no human listening certification."
+}

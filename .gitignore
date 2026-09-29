@@ -1,0 +1,43 @@
+# Dependencies, local tools and caches
+node_modules/
+.tools/
+__pycache__/
+*.py[cod]
+.venv/
+.cache/
+_tmp*/
+
+# Render outputs and frame caches
+output/
+/frames/
+/frames-*/
+*.log
+*.tmp
+
+# Local media: preserve on disk; keep source metadata and code in Git
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.avi
+*.wav
+*.mp3
+*.m4a
+*.flac
+*.ogg
+*.zip
+
+# Separately managed / downloaded projects
+/3D-Chladni/
+/docs/vibe-motion-skills/
+
+# Credentials and machine-only settings
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+.DS_Store
+Thumbs.db

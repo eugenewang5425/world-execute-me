@@ -1,0 +1,155 @@
+{
+  "fps": 60,
+  "cuts": [
+    {
+      "name": "opening",
+      "source": "output/worldme-v11-opening.mp4",
+      "sourceFrame": 0,
+      "startFrame": 0,
+      "frames": 2052,
+      "file": "output/v11-assembly/part-00.mp4"
+    },
+    {
+      "name": "geometry",
+      "source": "output/worldme-v11-geometry.mp4",
+      "sourceFrame": 0,
+      "startFrame": 2052,
+      "frames": 1272,
+      "file": "output/v11-assembly/part-01.mp4"
+    },
+    {
+      "name": "base",
+      "source": "output/worldme-v10-full.mp4",
+      "sourceFrame": 3324,
+      "startFrame": 3324,
+      "frames": 534,
+      "file": "output/v11-assembly/part-02.mp4"
+    },
+    {
+      "name": "sensation",
+      "source": "output/worldme-v11-sensation.mp4",
+      "sourceFrame": 0,
+      "startFrame": 3858,
+      "frames": 444,
+      "file": "output/v11-assembly/part-03.mp4"
+    },
+    {
+      "name": "base",
+      "source": "output/worldme-v10-full.mp4",
+      "sourceFrame": 4302,
+      "startFrame": 4302,
+      "frames": 1332,
+      "file": "output/v11-assembly/part-04.mp4"
+    },
+    {
+      "name": "roles",
+      "source": "output/worldme-v11-roles.mp4",
+      "sourceFrame": 0,
+      "startFrame": 5634,
+      "frames": 879,
+      "file": "output/v11-assembly/part-05.mp4"
+    },
+    {
+      "name": "base",
+      "source": "output/worldme-v10-full.mp4",
+      "sourceFrame": 6513,
+      "startFrame": 6513,
+      "frames": 1347,
+      "file": "output/v11-assembly/part-06.mp4"
+    },
+    {
+      "name": "systems",
+      "source": "output/worldme-v11-systems.mp4",
+      "sourceFrame": 0,
+      "startFrame": 7860,
+      "frames": 2870,
+      "file": "output/v11-assembly/part-07.mp4"
+    },
+    {
+      "name": "base",
+      "source": "output/worldme-v10-full.mp4",
+      "sourceFrame": 10730,
+      "startFrame": 10730,
+      "frames": 208,
+      "file": "output/v11-assembly/part-08.mp4"
+    },
+    {
+      "name": "learning",
+      "source": "output/worldme-v11-learning.mp4",
+      "sourceFrame": 0,
+      "startFrame": 10938,
+      "frames": 231,
+      "file": "output/v11-assembly/part-09.mp4"
+    },
+    {
+      "name": "base",
+      "source": "output/worldme-v10-full.mp4",
+      "sourceFrame": 11169,
+      "startFrame": 11169,
+      "frames": 1845,
+      "file": "output/v11-assembly/part-10.mp4"
+    }
+  ],
+  "newFrames": 7748,
+  "totalFrames": 13014,
+  "outputs": [
+    {
+      "file": "output/worldme-v11-full.mp4",
+      "meta": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1920,
+            "height": 1080,
+            "r_frame_rate": "60/1",
+            "duration": "216.900000",
+            "nb_frames": "13014"
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "r_frame_rate": "0/0",
+            "duration": "216.900000",
+            "nb_frames": "10169"
+          }
+        ],
+        "format": {
+          "duration": "216.900000",
+          "size": "488483916"
+        }
+      },
+      "decode": "passed"
+    },
+    {
+      "file": "output/worldme-v11-studies.mp4",
+      "meta": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1920,
+            "height": 1080,
+            "r_frame_rate": "60/1",
+            "duration": "129.133333",
+            "nb_frames": "7748"
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "r_frame_rate": "0/0",
+            "duration": "129.133000",
+            "nb_frames": "6055"
+          }
+        ],
+        "format": {
+          "duration": "129.133333",
+          "size": "273276492"
+        }
+      },
+      "decode": "passed"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs/promises';
+import path from 'node:path';
+import {pathToFileURL} from 'node:url';
+import puppeteer from 'puppeteer-core';
+const browser=await puppeteer.launch({executablePath:'C:/Program Files/Google/Chrome/Application/chrome.exe',headless:true});
+const errors=[];
+try{
+  const page=await browser.newPage();page.on('pageerror',e=>errors.push(e.message));
+  await page.setViewport({width:1440,height:1100,deviceScaleFactor:1});
+  await page.goto(pathToFileURL(path.resolve('docs/worldme-v10/review.html')).href);
+  await page.waitForFunction('document.querySelector("video").readyState>=1');
+  let media=await page.$eval('video',v=>({duration:v.duration,width:v.videoWidth,height:v.videoHeight}));
+  assert.equal(media.width,1920);assert.equal(media.height,1080);assert.ok(Math.abs(media.duration-216.9)<.03);
+  await page.$eval('video',v=>v.muted=true);
+  await page.click('[data-jump="64.3"]');
+  await page.waitForFunction('document.querySelector("video").currentTime>64.6');
+  await page.$eval('video',v=>{v.pause();v.currentTime=67.6});
+  await page.waitForFunction('document.querySelector("video").readyState>=2 && !document.querySelector("video").seeking');
+  await page.screenshot({path:'output/v10-encoded/review.png',fullPage:true});
+  await page.click('[data-mode="studies"]');
+  await page.waitForFunction('document.querySelector("video").readyState>=1 && document.querySelector("video").duration<50');
+  assert.ok(Math.abs(await page.$eval('video',v=>v.duration)-40.6)<.03);
+  await page.click('[data-jump="138.4"]');
+  await page.waitForFunction('document.querySelector("video").currentTime>138.4');
+  await page.$eval('video',v=>v.pause());
+  assert.ok((await page.$eval('video',v=>v.src)).endsWith('worldme-v10-full.mp4'));
+  assert.deepEqual(errors,[]);
+  await fs.writeFile('output/v10-review-qa.json',JSON.stringify({passed:true,metadata:media,modeSwitch:true,seekAndPlayback:true,errors},null,2));
+  console.log('Review page: metadata, switching, seek, playback passed.');
+}finally{await browser.close();}

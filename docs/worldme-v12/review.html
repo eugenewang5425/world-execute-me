@@ -1,0 +1,18 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>world.execute(me); — V12 首尾重构</title>
+<style>*{box-sizing:border-box}body{margin:0;background:#080c11;color:#e5eff7;font:16px/1.65 system-ui}main{max-width:1480px;margin:auto;padding:28px}h1{font-size:29px;font-weight:500;margin:0}p{color:#93a9ba;margin:8px 0 22px}video{width:100%;max-height:76vh;background:black;border:1px solid #263844}nav{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0}button,a{color:#b8eeff;background:#11202c;border:1px solid #2a4658;padding:10px 14px;border-radius:5px;text-decoration:none;cursor:pointer}button:hover,button.active{background:#295064;color:white}.info{color:#ffd579}small{color:#71889b}.shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(235px,1fr));gap:8px}.shots button{text-align:left}.shots span{display:block;color:#e6f0f6}</style>
+<main><h1>world.execute(me); <small>V12 · 同一层边界</small></h1><p>建立世界 → 沙盒约束 → 并行穿梭 → 边界受损 → 回收为终端 → 光标穿屏</p>
+<video id="video" controls preload="metadata" src="../../output/worldme-v12-full.mp4"></video>
+<nav><button id="full" class="active">整曲 · 3:36.9</button><button id="reel">本轮改动合集 · 1:00.6</button><button id="prev">← 一帧</button><button id="next">一帧 →</button><button id="slow">0.5×</button><button id="normal">1×</button><span class="info" id="time">加载中</span></nav>
+<div class="shots" id="shots"></div>
+<nav><a href="SHOT-PLAN.md">分镜与因果动作</a><a href="README.md">实现与经验</a><a href="verification.json">验收记录</a><a href="edit-decisions.json">剪接记录</a></nav>
+<small>所有章节标注整曲时间，合集模式自动定位对应位置。撞击后分离的是原终端的矩形数据格与字符；没有玻璃裂纹、折射或玻璃碎片。其他段落沿用 V11。</small></main>
+<script>
+const v=document.querySelector('video'),time=document.querySelector('#time');let mode='full';
+const shots=[[0,'同一 PowerShell 光标'],[16.33,'建立世界'],[18.37,'世界缩入立方体'],[19.4,'触壁与反弹'],[21.5,'并行模拟 / 穿梭'],[32.5,'接入维度段'],[145.2,'同一边界 / 反复撞击'],[152.58,'系统截停'],[198.2,'心形数据回收'],[203.2,'并行世界收拢'],[206.3,'沙盒展平为终端'],[210.83,'光标向内蓄力'],[12679/60,'最后 Execution / 穿屏'],[212.3,'原文字随数据格脱落'],[214.65,'无边框光标 / 归黑']];
+const ranges=[[0,34.2],[145.2,152.9],[198.2,216.9]];
+function reelTime(t){let acc=0;for(const [a,b]of ranges){if(t>=a&&t<b)return acc+t-a;acc+=b-a;}throw Error('Chapter outside revised shots')}
+for(const [t,title]of shots){let b=document.createElement('button');b.innerHTML=`<small>${Math.floor(t/60)}:${(t%60).toFixed(2).padStart(5,'0')}</small><span>${title}</span>`;b.onclick=()=>{v.pause();v.currentTime=mode==='full'?t:reelTime(t)};document.querySelector('#shots').append(b)}
+function source(m){mode=m;v.src=`../../output/worldme-v12-${m==='full'?'full':'studies'}.mp4`;document.querySelector('#full').classList.toggle('active',m==='full');document.querySelector('#reel').classList.toggle('active',m==='reel')}
+document.querySelector('#full').onclick=()=>source('full');document.querySelector('#reel').onclick=()=>source('reel');document.querySelector('#prev').onclick=()=>{v.pause();v.currentTime=Math.max(0,v.currentTime-1/60)};document.querySelector('#next').onclick=()=>{v.pause();v.currentTime+=1/60};document.querySelector('#slow').onclick=()=>v.playbackRate=.5;document.querySelector('#normal').onclick=()=>v.playbackRate=1;
+v.ontimeupdate=v.onloadedmetadata=()=>time.textContent=`${v.currentTime.toFixed(2)} / ${v.duration.toFixed(2)} s · frame ${Math.round(v.currentTime*60)}`;
+</script></html>

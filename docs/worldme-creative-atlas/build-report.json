@@ -1,0 +1,13 @@
+{
+  "markdownCharacters": 53301,
+  "chineseCharacters": 34715,
+  "chapters": 8,
+  "segmentCount": 38,
+  "optionCount": 114,
+  "effectCount": 36,
+  "htmlBytes": 324256,
+  "continuousCoverage": [
+    0.0,
+    216.9
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "passed": true,
+  "dimensions": [
+    3840,
+    2160,
+    216.9
+  ],
+  "chapterButtons": 23,
+  "frameStep": 0.016666666666666666,
+  "halfSpeed": true,
+  "playback": {
+    "time": 211.907621,
+    "quality": 64,
+    "error": null
+  },
+  "sourceSwitching": [
+    "1080p",
+    "studies",
+    "4k"
+  ],
+  "errors": []
+}

@@ -1,0 +1,511 @@
+{
+  "visual": {
+    "passed": true,
+    "modelResidual": 6.793443848018832e-7,
+    "early": {
+      "step": 65,
+      "train": 0.02495117974509264,
+      "val": 0.013391976979194939
+    },
+    "late": {
+      "step": 8000,
+      "train": 0.00004974343976616164,
+      "val": 0.04726565938024873
+    },
+    "gradient": {
+      "analytic": 4415.419132089001,
+      "recorded": 4415.419132089001,
+      "safeLoss": 39.36637714838162,
+      "unsafeLoss": 2.307586956726689e+88
+    },
+    "studies": [
+      {
+        "study": "sensation",
+        "frames": 444,
+        "checked": 91,
+        "minCursorContrast": 216,
+        "maxCursor": 1065.751953125,
+        "phases": [
+          "input",
+          "release / crossing",
+          "response",
+          "mutual regulation"
+        ],
+        "deterministic": true
+      },
+      {
+        "study": "collapse",
+        "frames": 1761,
+        "checked": 329,
+        "minCursorContrast": 216,
+        "maxCursor": 1192.7568359375,
+        "phases": [
+          "delete records / retain dangling references",
+          "actual MLP / overfit",
+          "submit observation",
+          "rule rejects valid observation",
+          "forward",
+          "backward / increasing adjoint",
+          "clipping removed",
+          "overshoot / collapse"
+        ],
+        "deterministic": true
+      },
+      {
+        "study": "learning",
+        "frames": 231,
+        "checked": 73,
+        "minCursorContrast": 216,
+        "maxCursor": 975.0341796875,
+        "phases": [
+          "restore / actual parameter updates"
+        ],
+        "deterministic": true
+      }
+    ]
+  },
+  "encoded": {
+    "passed": true,
+    "keyframes": [
+      {
+        "study": "sensation",
+        "t": 0.3,
+        "sourceToEncodedMAE": 1.428775077160494
+      },
+      {
+        "study": "sensation",
+        "t": 1.7,
+        "sourceToEncodedMAE": 1.4824286265432098
+      },
+      {
+        "study": "sensation",
+        "t": 2.5,
+        "sourceToEncodedMAE": 1.499375
+      },
+      {
+        "study": "sensation",
+        "t": 3.3,
+        "sourceToEncodedMAE": 1.5701793981481482
+      },
+      {
+        "study": "sensation",
+        "t": 5.5,
+        "sourceToEncodedMAE": 1.4202681327160493
+      },
+      {
+        "study": "sensation",
+        "t": 7.1,
+        "sourceToEncodedMAE": 1.376062242798354
+      },
+      {
+        "study": "collapse",
+        "t": 0.4,
+        "sourceToEncodedMAE": 1.5506172839506174
+      },
+      {
+        "study": "collapse",
+        "t": 2.8,
+        "sourceToEncodedMAE": 1.4120267489711935
+      },
+      {
+        "study": "collapse",
+        "t": 4.3,
+        "sourceToEncodedMAE": 1.4441197273662552
+      },
+      {
+        "study": "collapse",
+        "t": 6.7,
+        "sourceToEncodedMAE": 1.5462403549382715
+      },
+      {
+        "study": "collapse",
+        "t": 11.1,
+        "sourceToEncodedMAE": 1.561602366255144
+      },
+      {
+        "study": "collapse",
+        "t": 17.5,
+        "sourceToEncodedMAE": 1.3916203703703705
+      },
+      {
+        "study": "collapse",
+        "t": 20.8,
+        "sourceToEncodedMAE": 1.521568287037037
+      },
+      {
+        "study": "collapse",
+        "t": 23.9,
+        "sourceToEncodedMAE": 1.4063548096707819
+      },
+      {
+        "study": "collapse",
+        "t": 26,
+        "sourceToEncodedMAE": 2.046619727366255
+      },
+      {
+        "study": "collapse",
+        "t": 29.1,
+        "sourceToEncodedMAE": 1.3230131172839505
+      },
+      {
+        "study": "learning",
+        "t": 0.3,
+        "sourceToEncodedMAE": 1.4995949074074073
+      },
+      {
+        "study": "learning",
+        "t": 1.4,
+        "sourceToEncodedMAE": 1.4446836419753086
+      },
+      {
+        "study": "learning",
+        "t": 2.4,
+        "sourceToEncodedMAE": 1.4601716820987654
+      },
+      {
+        "study": "learning",
+        "t": 3.5,
+        "sourceToEncodedMAE": 1.4858474794238683
+      }
+    ],
+    "joins": [
+      {
+        "songTime": 34.2,
+        "source": "v9-geometry",
+        "sourceTime": 0,
+        "encodedJoinMAE": 0.02238811728395062
+      },
+      {
+        "songTime": 64.3,
+        "source": "v10-sensation",
+        "sourceTime": 0,
+        "encodedJoinMAE": 0.04879951131687243
+      },
+      {
+        "songTime": 71.68333333,
+        "source": "v10-sensation",
+        "sourceTime": 7.38333333,
+        "encodedJoinMAE": 0.09690007716049383
+      },
+      {
+        "songTime": 123.55,
+        "source": "v10-collapse",
+        "sourceTime": 0,
+        "encodedJoinMAE": 0.049054783950617284
+      },
+      {
+        "songTime": 152.88333333,
+        "source": "v10-collapse",
+        "sourceTime": 29.33333333,
+        "encodedJoinMAE": 0.004151877572016461
+      },
+      {
+        "songTime": 152.9,
+        "source": "v9-execution",
+        "sourceTime": 0,
+        "encodedJoinMAE": 0.0004989711934156379
+      },
+      {
+        "songTime": 182.3,
+        "source": "v10-learning",
+        "sourceTime": 0,
+        "encodedJoinMAE": 0.030740097736625515
+      },
+      {
+        "songTime": 186.15,
+        "source": "v9-love",
+        "sourceTime": 3.85,
+        "encodedJoinMAE": 0.03952674897119342
+      }
+    ],
+    "audioBoundaryChecks": [
+      {
+        "start": 63.5,
+        "seconds": 3,
+        "correlation": 0.9992912384385985
+      },
+      {
+        "start": 122.8,
+        "seconds": 3,
+        "correlation": 0.9996792334692447
+      },
+      {
+        "start": 181.8,
+        "seconds": 3,
+        "correlation": 0.9993034951703043
+      }
+    ],
+    "maxSourceMAE": 2.046619727366255,
+    "maxJoinMAE": 0.09690007716049383
+  },
+  "delivery": {
+    "cuts": [
+      {
+        "index": 0,
+        "start": 0,
+        "end": 34.2,
+        "source": "base",
+        "sourceStart": 0,
+        "frames": 2052
+      },
+      {
+        "index": 1,
+        "start": 34.2,
+        "end": 49.2,
+        "source": "geometry",
+        "sourceStart": 0,
+        "frames": 900
+      },
+      {
+        "index": 2,
+        "start": 49.2,
+        "end": 64.3,
+        "source": "base",
+        "sourceStart": 49.2,
+        "frames": 906
+      },
+      {
+        "index": 3,
+        "start": 64.3,
+        "end": 71.7,
+        "source": "sensation",
+        "sourceStart": 0,
+        "frames": 444
+      },
+      {
+        "index": 4,
+        "start": 71.7,
+        "end": 123.55,
+        "source": "base",
+        "sourceStart": 71.7,
+        "frames": 3111
+      },
+      {
+        "index": 5,
+        "start": 123.55,
+        "end": 152.9,
+        "source": "collapse",
+        "sourceStart": 0,
+        "frames": 1761
+      },
+      {
+        "index": 6,
+        "start": 152.9,
+        "end": 167,
+        "source": "execution",
+        "sourceStart": 0,
+        "frames": 846
+      },
+      {
+        "index": 7,
+        "start": 167,
+        "end": 182.3,
+        "source": "base",
+        "sourceStart": 167,
+        "frames": 918
+      },
+      {
+        "index": 8,
+        "start": 182.3,
+        "end": 186.15,
+        "source": "learning",
+        "sourceStart": 0,
+        "frames": 231
+      },
+      {
+        "index": 9,
+        "start": 186.15,
+        "end": 198.2,
+        "source": "love",
+        "sourceStart": 3.85,
+        "frames": 723
+      },
+      {
+        "index": 10,
+        "start": 198.2,
+        "end": 216.9,
+        "source": "base",
+        "sourceStart": 198.2,
+        "frames": 1122
+      }
+    ],
+    "totalFrames": 13014,
+    "newFrames": 2436,
+    "verification": [
+      {
+        "file": "output/worldme-v10-sensation.mp4",
+        "metadata": {
+          "programs": [],
+          "streams": [
+            {
+              "codec_name": "h264",
+              "codec_type": "video",
+              "width": 1920,
+              "height": 1080,
+              "r_frame_rate": "60/1",
+              "duration": "7.400000",
+              "nb_frames": "444"
+            },
+            {
+              "codec_name": "aac",
+              "codec_type": "audio",
+              "sample_rate": "48000",
+              "channels": 2,
+              "r_frame_rate": "0/0",
+              "duration": "7.400000",
+              "nb_frames": "348"
+            }
+          ],
+          "format": {
+            "duration": "7.400000",
+            "size": "25935574"
+          }
+        },
+        "fullDecode": "passed"
+      },
+      {
+        "file": "output/worldme-v10-collapse.mp4",
+        "metadata": {
+          "programs": [],
+          "streams": [
+            {
+              "codec_name": "h264",
+              "codec_type": "video",
+              "width": 1920,
+              "height": 1080,
+              "r_frame_rate": "60/1",
+              "duration": "29.350000",
+              "nb_frames": "1761"
+            },
+            {
+              "codec_name": "aac",
+              "codec_type": "audio",
+              "sample_rate": "48000",
+              "channels": 2,
+              "r_frame_rate": "0/0",
+              "duration": "29.350000",
+              "nb_frames": "1377"
+            }
+          ],
+          "format": {
+            "duration": "29.350000",
+            "size": "48125081"
+          }
+        },
+        "fullDecode": "passed"
+      },
+      {
+        "file": "output/worldme-v10-learning.mp4",
+        "metadata": {
+          "programs": [],
+          "streams": [
+            {
+              "codec_name": "h264",
+              "codec_type": "video",
+              "width": 1920,
+              "height": 1080,
+              "r_frame_rate": "60/1",
+              "duration": "3.850000",
+              "nb_frames": "231"
+            },
+            {
+              "codec_name": "aac",
+              "codec_type": "audio",
+              "sample_rate": "48000",
+              "channels": 2,
+              "r_frame_rate": "0/0",
+              "duration": "3.850000",
+              "nb_frames": "182"
+            }
+          ],
+          "format": {
+            "duration": "3.850000",
+            "size": "11124093"
+          }
+        },
+        "fullDecode": "passed"
+      },
+      {
+        "file": "output/worldme-v10-studies.mp4",
+        "metadata": {
+          "programs": [],
+          "streams": [
+            {
+              "codec_name": "h264",
+              "codec_type": "video",
+              "width": 1920,
+              "height": 1080,
+              "r_frame_rate": "60/1",
+              "start_time": "0.000000",
+              "duration": "40.600000",
+              "nb_frames": "2436"
+            },
+            {
+              "codec_name": "aac",
+              "codec_type": "audio",
+              "sample_rate": "48000",
+              "channels": 2,
+              "r_frame_rate": "0/0",
+              "start_time": "0.000000",
+              "duration": "40.600000",
+              "nb_frames": "1905"
+            }
+          ],
+          "format": {
+            "duration": "40.600000",
+            "size": "82520812"
+          }
+        },
+        "fullDecode": "passed"
+      },
+      {
+        "file": "output/worldme-v10-full.mp4",
+        "metadata": {
+          "programs": [],
+          "streams": [
+            {
+              "codec_name": "h264",
+              "codec_type": "video",
+              "width": 1920,
+              "height": 1080,
+              "r_frame_rate": "60/1",
+              "duration": "216.900000",
+              "nb_frames": "13014"
+            },
+            {
+              "codec_name": "aac",
+              "codec_type": "audio",
+              "sample_rate": "48000",
+              "channels": 2,
+              "r_frame_rate": "0/0",
+              "duration": "216.900000",
+              "nb_frames": "10169"
+            }
+          ],
+          "format": {
+            "duration": "216.900000",
+            "size": "527953515"
+          }
+        },
+        "fullDecode": "passed"
+      }
+    ],
+    "hashes": {
+      "src/worldme-v10/anim.js": "e7b8524cb198e938ce30e09f525a399a3d8255bdb9873167735c0e72acd1f249",
+      "src/worldme-v10/learning.json": "169208aa326f14e80248b9e2ebaadc8627586715a5d8fb0cb402e9b929e17fd3",
+      "src/worldme-v10/gradient.json": "ef5d4465ecad1206dc2b2e88aa6633967c94f7f413f7c2653af021fdb1003042",
+      "src/worldme-v8/full.wav": "7acaf15afdb2724704fe28fd6482987c5325f760b4bafdf425669a09916727b7"
+    }
+  },
+  "player": {
+    "passed": true,
+    "metadata": {
+      "duration": 216.9,
+      "width": 1920,
+      "height": 1080
+    },
+    "modeSwitch": true,
+    "seekAndPlayback": true,
+    "errors": []
+  }
+}

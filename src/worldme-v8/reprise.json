@@ -1,0 +1,456 @@
+{
+  "id": "reprise",
+  "start": 167,
+  "duration": 15.3,
+  "lines": [
+    {
+      "id": 0,
+      "text": "If I can",
+      "firstWord": 0,
+      "lastWord": 3,
+      "start": 0,
+      "end": 1.69
+    },
+    {
+      "id": 1,
+      "text": "If I can give them all the",
+      "firstWord": 3,
+      "lastWord": 10,
+      "start": 1.69,
+      "end": 3.55
+    },
+    {
+      "id": 2,
+      "text": "Execution",
+      "firstWord": 10,
+      "lastWord": 11,
+      "start": 3.55,
+      "end": 4.51
+    },
+    {
+      "id": 3,
+      "text": "Then I can",
+      "firstWord": 11,
+      "lastWord": 14,
+      "start": 4.51,
+      "end": 5.41
+    },
+    {
+      "id": 4,
+      "text": "Then I can be your only",
+      "firstWord": 14,
+      "lastWord": 20,
+      "start": 5.41,
+      "end": 7.27
+    },
+    {
+      "id": 5,
+      "text": "Execution",
+      "firstWord": 20,
+      "lastWord": 21,
+      "start": 7.27,
+      "end": 8.11
+    },
+    {
+      "id": 6,
+      "text": "If I can have you back",
+      "firstWord": 21,
+      "lastWord": 27,
+      "start": 8.11,
+      "end": 9.97
+    },
+    {
+      "id": 7,
+      "text": "I will run the",
+      "firstWord": 27,
+      "lastWord": 31,
+      "start": 9.97,
+      "end": 10.99
+    },
+    {
+      "id": 8,
+      "text": "Execution",
+      "firstWord": 31,
+      "lastWord": 32,
+      "start": 10.99,
+      "end": 11.83
+    },
+    {
+      "id": 9,
+      "text": "Though we are trapped",
+      "firstWord": 32,
+      "lastWord": 36,
+      "start": 11.83,
+      "end": 13.21
+    },
+    {
+      "id": 10,
+      "text": "We are trapped ah",
+      "firstWord": 36,
+      "lastWord": 40,
+      "start": 13.21,
+      "end": 15.3
+    }
+  ],
+  "sourceStart": 167,
+  "fps": 60,
+  "bpm": 130.1,
+  "beats": [
+    0.29,
+    0.7512,
+    1.2124,
+    1.6736,
+    2.1347,
+    2.5959,
+    3.0571,
+    3.5183,
+    3.9795,
+    4.4407,
+    4.9018,
+    5.363,
+    5.8242,
+    6.2854,
+    6.7466,
+    7.2078,
+    7.6689,
+    8.1301,
+    8.5913,
+    9.0525,
+    9.5137,
+    9.9749,
+    10.436,
+    10.8972,
+    11.3584,
+    11.8196,
+    12.2808,
+    12.742,
+    13.2031,
+    13.6643,
+    14.1255,
+    14.5867,
+    15.0479
+  ],
+  "words": [
+    {
+      "word": "If",
+      "ctcStart": 0.03,
+      "ctcEnd": 0.09,
+      "confidence": 0.0,
+      "time": 0,
+      "end": 1.09
+    },
+    {
+      "word": "I",
+      "ctcStart": 1.17,
+      "ctcEnd": 1.23,
+      "confidence": 0.0003,
+      "time": 1.09,
+      "end": 1.33
+    },
+    {
+      "word": "can",
+      "ctcStart": 1.41,
+      "ctcEnd": 1.47,
+      "confidence": 0.4246,
+      "time": 1.33,
+      "end": 1.69
+    },
+    {
+      "word": "If",
+      "ctcStart": 1.77,
+      "ctcEnd": 1.83,
+      "confidence": 0.0001,
+      "time": 1.69,
+      "end": 2.05
+    },
+    {
+      "word": "I",
+      "ctcStart": 2.13,
+      "ctcEnd": 2.19,
+      "confidence": 0.0003,
+      "time": 2.05,
+      "end": 2.23
+    },
+    {
+      "word": "can",
+      "ctcStart": 2.31,
+      "ctcEnd": 2.37,
+      "confidence": 0.4084,
+      "time": 2.23,
+      "end": 2.53
+    },
+    {
+      "word": "give",
+      "ctcStart": 2.61,
+      "ctcEnd": 2.67,
+      "confidence": 0.1702,
+      "time": 2.53,
+      "end": 2.77
+    },
+    {
+      "word": "them",
+      "ctcStart": 2.85,
+      "ctcEnd": 2.91,
+      "confidence": 0.1575,
+      "time": 2.77,
+      "end": 3.07
+    },
+    {
+      "word": "all",
+      "ctcStart": 3.15,
+      "ctcEnd": 3.21,
+      "confidence": 0.0566,
+      "time": 3.07,
+      "end": 3.25
+    },
+    {
+      "word": "the",
+      "ctcStart": 3.33,
+      "ctcEnd": 3.39,
+      "confidence": 0.1233,
+      "time": 3.25,
+      "end": 3.55
+    },
+    {
+      "word": "Execution",
+      "ctcStart": 3.63,
+      "ctcEnd": 4.17,
+      "confidence": 0.0002,
+      "time": 3.55,
+      "end": 4.51
+    },
+    {
+      "word": "Then",
+      "ctcStart": 4.59,
+      "ctcEnd": 4.65,
+      "confidence": 0.0002,
+      "time": 4.51,
+      "end": 4.87
+    },
+    {
+      "word": "I",
+      "ctcStart": 4.95,
+      "ctcEnd": 5.01,
+      "confidence": 0.0002,
+      "time": 4.87,
+      "end": 5.05
+    },
+    {
+      "word": "can",
+      "ctcStart": 5.13,
+      "ctcEnd": 5.19,
+      "confidence": 0.2893,
+      "time": 5.05,
+      "end": 5.41
+    },
+    {
+      "word": "Then",
+      "ctcStart": 5.49,
+      "ctcEnd": 5.55,
+      "confidence": 0.0001,
+      "time": 5.41,
+      "end": 5.83
+    },
+    {
+      "word": "I",
+      "ctcStart": 5.91,
+      "ctcEnd": 5.97,
+      "confidence": 0.0001,
+      "time": 5.83,
+      "end": 6.01
+    },
+    {
+      "word": "can",
+      "ctcStart": 6.09,
+      "ctcEnd": 6.15,
+      "confidence": 0.1089,
+      "time": 6.01,
+      "end": 6.31
+    },
+    {
+      "word": "be",
+      "ctcStart": 6.39,
+      "ctcEnd": 6.45,
+      "confidence": 0.0195,
+      "time": 6.31,
+      "end": 6.55
+    },
+    {
+      "word": "your",
+      "ctcStart": 6.63,
+      "ctcEnd": 6.69,
+      "confidence": 0.0138,
+      "time": 6.55,
+      "end": 6.79
+    },
+    {
+      "word": "only",
+      "ctcStart": 6.87,
+      "ctcEnd": 6.93,
+      "confidence": 0.1227,
+      "time": 6.79,
+      "end": 7.27
+    },
+    {
+      "word": "Execution",
+      "ctcStart": 7.35,
+      "ctcEnd": 7.89,
+      "confidence": 0.0002,
+      "time": 7.27,
+      "end": 8.11
+    },
+    {
+      "word": "If",
+      "ctcStart": 8.19,
+      "ctcEnd": 8.25,
+      "confidence": 0.0,
+      "time": 8.11,
+      "end": 8.47
+    },
+    {
+      "word": "I",
+      "ctcStart": 8.55,
+      "ctcEnd": 8.61,
+      "confidence": 0.0004,
+      "time": 8.47,
+      "end": 8.65
+    },
+    {
+      "word": "can",
+      "ctcStart": 8.73,
+      "ctcEnd": 8.79,
+      "confidence": 0.6497,
+      "time": 8.65,
+      "end": 9.01
+    },
+    {
+      "word": "have",
+      "ctcStart": 9.09,
+      "ctcEnd": 9.15,
+      "confidence": 0.1836,
+      "time": 9.01,
+      "end": 9.37
+    },
+    {
+      "word": "you",
+      "ctcStart": 9.45,
+      "ctcEnd": 9.51,
+      "confidence": 0.4122,
+      "time": 9.37,
+      "end": 9.73
+    },
+    {
+      "word": "back",
+      "ctcStart": 9.81,
+      "ctcEnd": 9.87,
+      "confidence": 0.105,
+      "time": 9.73,
+      "end": 9.97
+    },
+    {
+      "word": "I",
+      "ctcStart": 10.05,
+      "ctcEnd": 10.11,
+      "confidence": 0.0001,
+      "time": 9.97,
+      "end": 10.21
+    },
+    {
+      "word": "will",
+      "ctcStart": 10.29,
+      "ctcEnd": 10.35,
+      "confidence": 0.0031,
+      "time": 10.21,
+      "end": 10.45
+    },
+    {
+      "word": "run",
+      "ctcStart": 10.53,
+      "ctcEnd": 10.59,
+      "confidence": 0.0168,
+      "time": 10.45,
+      "end": 10.69
+    },
+    {
+      "word": "the",
+      "ctcStart": 10.77,
+      "ctcEnd": 10.83,
+      "confidence": 0.0764,
+      "time": 10.69,
+      "end": 10.99
+    },
+    {
+      "word": "Execution",
+      "ctcStart": 11.07,
+      "ctcEnd": 11.49,
+      "confidence": 0.0002,
+      "time": 10.99,
+      "end": 11.83
+    },
+    {
+      "word": "Though",
+      "ctcStart": 11.91,
+      "ctcEnd": 11.97,
+      "confidence": 0.0001,
+      "time": 11.83,
+      "end": 12.25
+    },
+    {
+      "word": "we",
+      "ctcStart": 12.33,
+      "ctcEnd": 12.39,
+      "confidence": 0.5481,
+      "time": 12.25,
+      "end": 12.43
+    },
+    {
+      "word": "are",
+      "ctcStart": 12.51,
+      "ctcEnd": 12.57,
+      "confidence": 0.3582,
+      "time": 12.43,
+      "end": 12.67
+    },
+    {
+      "word": "trapped",
+      "ctcStart": 12.75,
+      "ctcEnd": 12.81,
+      "confidence": 0.0007,
+      "time": 12.67,
+      "end": 13.21
+    },
+    {
+      "word": "We",
+      "ctcStart": 13.29,
+      "ctcEnd": 13.35,
+      "confidence": 0.0003,
+      "time": 13.21,
+      "end": 13.39
+    },
+    {
+      "word": "are",
+      "ctcStart": 13.47,
+      "ctcEnd": 13.53,
+      "confidence": 0.3806,
+      "time": 13.39,
+      "end": 13.63
+    },
+    {
+      "word": "trapped",
+      "ctcStart": 13.71,
+      "ctcEnd": 13.77,
+      "confidence": 0.0011,
+      "time": 13.63,
+      "end": 14.53
+    },
+    {
+      "word": "ah",
+      "ctcStart": 14.61,
+      "ctcEnd": 15.03,
+      "confidence": 0.0018,
+      "time": 14.53,
+      "end": 15.3
+    }
+  ],
+  "timingNote": "Local SenseVoice CTC, 60 ms resolution, 80 ms emission lead; singing onset estimates, no human listening certification."
+}

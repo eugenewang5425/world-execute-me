@@ -1,0 +1,1617 @@
+{
+  "file": ".\\output\\worldme-v13-full-4k.mp4",
+  "fingerprint": "5be2af09d91146ba45ac4018e9bbce27411e0422c15f4e65841c48536a48b837",
+  "nativeSource": true,
+  "meta": {
+    "programs": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 3840,
+        "height": 2160,
+        "r_frame_rate": "60/1",
+        "duration": "216.900000",
+        "nb_frames": "13014"
+      },
+      {
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "r_frame_rate": "0/0",
+        "duration": "216.900000",
+        "nb_frames": "10169"
+      }
+    ],
+    "format": {
+      "duration": "216.900000",
+      "size": "1426028995",
+      "bit_rate": "52596735"
+    }
+  },
+  "decode": "passed",
+  "workers": 3,
+  "reports": [
+    {
+      "film": "worldme-v13-opening",
+      "sourceFrame": 0,
+      "startFrame": 0,
+      "frames": 2052,
+      "file": ".\\output\\v13-4k\\part-00.mp4",
+      "fingerprint": "5be2af09d91146ba45ac4018e9bbce27411e0422c15f4e65841c48536a48b837",
+      "width": 3840,
+      "height": 2160,
+      "proof": {
+        "width": 3840,
+        "height": 2160,
+        "surfaces": [
+          {
+            "logicalWidth": 1920,
+            "logicalHeight": 1080,
+            "width": 3840,
+            "height": 2160,
+            "type": "2d"
+          },
+          {
+            "logicalWidth": 1920,
+            "logicalHeight": 1080,
+            "width": 3840,
+            "height": 2160,
+            "type": "2d"
+          },
+          {
+            "logicalWidth": 1920,
+            "logicalHeight": 1080,
+            "width": 3840,
+            "height": 2160,
+            "type": "webgl2",
+            "drawingBufferWidth": 3840,
+            "drawingBufferHeight": 2160
+          },
+          {
+            "logicalWidth": 1024,
+            "logicalHeight": 512,
+            "width": 2048,
+            "height": 1024,
+            "type": "2d"
+          }
+        ],
+        "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 Laptop GPU (0x00002D58) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+      },
+      "surfaces": [
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "webgl2",
+          "drawingBufferWidth": 3840,
+          "drawingBufferHeight": 2160
+        },
+        {
+          "logicalWidth": 1024,
+          "logicalHeight": 512,
+          "width": 2048,
+          "height": 1024,
+          "type": "2d"
+        }
+      ],
+      "postFilter": "",
+      "elapsedSeconds": 113.473,
+      "meta": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 3840,
+            "height": 2160,
+            "r_frame_rate": "60/1",
+            "duration": "34.200000",
+            "nb_frames": "2052"
+          }
+        ],
+        "format": {
+          "duration": "34.200000",
+          "size": "239398716",
+          "bit_rate": "55999699"
+        }
+      }
+    },
+    {
+      "film": "worldme-v13-geometry",
+      "sourceFrame": 0,
+      "startFrame": 2052,
+      "frames": 1206,
+      "file": ".\\output\\v13-4k\\part-01.mp4",
+      "fingerprint": "5be2af09d91146ba45ac4018e9bbce27411e0422c15f4e65841c48536a48b837",
+      "width": 3840,
+      "height": 2160,
+      "proof": {
+        "width": 3840,
+        "height": 2160,
+        "surfaces": [
+          {
+            "logicalWidth": 1920,
+            "logicalHeight": 1080,
+            "width": 3840,
+            "height": 2160,
+            "type": "2d"
+          },
+          {
+            "logicalWidth": 1920,
+            "logicalHeight": 1080,
+            "width": 3840,
+            "height": 2160,
+            "type": "2d"
+          },
+          {
+            "logicalWidth": 1920,
+            "logicalHeight": 1080,
+            "width": 3840,
+            "height": 2160,
+            "type": "webgl2",
+            "drawingBufferWidth": 3840,
+            "drawingBufferHeight": 2160
+          },
+          {
+            "logicalWidth": 1024,
+            "logicalHeight": 512,
+            "width": 2048,
+            "height": 1024,
+            "type": "2d"
+          }
+        ],
+        "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 Laptop GPU (0x00002D58) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+      },
+      "surfaces": [
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "webgl2",
+          "drawingBufferWidth": 3840,
+          "drawingBufferHeight": 2160
+        },
+        {
+          "logicalWidth": 1024,
+          "logicalHeight": 512,
+          "width": 2048,
+          "height": 1024,
+          "type": "2d"
+        }
+      ],
+      "postFilter": "",
+      "elapsedSeconds": 24.885,
+      "meta": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 3840,
+            "height": 2160,
+            "r_frame_rate": "60/1",
+            "duration": "20.100000",
+            "nb_frames": "1206"
+          }
+        ],
+        "format": {
+          "duration": "20.100000",
+          "size": "45259650",
+          "bit_rate": "18013791"
+        }
+      }
+    },
+    {
+      "film": "worldme-v11-geometry",
+      "sourceFrame": 1206,
+      "startFrame": 3258,
+      "frames": 66,
+      "file": ".\\output\\v13-4k\\part-02.mp4",
+      "fingerprint": "5be2af09d91146ba45ac4018e9bbce27411e0422c15f4e65841c48536a48b837",
+      "width": 3840,
+      "height": 2160,
+      "proof": {
+        "width": 3840,
+        "height": 2160,
+        "surfaces": [
+          {
+            "logicalWidth": 1920,
+            "logicalHeight": 1080,
+            "width": 3840,
+            "height": 2160,
+            "type": "2d"
+          },
+          {
+            "logicalWidth": 1920,
+            "logicalHeight": 1080,
+            "width": 3840,
+            "height": 2160,
+            "type": "webgl2",
+            "drawingBufferWidth": 3840,
+            "drawingBufferHeight": 2160
+          },
+          {
+            "logicalWidth": 1024,
+            "logicalHeight": 512,
+            "width": 2048,
+            "height": 1024,
+            "type": "2d"
+          }
+        ],
+        "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 Laptop GPU (0x00002D58) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+      },
+      "surfaces": [
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "webgl2",
+          "drawingBufferWidth": 3840,
+          "drawingBufferHeight": 2160
+        },
+        {
+          "logicalWidth": 1024,
+          "logicalHeight": 512,
+          "width": 2048,
+          "height": 1024,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "webgl2",
+          "drawingBufferWidth": 3840,
+          "drawingBufferHeight": 2160
+        },
+        {
+          "logicalWidth": 1024,
+          "logicalHeight": 512,
+          "width": 2048,
+          "height": 1024,
+          "type": "2d"
+        }
+      ],
+      "postFilter": "zoompan=z='1+0.036*(min(1,0.72*(1-(on-26)/12)*between(on,26,37)+0.72*(1-(on-47)/12)*between(on,47,58)))':x='iw/2-iw/(2*zoom)-28*sin((on+3258)*2.3)*(min(1,0.72*(1-(on-26)/12)*between(on,26,37)+0.72*(1-(on-47)/12)*between(on,47,58)))/zoom':y='ih/2-ih/(2*zoom)-18*cos((on+3258)*1.7)*(min(1,0.72*(1-(on-26)/12)*between(on,26,37)+0.72*(1-(on-47)/12)*between(on,47,58)))/zoom':d=1:s=3840x2160:fps=60",
+      "elapsedSeconds": 3.604,
+      "meta": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 3840,
+            "height": 2160,
+            "r_frame_rate": "60/1",
+            "duration": "1.100000",
+            "nb_frames": "66"
+          }
+        ],
+        "format": {
+          "duration": "1.100000",
+          "size": "15565782",
+          "bit_rate": "113205687"
+        }
+      }
+    },
+    {
+      "film": "worldme-v8",
+      "sourceFrame": 3324,
+      "startFrame": 3324,
+      "frames": 534,
+      "file": ".\\output\\v13-4k\\part-03.mp4",
+      "fingerprint": "5be2af09d91146ba45ac4018e9bbce27411e0422c15f4e65841c48536a48b837",
+      "width": 3840,
+      "height": 2160,
+      "proof": {
+        "width": 3840,
+        "height": 2160,
+        "surfaces": [
+          {
+            "logicalWidth": 1920,
+            "logicalHeight": 1080,
+            "width": 3840,
+            "height": 2160,
+            "type": "2d"
+          },
+          {
+            "logicalWidth": 1920,
+            "logicalHeight": 1080,
+            "width": 3840,
+            "height": 2160,
+            "type": "webgl2",
+            "drawingBufferWidth": 3840,
+            "drawingBufferHeight": 2160
+          },
+          {
+            "logicalWidth": 1024,
+            "logicalHeight": 512,
+            "width": 2048,
+            "height": 1024,
+            "type": "2d"
+          }
+        ],
+        "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 Laptop GPU (0x00002D58) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+      },
+      "surfaces": [
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "webgl2",
+          "drawingBufferWidth": 3840,
+          "drawingBufferHeight": 2160
+        },
+        {
+          "logicalWidth": 1024,
+          "logicalHeight": 512,
+          "width": 2048,
+          "height": 1024,
+          "type": "2d"
+        }
+      ],
+      "postFilter": "zoompan=z='1+0.036*(min(1,0.72*(1-(on-17)/12)*between(on,17,28)+0.72*(1-(on-35)/12)*between(on,35,46)+0.72*(1-(on-410)/12)*between(on,410,421)+0.72*(1-(on-424)/12)*between(on,424,435)+0.72*(1-(on-464)/12)*between(on,464,475)+0.72*(1-(on-478)/12)*between(on,478,489)))':x='iw/2-iw/(2*zoom)-28*sin((on+3324)*2.3)*(min(1,0.72*(1-(on-17)/12)*between(on,17,28)+0.72*(1-(on-35)/12)*between(on,35,46)+0.72*(1-(on-410)/12)*between(on,410,421)+0.72*(1-(on-424)/12)*between(on,424,435)+0.72*(1-(on-464)/12)*between(on,464,475)+0.72*(1-(on-478)/12)*between(on,478,489)))/zoom':y='ih/2-ih/(2*zoom)-18*cos((on+3324)*1.7)*(min(1,0.72*(1-(on-17)/12)*between(on,17,28)+0.72*(1-(on-35)/12)*between(on,35,46)+0.72*(1-(on-410)/12)*between(on,410,421)+0.72*(1-(on-424)/12)*between(on,424,435)+0.72*(1-(on-464)/12)*between(on,464,475)+0.72*(1-(on-478)/12)*between(on,478,489)))/zoom':d=1:s=3840x2160:fps=60",
+      "elapsedSeconds": 22.774,
+      "meta": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 3840,
+            "height": 2160,
+            "r_frame_rate": "60/1",
+            "duration": "8.900000",
+            "nb_frames": "534"
+          }
+        ],
+        "format": {
+          "duration": "8.900000",
+          "size": "100087939",
+          "bit_rate": "89966686"
+        }
+      }
+    },
+    {
+      "film": "worldme-v11-sensation",
+      "sourceFrame": 0,
+      "startFrame": 3858,
+      "frames": 444,
+      "file": ".\\output\\v13-4k\\part-04.mp4",
+      "fingerprint": "5be2af09d91146ba45ac4018e9bbce27411e0422c15f4e65841c48536a48b837",
+      "width": 3840,
+      "height": 2160,
+      "proof": {
+        "width": 3840,
+        "height": 2160,
+        "surfaces": [
+          {
+            "logicalWidth": 1920,
+            "logicalHeight": 1080,
+            "width": 3840,
+            "height": 2160,
+            "type": "2d"
+          },
+          {
+            "logicalWidth": 1920,
+            "logicalHeight": 1080,
+            "width": 3840,
+            "height": 2160,
+            "type": "webgl2",
+            "drawingBufferWidth": 3840,
+            "drawingBufferHeight": 2160
+          },
+          {
+            "logicalWidth": 1024,
+            "logicalHeight": 512,
+            "width": 2048,
+            "height": 1024,
+            "type": "2d"
+          }
+        ],
+        "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 Laptop GPU (0x00002D58) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+      },
+      "surfaces": [
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "webgl2",
+          "drawingBufferWidth": 3840,
+          "drawingBufferHeight": 2160
+        },
+        {
+          "logicalWidth": 1024,
+          "logicalHeight": 512,
+          "width": 2048,
+          "height": 1024,
+          "type": "2d"
+        }
+      ],
+      "postFilter": "zoompan=z='1+0.036*(min(1,0.72*(1-(on-4)/12)*between(on,4,15)+0.72*(1-(on-22)/12)*between(on,22,33)+0.72*(1-(on-37)/12)*between(on,37,48)+0.72*(1-(on-58)/12)*between(on,58,69)+0.72*(1-(on-80)/12)*between(on,80,91)+0.72*(1-(on-91)/12)*between(on,91,102)+0.72*(1-(on-227)/12)*between(on,227,238)+0.72*(1-(on-249)/12)*between(on,249,260)+0.72*(1-(on-263)/12)*between(on,263,274)+0.72*(1-(on-281)/12)*between(on,281,292)+0.72*(1-(on-303)/12)*between(on,303,314)+0.72*(1-(on-317)/12)*between(on,317,328)+0.72*(1-(on-443)/12)*between(on,443,454)))':x='iw/2-iw/(2*zoom)-28*sin((on+3858)*2.3)*(min(1,0.72*(1-(on-4)/12)*between(on,4,15)+0.72*(1-(on-22)/12)*between(on,22,33)+0.72*(1-(on-37)/12)*between(on,37,48)+0.72*(1-(on-58)/12)*between(on,58,69)+0.72*(1-(on-80)/12)*between(on,80,91)+0.72*(1-(on-91)/12)*between(on,91,102)+0.72*(1-(on-227)/12)*between(on,227,238)+0.72*(1-(on-249)/12)*between(on,249,260)+0.72*(1-(on-263)/12)*between(on,263,274)+0.72*(1-(on-281)/12)*between(on,281,292)+0.72*(1-(on-303)/12)*between(on,303,314)+0.72*(1-(on-317)/12)*between(on,317,328)+0.72*(1-(on-443)/12)*between(on,443,454)))/zoom':y='ih/2-ih/(2*zoom)-18*cos((on+3858)*1.7)*(min(1,0.72*(1-(on-4)/12)*between(on,4,15)+0.72*(1-(on-22)/12)*between(on,22,33)+0.72*(1-(on-37)/12)*between(on,37,48)+0.72*(1-(on-58)/12)*between(on,58,69)+0.72*(1-(on-80)/12)*between(on,80,91)+0.72*(1-(on-91)/12)*between(on,91,102)+0.72*(1-(on-227)/12)*between(on,227,238)+0.72*(1-(on-249)/12)*between(on,249,260)+0.72*(1-(on-263)/12)*between(on,263,274)+0.72*(1-(on-281)/12)*between(on,281,292)+0.72*(1-(on-303)/12)*between(on,303,314)+0.72*(1-(on-317)/12)*between(on,317,328)+0.72*(1-(on-443)/12)*between(on,443,454)))/zoom':d=1:s=3840x2160:fps=60",
+      "elapsedSeconds": 13.576,
+      "meta": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 3840,
+            "height": 2160,
+            "r_frame_rate": "60/1",
+            "duration": "7.400000",
+            "nb_frames": "444"
+          }
+        ],
+        "format": {
+          "duration": "7.400000",
+          "size": "51504043",
+          "bit_rate": "55680046"
+        }
+      }
+    },
+    {
+      "film": "worldme-v8",
+      "sourceFrame": 4302,
+      "startFrame": 4302,
+      "frames": 1332,
+      "file": ".\\output\\v13-4k\\part-05.mp4",
+      "fingerprint": "5be2af09d91146ba45ac4018e9bbce27411e0422c15f4e65841c48536a48b837",
+      "width": 3840,
+      "height": 2160,
+      "proof": {
+        "width": 3840,
+        "height": 2160,
+        "surfaces": [
+          {
+            "logicalWidth": 1920,
+            "logicalHeight": 1080,
+            "width": 3840,
+            "height": 2160,
+            "type": "2d"
+          },
+          {
+            "logicalWidth": 1920,
+            "logicalHeight": 1080,
+            "width": 3840,
+            "height": 2160,
+            "type": "webgl2",
+            "drawingBufferWidth": 3840,
+            "drawingBufferHeight": 2160
+          },
+          {
+            "logicalWidth": 1024,
+            "logicalHeight": 512,
+            "width": 2048,
+            "height": 1024,
+            "type": "2d"
+          }
+        ],
+        "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 Laptop GPU (0x00002D58) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+      },
+      "surfaces": [
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "webgl2",
+          "drawingBufferWidth": 3840,
+          "drawingBufferHeight": 2160
+        },
+        {
+          "logicalWidth": 1024,
+          "logicalHeight": 512,
+          "width": 2048,
+          "height": 1024,
+          "type": "2d"
+        }
+      ],
+      "postFilter": "zoompan=z='1+0.036*(min(1,0.72*(1-(on--1)/12)*between(on,-1,10)+0.72*(1-(on-25)/12)*between(on,25,36)+0.72*(1-(on-39)/12)*between(on,39,50)+1*(1-(on-172)/12)*between(on,172,183)+0.72*(1-(on-280)/12)*between(on,280,291)+0.72*(1-(on-334)/12)*between(on,334,345)+0.72*(1-(on-363)/12)*between(on,363,374)))':x='iw/2-iw/(2*zoom)-28*sin((on+4302)*2.3)*(min(1,0.72*(1-(on--1)/12)*between(on,-1,10)+0.72*(1-(on-25)/12)*between(on,25,36)+0.72*(1-(on-39)/12)*between(on,39,50)+1*(1-(on-172)/12)*between(on,172,183)+0.72*(1-(on-280)/12)*between(on,280,291)+0.72*(1-(on-334)/12)*between(on,334,345)+0.72*(1-(on-363)/12)*between(on,363,374)))/zoom':y='ih/2-ih/(2*zoom)-18*cos((on+4302)*1.7)*(min(1,0.72*(1-(on--1)/12)*between(on,-1,10)+0.72*(1-(on-25)/12)*between(on,25,36)+0.72*(1-(on-39)/12)*between(on,39,50)+1*(1-(on-172)/12)*between(on,172,183)+0.72*(1-(on-280)/12)*between(on,280,291)+0.72*(1-(on-334)/12)*between(on,334,345)+0.72*(1-(on-363)/12)*between(on,363,374)))/zoom':d=1:s=3840x2160:fps=60",
+      "elapsedSeconds": 54.735,
+      "meta": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 3840,
+            "height": 2160,
+            "r_frame_rate": "60/1",
+            "duration": "22.200000",
+            "nb_frames": "1332"
+          }
+        ],
+        "format": {
+          "duration": "22.200000",
+          "size": "155653749",
+          "bit_rate": "56091441"
+        }
+      }
+    },
+    {
+      "film": "worldme-v11-roles",
+      "sourceFrame": 0,
+      "startFrame": 5634,
+      "frames": 879,
+      "file": ".\\output\\v13-4k\\part-06.mp4",
+      "fingerprint": "5be2af09d91146ba45ac4018e9bbce27411e0422c15f4e65841c48536a48b837",
+      "width": 3840,
+      "height": 2160,
+      "proof": {
+        "width": 3840,
+        "height": 2160,
+        "surfaces": [
+          {
+            "logicalWidth": 1920,
+            "logicalHeight": 1080,
+            "width": 3840,
+            "height": 2160,
+            "type": "2d"
+          },
+          {
+            "logicalWidth": 1920,
+            "logicalHeight": 1080,
+            "width": 3840,
+            "height": 2160,
+            "type": "webgl2",
+            "drawingBufferWidth": 3840,
+            "drawingBufferHeight": 2160
+          },
+          {
+            "logicalWidth": 1024,
+            "logicalHeight": 512,
+            "width": 2048,
+            "height": 1024,
+            "type": "2d"
+          }
+        ],
+        "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 Laptop GPU (0x00002D58) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+      },
+      "surfaces": [
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "webgl2",
+          "drawingBufferWidth": 3840,
+          "drawingBufferHeight": 2160
+        },
+        {
+          "logicalWidth": 1024,
+          "logicalHeight": 512,
+          "width": 2048,
+          "height": 1024,
+          "type": "2d"
+        }
+      ],
+      "postFilter": "zoompan=z='1+0.036*(min(1,0.72*(1-(on-751)/12)*between(on,751,762)+0.72*(1-(on-772)/12)*between(on,772,783)+0.72*(1-(on-808)/12)*between(on,808,819)+0.72*(1-(on-823)/12)*between(on,823,834)))':x='iw/2-iw/(2*zoom)-28*sin((on+5634)*2.3)*(min(1,0.72*(1-(on-751)/12)*between(on,751,762)+0.72*(1-(on-772)/12)*between(on,772,783)+0.72*(1-(on-808)/12)*between(on,808,819)+0.72*(1-(on-823)/12)*between(on,823,834)))/zoom':y='ih/2-ih/(2*zoom)-18*cos((on+5634)*1.7)*(min(1,0.72*(1-(on-751)/12)*between(on,751,762)+0.72*(1-(on-772)/12)*between(on,772,783)+0.72*(1-(on-808)/12)*between(on,808,819)+0.72*(1-(on-823)/12)*between(on,823,834)))/zoom':d=1:s=3840x2160:fps=60",
+      "elapsedSeconds": 23.989,
+      "meta": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 3840,
+            "height": 2160,
+            "r_frame_rate": "60/1",
+            "duration": "14.650000",
+            "nb_frames": "879"
+          }
+        ],
+        "format": {
+          "duration": "14.650000",
+          "size": "38071516",
+          "bit_rate": "20789906"
+        }
+      }
+    },
+    {
+      "film": "worldme-v8",
+      "sourceFrame": 6513,
+      "startFrame": 6513,
+      "frames": 900,
+      "file": ".\\output\\v13-4k\\part-07.mp4",
+      "fingerprint": "5be2af09d91146ba45ac4018e9bbce27411e0422c15f4e65841c48536a48b837",
+      "width": 3840,
+      "height": 2160,
+      "proof": {
+        "width": 3840,
+        "height": 2160,
+        "surfaces": [
+          {
+            "logicalWidth": 1920,
+            "logicalHeight": 1080,
+            "width": 3840,
+            "height": 2160,
+            "type": "2d"
+          },
+          {
+            "logicalWidth": 1920,
+            "logicalHeight": 1080,
+            "width": 3840,
+            "height": 2160,
+            "type": "webgl2",
+            "drawingBufferWidth": 3840,
+            "drawingBufferHeight": 2160
+          },
+          {
+            "logicalWidth": 1024,
+            "logicalHeight": 512,
+            "width": 2048,
+            "height": 1024,
+            "type": "2d"
+          }
+        ],
+        "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 Laptop GPU (0x00002D58) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+      },
+      "surfaces": [
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "webgl2",
+          "drawingBufferWidth": 3840,
+          "drawingBufferHeight": 2160
+        },
+        {
+          "logicalWidth": 1024,
+          "logicalHeight": 512,
+          "width": 2048,
+          "height": 1024,
+          "type": "2d"
+        }
+      ],
+      "postFilter": "zoompan=z='1+0.036*(min(1,0.72*(1-(on-8)/12)*between(on,8,19)+0.72*(1-(on-26)/12)*between(on,26,37)+0.72*(1-(on-40)/12)*between(on,40,51)+0.72*(1-(on-62)/12)*between(on,62,73)+0.72*(1-(on-83)/12)*between(on,83,94)+0.72*(1-(on-94)/12)*between(on,94,105)+0.72*(1-(on-227)/12)*between(on,227,238)+0.72*(1-(on-253)/12)*between(on,253,264)+0.72*(1-(on-263)/12)*between(on,263,274)+0.72*(1-(on-285)/12)*between(on,285,296)+0.72*(1-(on-310)/12)*between(on,310,321)+0.72*(1-(on-321)/12)*between(on,321,332)+0.72*(1-(on-469)/12)*between(on,469,480)+0.72*(1-(on-483)/12)*between(on,483,494)+0.72*(1-(on-505)/12)*between(on,505,516)+0.72*(1-(on-523)/12)*between(on,523,534)+0.72*(1-(on-541)/12)*between(on,541,552)+0.72*(1-(on-562)/12)*between(on,562,573)+0.72*(1-(on-580)/12)*between(on,580,591)+0.72*(1-(on-598)/12)*between(on,598,609)+0.72*(1-(on-620)/12)*between(on,620,631)+0.72*(1-(on-634)/12)*between(on,634,645)+0.72*(1-(on-652)/12)*between(on,652,663)+0.72*(1-(on-674)/12)*between(on,674,685)+0.72*(1-(on-695)/12)*between(on,695,706)+0.72*(1-(on-710)/12)*between(on,710,721)+0.72*(1-(on-728)/12)*between(on,728,739)+0.72*(1-(on-746)/12)*between(on,746,757)+0.72*(1-(on-764)/12)*between(on,764,775)+0.72*(1-(on-778)/12)*between(on,778,789)))':x='iw/2-iw/(2*zoom)-28*sin((on+6513)*2.3)*(min(1,0.72*(1-(on-8)/12)*between(on,8,19)+0.72*(1-(on-26)/12)*between(on,26,37)+0.72*(1-(on-40)/12)*between(on,40,51)+0.72*(1-(on-62)/12)*between(on,62,73)+0.72*(1-(on-83)/12)*between(on,83,94)+0.72*(1-(on-94)/12)*between(on,94,105)+0.72*(1-(on-227)/12)*between(on,227,238)+0.72*(1-(on-253)/12)*between(on,253,264)+0.72*(1-(on-263)/12)*between(on,263,274)+0.72*(1-(on-285)/12)*between(on,285,296)+0.72*(1-(on-310)/12)*between(on,310,321)+0.72*(1-(on-321)/12)*between(on,321,332)+0.72*(1-(on-469)/12)*between(on,469,480)+0.72*(1-(on-483)/12)*between(on,483,494)+0.72*(1-(on-505)/12)*between(on,505,516)+0.72*(1-(on-523)/12)*between(on,523,534)+0.72*(1-(on-541)/12)*between(on,541,552)+0.72*(1-(on-562)/12)*between(on,562,573)+0.72*(1-(on-580)/12)*between(on,580,591)+0.72*(1-(on-598)/12)*between(on,598,609)+0.72*(1-(on-620)/12)*between(on,620,631)+0.72*(1-(on-634)/12)*between(on,634,645)+0.72*(1-(on-652)/12)*between(on,652,663)+0.72*(1-(on-674)/12)*between(on,674,685)+0.72*(1-(on-695)/12)*between(on,695,706)+0.72*(1-(on-710)/12)*between(on,710,721)+0.72*(1-(on-728)/12)*between(on,728,739)+0.72*(1-(on-746)/12)*between(on,746,757)+0.72*(1-(on-764)/12)*between(on,764,775)+0.72*(1-(on-778)/12)*between(on,778,789)))/zoom':y='ih/2-ih/(2*zoom)-18*cos((on+6513)*1.7)*(min(1,0.72*(1-(on-8)/12)*between(on,8,19)+0.72*(1-(on-26)/12)*between(on,26,37)+0.72*(1-(on-40)/12)*between(on,40,51)+0.72*(1-(on-62)/12)*between(on,62,73)+0.72*(1-(on-83)/12)*between(on,83,94)+0.72*(1-(on-94)/12)*between(on,94,105)+0.72*(1-(on-227)/12)*between(on,227,238)+0.72*(1-(on-253)/12)*between(on,253,264)+0.72*(1-(on-263)/12)*between(on,263,274)+0.72*(1-(on-285)/12)*between(on,285,296)+0.72*(1-(on-310)/12)*between(on,310,321)+0.72*(1-(on-321)/12)*between(on,321,332)+0.72*(1-(on-469)/12)*between(on,469,480)+0.72*(1-(on-483)/12)*between(on,483,494)+0.72*(1-(on-505)/12)*between(on,505,516)+0.72*(1-(on-523)/12)*between(on,523,534)+0.72*(1-(on-541)/12)*between(on,541,552)+0.72*(1-(on-562)/12)*between(on,562,573)+0.72*(1-(on-580)/12)*between(on,580,591)+0.72*(1-(on-598)/12)*between(on,598,609)+0.72*(1-(on-620)/12)*between(on,620,631)+0.72*(1-(on-634)/12)*between(on,634,645)+0.72*(1-(on-652)/12)*between(on,652,663)+0.72*(1-(on-674)/12)*between(on,674,685)+0.72*(1-(on-695)/12)*between(on,695,706)+0.72*(1-(on-710)/12)*between(on,710,721)+0.72*(1-(on-728)/12)*between(on,728,739)+0.72*(1-(on-746)/12)*between(on,746,757)+0.72*(1-(on-764)/12)*between(on,764,775)+0.72*(1-(on-778)/12)*between(on,778,789)))/zoom':d=1:s=3840x2160:fps=60",
+      "elapsedSeconds": 44.536,
+      "meta": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 3840,
+            "height": 2160,
+            "r_frame_rate": "60/1",
+            "duration": "15.000000",
+            "nb_frames": "900"
+          }
+        ],
+        "format": {
+          "duration": "15.000000",
+          "size": "180045692",
+          "bit_rate": "96024369"
+        }
+      }
+    },
+    {
+      "film": "worldme-v10-collapse",
+      "sourceFrame": 0,
+      "startFrame": 7413,
+      "frames": 225,
+      "file": ".\\output\\v13-4k\\part-08.mp4",
+      "fingerprint": "5be2af09d91146ba45ac4018e9bbce27411e0422c15f4e65841c48536a48b837",
+      "width": 3840,
+      "height": 2160,
+      "proof": {
+        "width": 3840,
+        "height": 2160,
+        "surfaces": [
+          {
+            "logicalWidth": 1920,
+            "logicalHeight": 1080,
+            "width": 3840,
+            "height": 2160,
+            "type": "2d"
+          },
+          {
+            "logicalWidth": 1920,
+            "logicalHeight": 1080,
+            "width": 3840,
+            "height": 2160,
+            "type": "webgl2",
+            "drawingBufferWidth": 3840,
+            "drawingBufferHeight": 2160
+          },
+          {
+            "logicalWidth": 1024,
+            "logicalHeight": 512,
+            "width": 2048,
+            "height": 1024,
+            "type": "2d"
+          }
+        ],
+        "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 Laptop GPU (0x00002D58) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+      },
+      "surfaces": [
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "webgl2",
+          "drawingBufferWidth": 3840,
+          "drawingBufferHeight": 2160
+        },
+        {
+          "logicalWidth": 1024,
+          "logicalHeight": 512,
+          "width": 2048,
+          "height": 1024,
+          "type": "2d"
+        }
+      ],
+      "postFilter": "zoompan=z='1+0.036*(min(1,0.72*(1-(on-1)/12)*between(on,1,12)+0.72*(1-(on-15)/12)*between(on,15,26)+0.72*(1-(on-26)/12)*between(on,26,37)+0.72*(1-(on-47)/12)*between(on,47,58)+0.72*(1-(on-73)/12)*between(on,73,84)+0.72*(1-(on-83)/12)*between(on,83,94)+0.72*(1-(on-220)/12)*between(on,220,231)))':x='iw/2-iw/(2*zoom)-28*sin((on+7413)*2.3)*(min(1,0.72*(1-(on-1)/12)*between(on,1,12)+0.72*(1-(on-15)/12)*between(on,15,26)+0.72*(1-(on-26)/12)*between(on,26,37)+0.72*(1-(on-47)/12)*between(on,47,58)+0.72*(1-(on-73)/12)*between(on,73,84)+0.72*(1-(on-83)/12)*between(on,83,94)+0.72*(1-(on-220)/12)*between(on,220,231)))/zoom':y='ih/2-ih/(2*zoom)-18*cos((on+7413)*1.7)*(min(1,0.72*(1-(on-1)/12)*between(on,1,12)+0.72*(1-(on-15)/12)*between(on,15,26)+0.72*(1-(on-26)/12)*between(on,26,37)+0.72*(1-(on-47)/12)*between(on,47,58)+0.72*(1-(on-73)/12)*between(on,73,84)+0.72*(1-(on-83)/12)*between(on,83,94)+0.72*(1-(on-220)/12)*between(on,220,231)))/zoom':d=1:s=3840x2160:fps=60",
+      "elapsedSeconds": 5.234,
+      "meta": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 3840,
+            "height": 2160,
+            "r_frame_rate": "60/1",
+            "duration": "3.750000",
+            "nb_frames": "225"
+          }
+        ],
+        "format": {
+          "duration": "3.750000",
+          "size": "20965858",
+          "bit_rate": "44727163"
+        }
+      }
+    },
+    {
+      "film": "worldme-v13-training",
+      "sourceFrame": 0,
+      "startFrame": 7638,
+      "frames": 222,
+      "file": ".\\output\\v13-4k\\part-09.mp4",
+      "fingerprint": "5be2af09d91146ba45ac4018e9bbce27411e0422c15f4e65841c48536a48b837",
+      "width": 3840,
+      "height": 2160,
+      "proof": {
+        "width": 3840,
+        "height": 2160,
+        "surfaces": [
+          {
+            "logicalWidth": 1920,
+            "logicalHeight": 1080,
+            "width": 3840,
+            "height": 2160,
+            "type": "2d"
+          },
+          {
+            "logicalWidth": 1920,
+            "logicalHeight": 1080,
+            "width": 3840,
+            "height": 2160,
+            "type": "2d"
+          },
+          {
+            "logicalWidth": 1920,
+            "logicalHeight": 1080,
+            "width": 3840,
+            "height": 2160,
+            "type": "webgl2",
+            "drawingBufferWidth": 3840,
+            "drawingBufferHeight": 2160
+          },
+          {
+            "logicalWidth": 1024,
+            "logicalHeight": 512,
+            "width": 2048,
+            "height": 1024,
+            "type": "2d"
+          }
+        ],
+        "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 Laptop GPU (0x00002D58) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+      },
+      "surfaces": [
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "webgl2",
+          "drawingBufferWidth": 3840,
+          "drawingBufferHeight": 2160
+        },
+        {
+          "logicalWidth": 1024,
+          "logicalHeight": 512,
+          "width": 2048,
+          "height": 1024,
+          "type": "2d"
+        }
+      ],
+      "postFilter": "",
+      "elapsedSeconds": 4.884,
+      "meta": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 3840,
+            "height": 2160,
+            "r_frame_rate": "60/1",
+            "duration": "3.700000",
+            "nb_frames": "222"
+          }
+        ],
+        "format": {
+          "duration": "3.700000",
+          "size": "7302858",
+          "bit_rate": "15789963"
+        }
+      }
+    },
+    {
+      "film": "worldme-v11-systems",
+      "sourceFrame": 0,
+      "startFrame": 7860,
+      "frames": 852,
+      "file": ".\\output\\v13-4k\\part-10.mp4",
+      "fingerprint": "5be2af09d91146ba45ac4018e9bbce27411e0422c15f4e65841c48536a48b837",
+      "width": 3840,
+      "height": 2160,
+      "proof": {
+        "width": 3840,
+        "height": 2160,
+        "surfaces": [
+          {
+            "logicalWidth": 1920,
+            "logicalHeight": 1080,
+            "width": 3840,
+            "height": 2160,
+            "type": "2d"
+          },
+          {
+            "logicalWidth": 1920,
+            "logicalHeight": 1080,
+            "width": 3840,
+            "height": 2160,
+            "type": "webgl2",
+            "drawingBufferWidth": 3840,
+            "drawingBufferHeight": 2160
+          },
+          {
+            "logicalWidth": 1024,
+            "logicalHeight": 512,
+            "width": 2048,
+            "height": 1024,
+            "type": "2d"
+          }
+        ],
+        "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 Laptop GPU (0x00002D58) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+      },
+      "surfaces": [
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "webgl2",
+          "drawingBufferWidth": 3840,
+          "drawingBufferHeight": 2160
+        },
+        {
+          "logicalWidth": 1024,
+          "logicalHeight": 512,
+          "width": 2048,
+          "height": 1024,
+          "type": "2d"
+        }
+      ],
+      "postFilter": "",
+      "elapsedSeconds": 37.749,
+      "meta": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 3840,
+            "height": 2160,
+            "r_frame_rate": "60/1",
+            "duration": "14.200000",
+            "nb_frames": "852"
+          }
+        ],
+        "format": {
+          "duration": "14.200000",
+          "size": "114019856",
+          "bit_rate": "64236538"
+        }
+      }
+    },
+    {
+      "film": "worldme-v12-boundary",
+      "sourceFrame": 0,
+      "startFrame": 8712,
+      "frames": 462,
+      "file": ".\\output\\v13-4k\\part-11.mp4",
+      "fingerprint": "5be2af09d91146ba45ac4018e9bbce27411e0422c15f4e65841c48536a48b837",
+      "width": 3840,
+      "height": 2160,
+      "proof": {
+        "width": 3840,
+        "height": 2160,
+        "surfaces": [
+          {
+            "logicalWidth": 1920,
+            "logicalHeight": 1080,
+            "width": 3840,
+            "height": 2160,
+            "type": "2d"
+          },
+          {
+            "logicalWidth": 1920,
+            "logicalHeight": 1080,
+            "width": 3840,
+            "height": 2160,
+            "type": "webgl2",
+            "drawingBufferWidth": 3840,
+            "drawingBufferHeight": 2160
+          },
+          {
+            "logicalWidth": 1024,
+            "logicalHeight": 512,
+            "width": 2048,
+            "height": 1024,
+            "type": "2d"
+          }
+        ],
+        "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 Laptop GPU (0x00002D58) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+      },
+      "surfaces": [
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "webgl2",
+          "drawingBufferWidth": 3840,
+          "drawingBufferHeight": 2160
+        },
+        {
+          "logicalWidth": 1024,
+          "logicalHeight": 512,
+          "width": 2048,
+          "height": 1024,
+          "type": "2d"
+        }
+      ],
+      "postFilter": "",
+      "elapsedSeconds": 12.603,
+      "meta": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 3840,
+            "height": 2160,
+            "r_frame_rate": "60/1",
+            "duration": "7.700000",
+            "nb_frames": "462"
+          }
+        ],
+        "format": {
+          "duration": "7.700000",
+          "size": "45308320",
+          "bit_rate": "47073579"
+        }
+      }
+    },
+    {
+      "film": "worldme-v13-execution",
+      "sourceFrame": 0,
+      "startFrame": 9174,
+      "frames": 846,
+      "file": ".\\output\\v13-4k\\part-12.mp4",
+      "fingerprint": "5be2af09d91146ba45ac4018e9bbce27411e0422c15f4e65841c48536a48b837",
+      "width": 3840,
+      "height": 2160,
+      "proof": {
+        "width": 3840,
+        "height": 2160,
+        "surfaces": [
+          {
+            "logicalWidth": 1920,
+            "logicalHeight": 1080,
+            "width": 3840,
+            "height": 2160,
+            "type": "2d"
+          },
+          {
+            "logicalWidth": 1920,
+            "logicalHeight": 1080,
+            "width": 3840,
+            "height": 2160,
+            "type": "2d"
+          },
+          {
+            "logicalWidth": 1920,
+            "logicalHeight": 1080,
+            "width": 3840,
+            "height": 2160,
+            "type": "webgl2",
+            "drawingBufferWidth": 3840,
+            "drawingBufferHeight": 2160
+          },
+          {
+            "logicalWidth": 1024,
+            "logicalHeight": 512,
+            "width": 2048,
+            "height": 1024,
+            "type": "2d"
+          }
+        ],
+        "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 Laptop GPU (0x00002D58) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+      },
+      "surfaces": [
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "webgl2",
+          "drawingBufferWidth": 3840,
+          "drawingBufferHeight": 2160
+        },
+        {
+          "logicalWidth": 1024,
+          "logicalHeight": 512,
+          "width": 2048,
+          "height": 1024,
+          "type": "2d"
+        }
+      ],
+      "postFilter": "",
+      "elapsedSeconds": 23.771,
+      "meta": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 3840,
+            "height": 2160,
+            "r_frame_rate": "60/1",
+            "duration": "14.100000",
+            "nb_frames": "846"
+          }
+        ],
+        "format": {
+          "duration": "14.100000",
+          "size": "56231578",
+          "bit_rate": "31904441"
+        }
+      }
+    },
+    {
+      "film": "worldme-v11-systems",
+      "sourceFrame": 2160,
+      "startFrame": 10020,
+      "frames": 710,
+      "file": ".\\output\\v13-4k\\part-13.mp4",
+      "fingerprint": "5be2af09d91146ba45ac4018e9bbce27411e0422c15f4e65841c48536a48b837",
+      "width": 3840,
+      "height": 2160,
+      "proof": {
+        "width": 3840,
+        "height": 2160,
+        "surfaces": [
+          {
+            "logicalWidth": 1920,
+            "logicalHeight": 1080,
+            "width": 3840,
+            "height": 2160,
+            "type": "2d"
+          },
+          {
+            "logicalWidth": 1920,
+            "logicalHeight": 1080,
+            "width": 3840,
+            "height": 2160,
+            "type": "webgl2",
+            "drawingBufferWidth": 3840,
+            "drawingBufferHeight": 2160
+          },
+          {
+            "logicalWidth": 1024,
+            "logicalHeight": 512,
+            "width": 2048,
+            "height": 1024,
+            "type": "2d"
+          }
+        ],
+        "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 Laptop GPU (0x00002D58) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+      },
+      "surfaces": [
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "webgl2",
+          "drawingBufferWidth": 3840,
+          "drawingBufferHeight": 2160
+        },
+        {
+          "logicalWidth": 1024,
+          "logicalHeight": 512,
+          "width": 2048,
+          "height": 1024,
+          "type": "2d"
+        }
+      ],
+      "postFilter": "zoompan=z='1+0.036*(min(1,0.72*(1-(on-0)/12)*between(on,0,11)+0.72*(1-(on-65)/12)*between(on,65,76)+0.72*(1-(on-80)/12)*between(on,80,91)+0.72*(1-(on-101)/12)*between(on,101,112)+0.72*(1-(on-123)/12)*between(on,123,134)+0.72*(1-(on-134)/12)*between(on,134,145)+1*(1-(on-213)/12)*between(on,213,224)+0.72*(1-(on-271)/12)*between(on,271,282)+0.72*(1-(on-292)/12)*between(on,292,303)+0.72*(1-(on-303)/12)*between(on,303,314)+0.72*(1-(on-325)/12)*between(on,325,336)+0.72*(1-(on-350)/12)*between(on,350,361)+0.72*(1-(on-361)/12)*between(on,361,372)+1*(1-(on-436)/12)*between(on,436,447)+0.72*(1-(on-487)/12)*between(on,487,498)+0.72*(1-(on-508)/12)*between(on,508,519)+0.72*(1-(on-519)/12)*between(on,519,530)+1*(1-(on-659)/12)*between(on,659,670)))':x='iw/2-iw/(2*zoom)-28*sin((on+10020)*2.3)*(min(1,0.72*(1-(on-0)/12)*between(on,0,11)+0.72*(1-(on-65)/12)*between(on,65,76)+0.72*(1-(on-80)/12)*between(on,80,91)+0.72*(1-(on-101)/12)*between(on,101,112)+0.72*(1-(on-123)/12)*between(on,123,134)+0.72*(1-(on-134)/12)*between(on,134,145)+1*(1-(on-213)/12)*between(on,213,224)+0.72*(1-(on-271)/12)*between(on,271,282)+0.72*(1-(on-292)/12)*between(on,292,303)+0.72*(1-(on-303)/12)*between(on,303,314)+0.72*(1-(on-325)/12)*between(on,325,336)+0.72*(1-(on-350)/12)*between(on,350,361)+0.72*(1-(on-361)/12)*between(on,361,372)+1*(1-(on-436)/12)*between(on,436,447)+0.72*(1-(on-487)/12)*between(on,487,498)+0.72*(1-(on-508)/12)*between(on,508,519)+0.72*(1-(on-519)/12)*between(on,519,530)+1*(1-(on-659)/12)*between(on,659,670)))/zoom':y='ih/2-ih/(2*zoom)-18*cos((on+10020)*1.7)*(min(1,0.72*(1-(on-0)/12)*between(on,0,11)+0.72*(1-(on-65)/12)*between(on,65,76)+0.72*(1-(on-80)/12)*between(on,80,91)+0.72*(1-(on-101)/12)*between(on,101,112)+0.72*(1-(on-123)/12)*between(on,123,134)+0.72*(1-(on-134)/12)*between(on,134,145)+1*(1-(on-213)/12)*between(on,213,224)+0.72*(1-(on-271)/12)*between(on,271,282)+0.72*(1-(on-292)/12)*between(on,292,303)+0.72*(1-(on-303)/12)*between(on,303,314)+0.72*(1-(on-325)/12)*between(on,325,336)+0.72*(1-(on-350)/12)*between(on,350,361)+0.72*(1-(on-361)/12)*between(on,361,372)+1*(1-(on-436)/12)*between(on,436,447)+0.72*(1-(on-487)/12)*between(on,487,498)+0.72*(1-(on-508)/12)*between(on,508,519)+0.72*(1-(on-519)/12)*between(on,519,530)+1*(1-(on-659)/12)*between(on,659,670)))/zoom':d=1:s=3840x2160:fps=60",
+      "elapsedSeconds": 19.461,
+      "meta": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 3840,
+            "height": 2160,
+            "r_frame_rate": "60/1",
+            "duration": "11.833333",
+            "nb_frames": "710"
+          }
+        ],
+        "format": {
+          "duration": "11.833333",
+          "size": "120173987",
+          "bit_rate": "81244387"
+        }
+      }
+    },
+    {
+      "film": "worldme-v8",
+      "sourceFrame": 10730,
+      "startFrame": 10730,
+      "frames": 208,
+      "file": ".\\output\\v13-4k\\part-14.mp4",
+      "fingerprint": "5be2af09d91146ba45ac4018e9bbce27411e0422c15f4e65841c48536a48b837",
+      "width": 3840,
+      "height": 2160,
+      "proof": {
+        "width": 3840,
+        "height": 2160,
+        "surfaces": [
+          {
+            "logicalWidth": 1920,
+            "logicalHeight": 1080,
+            "width": 3840,
+            "height": 2160,
+            "type": "2d"
+          },
+          {
+            "logicalWidth": 1920,
+            "logicalHeight": 1080,
+            "width": 3840,
+            "height": 2160,
+            "type": "webgl2",
+            "drawingBufferWidth": 3840,
+            "drawingBufferHeight": 2160
+          },
+          {
+            "logicalWidth": 1024,
+            "logicalHeight": 512,
+            "width": 2048,
+            "height": 1024,
+            "type": "2d"
+          }
+        ],
+        "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 Laptop GPU (0x00002D58) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+      },
+      "surfaces": [
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "webgl2",
+          "drawingBufferWidth": 3840,
+          "drawingBufferHeight": 2160
+        },
+        {
+          "logicalWidth": 1024,
+          "logicalHeight": 512,
+          "width": 2048,
+          "height": 1024,
+          "type": "2d"
+        }
+      ],
+      "postFilter": "zoompan=z='1+0.036*(min(1,0.72*(1-(on-50)/12)*between(on,50,61)+0.72*(1-(on-108)/12)*between(on,108,119)))':x='iw/2-iw/(2*zoom)-28*sin((on+10730)*2.3)*(min(1,0.72*(1-(on-50)/12)*between(on,50,61)+0.72*(1-(on-108)/12)*between(on,108,119)))/zoom':y='ih/2-ih/(2*zoom)-18*cos((on+10730)*1.7)*(min(1,0.72*(1-(on-50)/12)*between(on,50,61)+0.72*(1-(on-108)/12)*between(on,108,119)))/zoom':d=1:s=3840x2160:fps=60",
+      "elapsedSeconds": 6.796,
+      "meta": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 3840,
+            "height": 2160,
+            "r_frame_rate": "60/1",
+            "duration": "3.466667",
+            "nb_frames": "208"
+          }
+        ],
+        "format": {
+          "duration": "3.466667",
+          "size": "27144981",
+          "bit_rate": "62642257"
+        }
+      }
+    },
+    {
+      "film": "worldme-v11-learning",
+      "sourceFrame": 0,
+      "startFrame": 10938,
+      "frames": 231,
+      "file": ".\\output\\v13-4k\\part-15.mp4",
+      "fingerprint": "5be2af09d91146ba45ac4018e9bbce27411e0422c15f4e65841c48536a48b837",
+      "width": 3840,
+      "height": 2160,
+      "proof": {
+        "width": 3840,
+        "height": 2160,
+        "surfaces": [
+          {
+            "logicalWidth": 1920,
+            "logicalHeight": 1080,
+            "width": 3840,
+            "height": 2160,
+            "type": "2d"
+          },
+          {
+            "logicalWidth": 1920,
+            "logicalHeight": 1080,
+            "width": 3840,
+            "height": 2160,
+            "type": "webgl2",
+            "drawingBufferWidth": 3840,
+            "drawingBufferHeight": 2160
+          },
+          {
+            "logicalWidth": 1024,
+            "logicalHeight": 512,
+            "width": 2048,
+            "height": 1024,
+            "type": "2d"
+          }
+        ],
+        "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 Laptop GPU (0x00002D58) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+      },
+      "surfaces": [
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "webgl2",
+          "drawingBufferWidth": 3840,
+          "drawingBufferHeight": 2160
+        },
+        {
+          "logicalWidth": 1024,
+          "logicalHeight": 512,
+          "width": 2048,
+          "height": 1024,
+          "type": "2d"
+        }
+      ],
+      "postFilter": "zoompan=z='1+0.036*(min(1,0.72*(1-(on-4)/12)*between(on,4,15)+0.72*(1-(on-33)/12)*between(on,33,44)+0.72*(1-(on-69)/12)*between(on,69,80)+0.72*(1-(on-91)/12)*between(on,91,102)))':x='iw/2-iw/(2*zoom)-28*sin((on+10938)*2.3)*(min(1,0.72*(1-(on-4)/12)*between(on,4,15)+0.72*(1-(on-33)/12)*between(on,33,44)+0.72*(1-(on-69)/12)*between(on,69,80)+0.72*(1-(on-91)/12)*between(on,91,102)))/zoom':y='ih/2-ih/(2*zoom)-18*cos((on+10938)*1.7)*(min(1,0.72*(1-(on-4)/12)*between(on,4,15)+0.72*(1-(on-33)/12)*between(on,33,44)+0.72*(1-(on-69)/12)*between(on,69,80)+0.72*(1-(on-91)/12)*between(on,91,102)))/zoom':d=1:s=3840x2160:fps=60,negate=enable='between(n,195,196)+between(n,200,202)+between(n,205,206)+between(n,209,211)+between(n,215,217)+between(n,222,224)+between(n,228,229)'",
+      "elapsedSeconds": 7.993,
+      "meta": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 3840,
+            "height": 2160,
+            "r_frame_rate": "60/1",
+            "duration": "3.850000",
+            "nb_frames": "231"
+          }
+        ],
+        "format": {
+          "duration": "3.850000",
+          "size": "15276526",
+          "bit_rate": "31743430"
+        }
+      }
+    },
+    {
+      "film": "worldme-v13-love",
+      "sourceFrame": 0,
+      "startFrame": 11169,
+      "frames": 1845,
+      "file": ".\\output\\v13-4k\\part-16.mp4",
+      "fingerprint": "5be2af09d91146ba45ac4018e9bbce27411e0422c15f4e65841c48536a48b837",
+      "width": 3840,
+      "height": 2160,
+      "proof": {
+        "width": 3840,
+        "height": 2160,
+        "surfaces": [
+          {
+            "logicalWidth": 1920,
+            "logicalHeight": 1080,
+            "width": 3840,
+            "height": 2160,
+            "type": "2d"
+          },
+          {
+            "logicalWidth": 1920,
+            "logicalHeight": 1080,
+            "width": 3840,
+            "height": 2160,
+            "type": "2d"
+          },
+          {
+            "logicalWidth": 1920,
+            "logicalHeight": 1080,
+            "width": 3840,
+            "height": 2160,
+            "type": "webgl2",
+            "drawingBufferWidth": 3840,
+            "drawingBufferHeight": 2160
+          },
+          {
+            "logicalWidth": 1024,
+            "logicalHeight": 512,
+            "width": 2048,
+            "height": 1024,
+            "type": "2d"
+          }
+        ],
+        "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 Laptop GPU (0x00002D58) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+      },
+      "surfaces": [
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "webgl2",
+          "drawingBufferWidth": 3840,
+          "drawingBufferHeight": 2160
+        },
+        {
+          "logicalWidth": 1024,
+          "logicalHeight": 512,
+          "width": 2048,
+          "height": 1024,
+          "type": "2d"
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "webgl2",
+          "drawingBufferWidth": 3840,
+          "drawingBufferHeight": 2160
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "webgl2",
+          "drawingBufferWidth": 3840,
+          "drawingBufferHeight": 2160
+        },
+        {
+          "logicalWidth": 1920,
+          "logicalHeight": 1080,
+          "width": 3840,
+          "height": 2160,
+          "type": "2d"
+        }
+      ],
+      "postFilter": "",
+      "elapsedSeconds": 78.054,
+      "meta": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 3840,
+            "height": 2160,
+            "r_frame_rate": "60/1",
+            "duration": "30.750000",
+            "nb_frames": "1845"
+          }
+        ],
+        "format": {
+          "duration": "30.750000",
+          "size": "185207219",
+          "bit_rate": "48183991"
+        }
+      }
+    }
+  ],
+  "errors": [],
+  "elapsedSeconds": 543.602
+}

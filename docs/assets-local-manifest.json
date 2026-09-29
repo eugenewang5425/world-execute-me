@@ -1,0 +1,36 @@
+{
+  "date": "2026-09-29",
+  "note": "Local source media excluded from Git; no media uploaded.",
+  "assets": [
+    {
+      "path": ".tools/ref/BV1SgaY64EG5.mp4",
+      "bytes": 18243184,
+      "sha256": "3ba6536c7a59ca1e89e8f11280565bb9e58fe4866873473c4ab23b2d008551ce",
+      "tracked": false
+    },
+    {
+      "path": "src/worldme-v8/full.wav",
+      "bytes": 41644878,
+      "sha256": "7acaf15afdb2724704fe28fd6482987c5325f760b4bafdf425669a09916727b7",
+      "tracked": false
+    },
+    {
+      "path": "src/worldme-v9/geometry.wav",
+      "bytes": 2937678,
+      "sha256": "310c2bfba93e18fecc6fc23d0edaba75dd58a4ecbdda8c3c332695c51a10ca58",
+      "tracked": false
+    },
+    {
+      "path": "src/worldme-v9/execution.wav",
+      "bytes": 2707278,
+      "sha256": "a327b9e87234023bdb9a16535d841e57b31290ced0efe0e287bd6fe484bc9ca8",
+      "tracked": false
+    },
+    {
+      "path": "src/worldme-v9/love.wav",
+      "bytes": 3129678,
+      "sha256": "3ebd437bd5eca32ff3d43d130749ecbee860754b39b5bef7763c944262ef5aeb",
+      "tracked": false
+    }
+  ]
+}

@@ -1,0 +1,381 @@
+{
+  "id": "executions",
+  "start": 138.4,
+  "duration": 28.6,
+  "lines": [
+    {
+      "id": 0,
+      "text": "Execution",
+      "firstWord": 0,
+      "lastWord": 1,
+      "start": 14.59,
+      "end": 15.55
+    },
+    {
+      "id": 1,
+      "text": "Execution",
+      "firstWord": 1,
+      "lastWord": 2,
+      "start": 15.55,
+      "end": 16.45
+    },
+    {
+      "id": 2,
+      "text": "Execution",
+      "firstWord": 2,
+      "lastWord": 3,
+      "start": 16.45,
+      "end": 17.35
+    },
+    {
+      "id": 3,
+      "text": "Execution",
+      "firstWord": 3,
+      "lastWord": 4,
+      "start": 17.35,
+      "end": 18.31
+    },
+    {
+      "id": 4,
+      "text": "Execution",
+      "firstWord": 4,
+      "lastWord": 5,
+      "start": 18.31,
+      "end": 19.21
+    },
+    {
+      "id": 5,
+      "text": "Execution",
+      "firstWord": 5,
+      "lastWord": 6,
+      "start": 19.21,
+      "end": 20.17
+    },
+    {
+      "id": 6,
+      "text": "Execution",
+      "firstWord": 6,
+      "lastWord": 7,
+      "start": 20.17,
+      "end": 21.07
+    },
+    {
+      "id": 7,
+      "text": "Execution",
+      "firstWord": 7,
+      "lastWord": 8,
+      "start": 21.07,
+      "end": 21.97
+    },
+    {
+      "id": 8,
+      "text": "Execution",
+      "firstWord": 8,
+      "lastWord": 9,
+      "start": 21.97,
+      "end": 22.93
+    },
+    {
+      "id": 9,
+      "text": "Execution",
+      "firstWord": 9,
+      "lastWord": 10,
+      "start": 22.93,
+      "end": 23.83
+    },
+    {
+      "id": 10,
+      "text": "Execution",
+      "firstWord": 10,
+      "lastWord": 11,
+      "start": 23.83,
+      "end": 24.73
+    },
+    {
+      "id": 11,
+      "text": "Execution",
+      "firstWord": 11,
+      "lastWord": 12,
+      "start": 24.73,
+      "end": 25.69
+    },
+    {
+      "id": 12,
+      "text": "Ein",
+      "firstWord": 12,
+      "lastWord": 13,
+      "start": 25.69,
+      "end": 26.17
+    },
+    {
+      "id": 13,
+      "text": "Dos",
+      "firstWord": 13,
+      "lastWord": 14,
+      "start": 26.17,
+      "end": 26.65
+    },
+    {
+      "id": 14,
+      "text": "Trois",
+      "firstWord": 14,
+      "lastWord": 15,
+      "start": 26.65,
+      "end": 27.07
+    },
+    {
+      "id": 15,
+      "text": "Ne",
+      "firstWord": 15,
+      "lastWord": 16,
+      "start": 27.07,
+      "end": 27.55
+    },
+    {
+      "id": 16,
+      "text": "Fem",
+      "firstWord": 16,
+      "lastWord": 17,
+      "start": 27.55,
+      "end": 27.85
+    },
+    {
+      "id": 17,
+      "text": "Liu",
+      "firstWord": 17,
+      "lastWord": 18,
+      "start": 27.85,
+      "end": 28.21
+    },
+    {
+      "id": 18,
+      "text": "Execution",
+      "firstWord": 18,
+      "lastWord": 19,
+      "start": 28.21,
+      "end": 28.6
+    }
+  ],
+  "sourceStart": 138.4,
+  "fps": 60,
+  "bpm": 130.1,
+  "beats": [
+    0.28,
+    0.7412,
+    1.2024,
+    1.6636,
+    2.1247,
+    2.5859,
+    3.0471,
+    3.5083,
+    3.9695,
+    4.4307,
+    4.8918,
+    5.353,
+    5.8142,
+    6.2754,
+    6.7366,
+    7.1978,
+    7.6589,
+    8.1201,
+    8.5813,
+    9.0425,
+    9.5037,
+    9.9649,
+    10.426,
+    10.8872,
+    11.3484,
+    11.8096,
+    12.2708,
+    12.732,
+    13.1931,
+    13.6543,
+    14.1155,
+    14.5767,
+    15.0379,
+    15.4991,
+    15.9602,
+    16.4214,
+    16.8826,
+    17.3438,
+    17.805,
+    18.2662,
+    18.7273,
+    19.1885,
+    19.6497,
+    20.1109,
+    20.5721,
+    21.0333,
+    21.4945,
+    21.9556,
+    22.4168,
+    22.878,
+    23.3392,
+    23.8004,
+    24.2616,
+    24.7227,
+    25.1839,
+    25.6451,
+    26.1063,
+    26.5675,
+    27.0287,
+    27.4898,
+    27.951,
+    28.4122
+  ],
+  "words": [
+    {
+      "word": "Execution",
+      "ctcStart": 14.67,
+      "ctcEnd": 15.21,
+      "confidence": 0.0009,
+      "time": 14.59,
+      "end": 15.55
+    },
+    {
+      "word": "Execution",
+      "ctcStart": 15.63,
+      "ctcEnd": 16.17,
+      "confidence": 0.0004,
+      "time": 15.55,
+      "end": 16.45
+    },
+    {
+      "word": "Execution",
+      "ctcStart": 16.53,
+      "ctcEnd": 17.07,
+      "confidence": 0.0002,
+      "time": 16.45,
+      "end": 17.35
+    },
+    {
+      "word": "Execution",
+      "ctcStart": 17.43,
+      "ctcEnd": 18.03,
+      "confidence": 0.0002,
+      "time": 17.35,
+      "end": 18.31
+    },
+    {
+      "word": "Execution",
+      "ctcStart": 18.39,
+      "ctcEnd": 18.93,
+      "confidence": 0.0003,
+      "time": 18.31,
+      "end": 19.21
+    },
+    {
+      "word": "Execution",
+      "ctcStart": 19.29,
+      "ctcEnd": 19.89,
+      "confidence": 0.0003,
+      "time": 19.21,
+      "end": 20.17
+    },
+    {
+      "word": "Execution",
+      "ctcStart": 20.25,
+      "ctcEnd": 20.79,
+      "confidence": 0.0002,
+      "time": 20.17,
+      "end": 21.07
+    },
+    {
+      "word": "Execution",
+      "ctcStart": 21.15,
+      "ctcEnd": 21.69,
+      "confidence": 0.0002,
+      "time": 21.07,
+      "end": 21.97
+    },
+    {
+      "word": "Execution",
+      "ctcStart": 22.05,
+      "ctcEnd": 22.65,
+      "confidence": 0.0004,
+      "time": 21.97,
+      "end": 22.93
+    },
+    {
+      "word": "Execution",
+      "ctcStart": 23.01,
+      "ctcEnd": 23.55,
+      "confidence": 0.0006,
+      "time": 22.93,
+      "end": 23.83
+    },
+    {
+      "word": "Execution",
+      "ctcStart": 23.91,
+      "ctcEnd": 24.45,
+      "confidence": 0.0005,
+      "time": 23.83,
+      "end": 24.73
+    },
+    {
+      "word": "Execution",
+      "ctcStart": 24.81,
+      "ctcEnd": 25.41,
+      "confidence": 0.0005,
+      "time": 24.73,
+      "end": 25.69
+    },
+    {
+      "word": "Ein",
+      "ctcStart": 25.77,
+      "ctcEnd": 25.95,
+      "confidence": 0.0,
+      "time": 25.69,
+      "end": 26.17
+    },
+    {
+      "word": "Dos",
+      "ctcStart": 26.25,
+      "ctcEnd": 26.49,
+      "confidence": 0.0,
+      "time": 26.17,
+      "end": 26.65
+    },
+    {
+      "word": "Trois",
+      "ctcStart": 26.73,
+      "ctcEnd": 26.85,
+      "confidence": 0.0,
+      "time": 26.65,
+      "end": 27.07
+    },
+    {
+      "word": "Ne",
+      "ctcStart": 27.15,
+      "ctcEnd": 27.21,
+      "confidence": 0.0,
+      "time": 27.07,
+      "end": 27.55
+    },
+    {
+      "word": "Fem",
+      "ctcStart": 27.63,
+      "ctcEnd": 27.81,
+      "confidence": 0.0,
+      "time": 27.55,
+      "end": 27.85
+    },
+    {
+      "word": "Liu",
+      "ctcStart": 27.93,
+      "ctcEnd": 28.11,
+      "confidence": 0.0001,
+      "time": 27.85,
+      "end": 28.21
+    },
+    {
+      "word": "Execution",
+      "ctcStart": 28.29,
+      "ctcEnd": 28.53,
+      "confidence": 0.0,
+      "time": 28.21,
+      "end": 28.6
+    }
+  ],
+  "timingNote": "Local SenseVoice CTC, 60 ms resolution, 80 ms emission lead; singing onset estimates, no human listening certification."
+}

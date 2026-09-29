@@ -1,0 +1,125 @@
+{
+  "fps": 60,
+  "totalFrames": 13014,
+  "cuts": [
+    {
+      "film": "worldme-v13-opening",
+      "sourceFrame": 0,
+      "startFrame": 0,
+      "frames": 2052,
+      "file": ".\\output\\v13-4k\\part-00.mp4"
+    },
+    {
+      "film": "worldme-v13-geometry",
+      "sourceFrame": 0,
+      "startFrame": 2052,
+      "frames": 1206,
+      "file": ".\\output\\v13-4k\\part-01.mp4"
+    },
+    {
+      "film": "worldme-v11-geometry",
+      "sourceFrame": 1206,
+      "startFrame": 3258,
+      "frames": 66,
+      "file": ".\\output\\v13-4k\\part-02.mp4"
+    },
+    {
+      "film": "worldme-v8",
+      "sourceFrame": 3324,
+      "startFrame": 3324,
+      "frames": 534,
+      "file": ".\\output\\v13-4k\\part-03.mp4"
+    },
+    {
+      "film": "worldme-v11-sensation",
+      "sourceFrame": 0,
+      "startFrame": 3858,
+      "frames": 444,
+      "file": ".\\output\\v13-4k\\part-04.mp4"
+    },
+    {
+      "film": "worldme-v8",
+      "sourceFrame": 4302,
+      "startFrame": 4302,
+      "frames": 1332,
+      "file": ".\\output\\v13-4k\\part-05.mp4"
+    },
+    {
+      "film": "worldme-v11-roles",
+      "sourceFrame": 0,
+      "startFrame": 5634,
+      "frames": 879,
+      "file": ".\\output\\v13-4k\\part-06.mp4"
+    },
+    {
+      "film": "worldme-v8",
+      "sourceFrame": 6513,
+      "startFrame": 6513,
+      "frames": 900,
+      "file": ".\\output\\v13-4k\\part-07.mp4"
+    },
+    {
+      "film": "worldme-v10-collapse",
+      "sourceFrame": 0,
+      "startFrame": 7413,
+      "frames": 225,
+      "file": ".\\output\\v13-4k\\part-08.mp4"
+    },
+    {
+      "film": "worldme-v13-training",
+      "sourceFrame": 0,
+      "startFrame": 7638,
+      "frames": 222,
+      "file": ".\\output\\v13-4k\\part-09.mp4"
+    },
+    {
+      "film": "worldme-v11-systems",
+      "sourceFrame": 0,
+      "startFrame": 7860,
+      "frames": 852,
+      "file": ".\\output\\v13-4k\\part-10.mp4"
+    },
+    {
+      "film": "worldme-v12-boundary",
+      "sourceFrame": 0,
+      "startFrame": 8712,
+      "frames": 462,
+      "file": ".\\output\\v13-4k\\part-11.mp4"
+    },
+    {
+      "film": "worldme-v13-execution",
+      "sourceFrame": 0,
+      "startFrame": 9174,
+      "frames": 846,
+      "file": ".\\output\\v13-4k\\part-12.mp4"
+    },
+    {
+      "film": "worldme-v11-systems",
+      "sourceFrame": 2160,
+      "startFrame": 10020,
+      "frames": 710,
+      "file": ".\\output\\v13-4k\\part-13.mp4"
+    },
+    {
+      "film": "worldme-v8",
+      "sourceFrame": 10730,
+      "startFrame": 10730,
+      "frames": 208,
+      "file": ".\\output\\v13-4k\\part-14.mp4"
+    },
+    {
+      "film": "worldme-v11-learning",
+      "sourceFrame": 0,
+      "startFrame": 10938,
+      "frames": 231,
+      "file": ".\\output\\v13-4k\\part-15.mp4"
+    },
+    {
+      "film": "worldme-v13-love",
+      "sourceFrame": 0,
+      "startFrame": 11169,
+      "frames": 1845,
+      "file": ".\\output\\v13-4k\\part-16.mp4"
+    }
+  ]
+}

@@ -1,0 +1,186 @@
+{
+  "passed": true,
+  "meanErrorTolerance": 0.01,
+  "frames": [
+    {
+      "film": "worldme-v13-opening",
+      "frame": 240,
+      "maxPixelError": 0,
+      "meanPixelError": 0.0
+    },
+    {
+      "film": "worldme-v13-opening",
+      "frame": 720,
+      "maxPixelError": 0,
+      "meanPixelError": 0.0
+    },
+    {
+      "film": "worldme-v13-opening",
+      "frame": 1260,
+      "maxPixelError": 0,
+      "meanPixelError": 0.0
+    },
+    {
+      "film": "worldme-v13-opening",
+      "frame": 1800,
+      "maxPixelError": 0,
+      "meanPixelError": 0.0
+    },
+    {
+      "film": "worldme-v13-geometry",
+      "frame": 288,
+      "maxPixelError": 0,
+      "meanPixelError": 0.0
+    },
+    {
+      "film": "worldme-v13-geometry",
+      "frame": 768,
+      "maxPixelError": 0,
+      "meanPixelError": 0.0
+    },
+    {
+      "film": "worldme-v13-geometry",
+      "frame": 1140,
+      "maxPixelError": 0,
+      "meanPixelError": 0.0
+    },
+    {
+      "film": "worldme-v11-geometry",
+      "frame": 1242,
+      "maxPixelError": 0,
+      "meanPixelError": 0.0
+    },
+    {
+      "film": "worldme-v11-sensation",
+      "frame": 102,
+      "maxPixelError": 0,
+      "meanPixelError": 0.0
+    },
+    {
+      "film": "worldme-v11-roles",
+      "frame": 126,
+      "maxPixelError": 1,
+      "meanPixelError": 1.6075102880658437e-07
+    },
+    {
+      "film": "worldme-v11-roles",
+      "frame": 786,
+      "maxPixelError": 0,
+      "meanPixelError": 0.0
+    },
+    {
+      "film": "worldme-v10-collapse",
+      "frame": 87,
+      "maxPixelError": 0,
+      "meanPixelError": 0.0
+    },
+    {
+      "film": "worldme-v13-training",
+      "frame": 72,
+      "maxPixelError": 0,
+      "meanPixelError": 0.0
+    },
+    {
+      "film": "worldme-v11-systems",
+      "frame": 300,
+      "maxPixelError": 0,
+      "meanPixelError": 0.0
+    },
+    {
+      "film": "worldme-v11-systems",
+      "frame": 780,
+      "maxPixelError": 0,
+      "meanPixelError": 0.0
+    },
+    {
+      "film": "worldme-v12-boundary",
+      "frame": 288,
+      "maxPixelError": 0,
+      "meanPixelError": 0.0
+    },
+    {
+      "film": "worldme-v13-execution",
+      "frame": 66,
+      "maxPixelError": 0,
+      "meanPixelError": 0.0
+    },
+    {
+      "film": "worldme-v13-execution",
+      "frame": 606,
+      "maxPixelError": 0,
+      "meanPixelError": 0.0
+    },
+    {
+      "film": "worldme-v11-systems",
+      "frame": 2520,
+      "maxPixelError": 0,
+      "meanPixelError": 0.0
+    },
+    {
+      "film": "worldme-v11-systems",
+      "frame": 2820,
+      "maxPixelError": 0,
+      "meanPixelError": 0.0
+    },
+    {
+      "film": "worldme-v11-learning",
+      "frame": 102,
+      "maxPixelError": 0,
+      "meanPixelError": 0.0
+    },
+    {
+      "film": "worldme-v13-love",
+      "frame": 171,
+      "maxPixelError": 0,
+      "meanPixelError": 0.0
+    },
+    {
+      "film": "worldme-v13-love",
+      "frame": 591,
+      "maxPixelError": 0,
+      "meanPixelError": 0.0
+    },
+    {
+      "film": "worldme-v13-love",
+      "frame": 891,
+      "maxPixelError": 0,
+      "meanPixelError": 0.0
+    },
+    {
+      "film": "worldme-v13-love",
+      "frame": 1071,
+      "maxPixelError": 0,
+      "meanPixelError": 0.0
+    },
+    {
+      "film": "worldme-v13-love",
+      "frame": 1251,
+      "maxPixelError": 0,
+      "meanPixelError": 0.0
+    },
+    {
+      "film": "worldme-v13-love",
+      "frame": 1497,
+      "maxPixelError": 0,
+      "meanPixelError": 0.0
+    },
+    {
+      "film": "worldme-v13-love",
+      "frame": 1515,
+      "maxPixelError": 0,
+      "meanPixelError": 0.0
+    },
+    {
+      "film": "worldme-v13-love",
+      "frame": 1611,
+      "maxPixelError": 0,
+      "meanPixelError": 0.0
+    },
+    {
+      "film": "worldme-v13-love",
+      "frame": 1844,
+      "maxPixelError": 0,
+      "meanPixelError": 0.0
+    }
+  ]
+}

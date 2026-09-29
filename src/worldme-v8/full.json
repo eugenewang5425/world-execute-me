@@ -1,0 +1,4573 @@
+{
+  "sourceStart": 0,
+  "duration": 216.9,
+  "fps": 60,
+  "bpm": 130.1,
+  "words": [
+    {
+      "word": "Switch",
+      "ctcStart": 5.19,
+      "ctcEnd": 5.55,
+      "confidence": 0.0003,
+      "time": 5.11,
+      "end": 5.65
+    },
+    {
+      "word": "on",
+      "ctcStart": 5.73,
+      "ctcEnd": 5.79,
+      "confidence": 0.846,
+      "time": 5.65,
+      "end": 5.95
+    },
+    {
+      "word": "the",
+      "ctcStart": 6.03,
+      "ctcEnd": 6.09,
+      "confidence": 0.8555,
+      "time": 5.95,
+      "end": 6.13
+    },
+    {
+      "word": "power",
+      "ctcStart": 6.21,
+      "ctcEnd": 6.27,
+      "confidence": 0.9433,
+      "time": 6.13,
+      "end": 6.55
+    },
+    {
+      "word": "line",
+      "ctcStart": 6.63,
+      "ctcEnd": 6.69,
+      "confidence": 0.3132,
+      "time": 6.55,
+      "end": 6.91
+    },
+    {
+      "word": "Remember",
+      "ctcStart": 6.99,
+      "ctcEnd": 7.05,
+      "confidence": 0.0021,
+      "time": 6.91,
+      "end": 7.45
+    },
+    {
+      "word": "to",
+      "ctcStart": 7.53,
+      "ctcEnd": 7.59,
+      "confidence": 0.9131,
+      "time": 7.45,
+      "end": 7.75
+    },
+    {
+      "word": "put",
+      "ctcStart": 7.83,
+      "ctcEnd": 7.89,
+      "confidence": 0.5613,
+      "time": 7.75,
+      "end": 7.99
+    },
+    {
+      "word": "on",
+      "ctcStart": 8.07,
+      "ctcEnd": 8.13,
+      "confidence": 0.1153,
+      "time": 7.99,
+      "end": 8.29
+    },
+    {
+      "word": "protection",
+      "ctcStart": 8.37,
+      "ctcEnd": 8.43,
+      "confidence": 0.7916,
+      "time": 8.29,
+      "end": 9.07
+    },
+    {
+      "word": "Lay",
+      "ctcStart": 9.15,
+      "ctcEnd": 9.27,
+      "confidence": 0.0002,
+      "time": 9.07,
+      "end": 9.37
+    },
+    {
+      "word": "down",
+      "ctcStart": 9.45,
+      "ctcEnd": 9.51,
+      "confidence": 0.8395,
+      "time": 9.37,
+      "end": 9.67
+    },
+    {
+      "word": "your",
+      "ctcStart": 9.75,
+      "ctcEnd": 9.81,
+      "confidence": 0.7766,
+      "time": 9.67,
+      "end": 9.85
+    },
+    {
+      "word": "pieces",
+      "ctcStart": 9.93,
+      "ctcEnd": 9.99,
+      "confidence": 0.8719,
+      "time": 9.85,
+      "end": 10.45
+    },
+    {
+      "word": "And",
+      "ctcStart": 10.53,
+      "ctcEnd": 10.59,
+      "confidence": 0.0002,
+      "time": 10.45,
+      "end": 10.69
+    },
+    {
+      "word": "let's",
+      "ctcStart": 10.77,
+      "ctcEnd": 11.01,
+      "confidence": 0.5403,
+      "time": 10.69,
+      "end": 10.99
+    },
+    {
+      "word": "begin",
+      "ctcStart": 11.07,
+      "ctcEnd": 11.13,
+      "confidence": 0.8504,
+      "time": 10.99,
+      "end": 11.53
+    },
+    {
+      "word": "object",
+      "ctcStart": 11.61,
+      "ctcEnd": 11.67,
+      "confidence": 0.3391,
+      "time": 11.53,
+      "end": 12.01
+    },
+    {
+      "word": "creation",
+      "ctcStart": 12.09,
+      "ctcEnd": 12.15,
+      "confidence": 0.5991,
+      "time": 12.01,
+      "end": 12.67
+    },
+    {
+      "word": "Fill",
+      "ctcStart": 12.75,
+      "ctcEnd": 12.99,
+      "confidence": 0.0,
+      "time": 12.67,
+      "end": 13.03
+    },
+    {
+      "word": "in",
+      "ctcStart": 13.11,
+      "ctcEnd": 13.17,
+      "confidence": 0.8583,
+      "time": 13.03,
+      "end": 13.33
+    },
+    {
+      "word": "my",
+      "ctcStart": 13.41,
+      "ctcEnd": 13.47,
+      "confidence": 0.7818,
+      "time": 13.33,
+      "end": 13.57
+    },
+    {
+      "word": "data",
+      "ctcStart": 13.65,
+      "ctcEnd": 13.71,
+      "confidence": 0.8244,
+      "time": 13.57,
+      "end": 14.23
+    },
+    {
+      "word": "parameters",
+      "ctcStart": 14.31,
+      "ctcEnd": 14.37,
+      "confidence": 0.07,
+      "time": 14.23,
+      "end": 15.25
+    },
+    {
+      "word": "initialization",
+      "ctcStart": 15.33,
+      "ctcEnd": 15.99,
+      "confidence": 0.5009,
+      "time": 15.25,
+      "end": 16.33
+    },
+    {
+      "word": "Set",
+      "ctcStart": 16.41,
+      "ctcEnd": 16.59,
+      "confidence": 0.0001,
+      "time": 16.33,
+      "end": 16.69
+    },
+    {
+      "word": "up",
+      "ctcStart": 16.77,
+      "ctcEnd": 16.83,
+      "confidence": 0.4253,
+      "time": 16.69,
+      "end": 17.11
+    },
+    {
+      "word": "our",
+      "ctcStart": 17.19,
+      "ctcEnd": 17.25,
+      "confidence": 0.001,
+      "time": 17.11,
+      "end": 17.41
+    },
+    {
+      "word": "new",
+      "ctcStart": 17.49,
+      "ctcEnd": 17.55,
+      "confidence": 0.0347,
+      "time": 17.41,
+      "end": 17.59
+    },
+    {
+      "word": "world",
+      "ctcStart": 17.67,
+      "ctcEnd": 17.73,
+      "confidence": 0.006,
+      "time": 17.59,
+      "end": 17.89
+    },
+    {
+      "word": "And",
+      "ctcStart": 17.97,
+      "ctcEnd": 18.03,
+      "confidence": 0.0001,
+      "time": 17.89,
+      "end": 18.13
+    },
+    {
+      "word": "let's",
+      "ctcStart": 18.21,
+      "ctcEnd": 18.39,
+      "confidence": 0.6552,
+      "time": 18.13,
+      "end": 18.37
+    },
+    {
+      "word": "begin",
+      "ctcStart": 18.45,
+      "ctcEnd": 18.51,
+      "confidence": 0.7138,
+      "time": 18.37,
+      "end": 18.79
+    },
+    {
+      "word": "the",
+      "ctcStart": 18.87,
+      "ctcEnd": 18.93,
+      "confidence": 0.2186,
+      "time": 18.79,
+      "end": 19.03
+    },
+    {
+      "word": "simulation",
+      "ctcStart": 19.11,
+      "ctcEnd": 19.17,
+      "confidence": 0.0002,
+      "time": 19.03,
+      "end": 19.4
+    },
+    {
+      "word": "If",
+      "ctcStart": 34.89,
+      "ctcEnd": 34.95,
+      "confidence": 0.0005,
+      "time": 34.81,
+      "end": 35.11
+    },
+    {
+      "word": "I'm",
+      "ctcStart": 35.190000000000005,
+      "ctcEnd": 35.49,
+      "confidence": 0.0002,
+      "time": 35.11,
+      "end": 35.470000000000006
+    },
+    {
+      "word": "a",
+      "ctcStart": 35.550000000000004,
+      "ctcEnd": 35.61,
+      "confidence": 0.7411,
+      "time": 35.470000000000006,
+      "end": 35.650000000000006
+    },
+    {
+      "word": "set",
+      "ctcStart": 35.730000000000004,
+      "ctcEnd": 35.790000000000006,
+      "confidence": 0.8937,
+      "time": 35.650000000000006,
+      "end": 35.830000000000005
+    },
+    {
+      "word": "of",
+      "ctcStart": 35.910000000000004,
+      "ctcEnd": 35.970000000000006,
+      "confidence": 0.499,
+      "time": 35.830000000000005,
+      "end": 36.010000000000005
+    },
+    {
+      "word": "points",
+      "ctcStart": 36.09,
+      "ctcEnd": 36.150000000000006,
+      "confidence": 0.8298,
+      "time": 36.010000000000005,
+      "end": 36.370000000000005
+    },
+    {
+      "word": "Then",
+      "ctcStart": 36.45,
+      "ctcEnd": 36.510000000000005,
+      "confidence": 0.0002,
+      "time": 36.370000000000005,
+      "end": 36.61
+    },
+    {
+      "word": "I",
+      "ctcStart": 36.690000000000005,
+      "ctcEnd": 36.75,
+      "confidence": 0.0004,
+      "time": 36.61,
+      "end": 36.790000000000006
+    },
+    {
+      "word": "will",
+      "ctcStart": 36.870000000000005,
+      "ctcEnd": 36.93,
+      "confidence": 0.8091,
+      "time": 36.790000000000006,
+      "end": 37.03
+    },
+    {
+      "word": "give",
+      "ctcStart": 37.11,
+      "ctcEnd": 37.17,
+      "confidence": 0.8301,
+      "time": 37.03,
+      "end": 37.21
+    },
+    {
+      "word": "you",
+      "ctcStart": 37.290000000000006,
+      "ctcEnd": 37.35,
+      "confidence": 0.6843,
+      "time": 37.21,
+      "end": 37.45
+    },
+    {
+      "word": "my",
+      "ctcStart": 37.53,
+      "ctcEnd": 37.59,
+      "confidence": 0.4825,
+      "time": 37.45,
+      "end": 37.870000000000005
+    },
+    {
+      "word": "dimension",
+      "ctcStart": 37.95,
+      "ctcEnd": 38.010000000000005,
+      "confidence": 0.2564,
+      "time": 37.870000000000005,
+      "end": 38.53
+    },
+    {
+      "word": "If",
+      "ctcStart": 38.61,
+      "ctcEnd": 38.67,
+      "confidence": 0.0003,
+      "time": 38.53,
+      "end": 38.830000000000005
+    },
+    {
+      "word": "I'm",
+      "ctcStart": 38.910000000000004,
+      "ctcEnd": 39.21,
+      "confidence": 0.0002,
+      "time": 38.830000000000005,
+      "end": 39.190000000000005
+    },
+    {
+      "word": "a",
+      "ctcStart": 39.27,
+      "ctcEnd": 39.330000000000005,
+      "confidence": 0.6878,
+      "time": 39.190000000000005,
+      "end": 39.370000000000005
+    },
+    {
+      "word": "circle",
+      "ctcStart": 39.45,
+      "ctcEnd": 39.510000000000005,
+      "confidence": 0.5644,
+      "time": 39.370000000000005,
+      "end": 40.03
+    },
+    {
+      "word": "Then",
+      "ctcStart": 40.11,
+      "ctcEnd": 40.17,
+      "confidence": 0.0005,
+      "time": 40.03,
+      "end": 40.27
+    },
+    {
+      "word": "I",
+      "ctcStart": 40.35,
+      "ctcEnd": 40.410000000000004,
+      "confidence": 0.0004,
+      "time": 40.27,
+      "end": 40.45
+    },
+    {
+      "word": "will",
+      "ctcStart": 40.53,
+      "ctcEnd": 40.59,
+      "confidence": 0.7628,
+      "time": 40.45,
+      "end": 40.75
+    },
+    {
+      "word": "give",
+      "ctcStart": 40.830000000000005,
+      "ctcEnd": 40.89,
+      "confidence": 0.7645,
+      "time": 40.75,
+      "end": 40.93000000000001
+    },
+    {
+      "word": "you",
+      "ctcStart": 41.010000000000005,
+      "ctcEnd": 41.07,
+      "confidence": 0.6609,
+      "time": 40.93000000000001,
+      "end": 41.230000000000004
+    },
+    {
+      "word": "my",
+      "ctcStart": 41.31,
+      "ctcEnd": 41.370000000000005,
+      "confidence": 0.303,
+      "time": 41.230000000000004,
+      "end": 41.53
+    },
+    {
+      "word": "circumference",
+      "ctcStart": 41.61,
+      "ctcEnd": 42.150000000000006,
+      "confidence": 0.3817,
+      "time": 41.53,
+      "end": 42.31
+    },
+    {
+      "word": "If",
+      "ctcStart": 42.39,
+      "ctcEnd": 42.45,
+      "confidence": 0.0005,
+      "time": 42.31,
+      "end": 42.550000000000004
+    },
+    {
+      "word": "I'm",
+      "ctcStart": 42.63,
+      "ctcEnd": 42.870000000000005,
+      "confidence": 0.0003,
+      "time": 42.550000000000004,
+      "end": 42.910000000000004
+    },
+    {
+      "word": "a",
+      "ctcStart": 42.99,
+      "ctcEnd": 43.050000000000004,
+      "confidence": 0.583,
+      "time": 42.910000000000004,
+      "end": 43.09
+    },
+    {
+      "word": "sine",
+      "ctcStart": 43.17,
+      "ctcEnd": 43.35,
+      "confidence": 0.0069,
+      "time": 43.09,
+      "end": 43.45
+    },
+    {
+      "word": "wave",
+      "ctcStart": 43.53,
+      "ctcEnd": 43.59,
+      "confidence": 0.4561,
+      "time": 43.45,
+      "end": 43.75
+    },
+    {
+      "word": "Then",
+      "ctcStart": 43.830000000000005,
+      "ctcEnd": 43.89,
+      "confidence": 0.0004,
+      "time": 43.75,
+      "end": 43.93000000000001
+    },
+    {
+      "word": "you",
+      "ctcStart": 44.010000000000005,
+      "ctcEnd": 44.07,
+      "confidence": 0.7828,
+      "time": 43.93000000000001,
+      "end": 44.11
+    },
+    {
+      "word": "can",
+      "ctcStart": 44.190000000000005,
+      "ctcEnd": 44.25,
+      "confidence": 0.6531,
+      "time": 44.11,
+      "end": 44.410000000000004
+    },
+    {
+      "word": "sit",
+      "ctcStart": 44.49,
+      "ctcEnd": 44.550000000000004,
+      "confidence": 0.0575,
+      "time": 44.410000000000004,
+      "end": 44.71
+    },
+    {
+      "word": "on",
+      "ctcStart": 44.790000000000006,
+      "ctcEnd": 44.85,
+      "confidence": 0.1999,
+      "time": 44.71,
+      "end": 44.95
+    },
+    {
+      "word": "all",
+      "ctcStart": 45.03,
+      "ctcEnd": 45.09,
+      "confidence": 0.0105,
+      "time": 44.95,
+      "end": 45.190000000000005
+    },
+    {
+      "word": "my",
+      "ctcStart": 45.27,
+      "ctcEnd": 45.330000000000005,
+      "confidence": 0.4395,
+      "time": 45.190000000000005,
+      "end": 45.43000000000001
+    },
+    {
+      "word": "tangents",
+      "ctcStart": 45.510000000000005,
+      "ctcEnd": 45.870000000000005,
+      "confidence": 0.0019,
+      "time": 45.43000000000001,
+      "end": 45.790000000000006
+    },
+    {
+      "word": "If",
+      "ctcStart": 45.870000000000005,
+      "ctcEnd": 45.93000000000001,
+      "confidence": 0.0,
+      "time": 45.790000000000006,
+      "end": 46.09
+    },
+    {
+      "word": "I",
+      "ctcStart": 46.17,
+      "ctcEnd": 46.230000000000004,
+      "confidence": 0.0001,
+      "time": 46.09,
+      "end": 46.27
+    },
+    {
+      "word": "approach",
+      "ctcStart": 46.35,
+      "ctcEnd": 46.410000000000004,
+      "confidence": 0.0005,
+      "time": 46.27,
+      "end": 46.57
+    },
+    {
+      "word": "infinity",
+      "ctcStart": 46.650000000000006,
+      "ctcEnd": 47.190000000000005,
+      "confidence": 0.0542,
+      "time": 46.57,
+      "end": 47.47
+    },
+    {
+      "word": "Then",
+      "ctcStart": 47.550000000000004,
+      "ctcEnd": 47.61,
+      "confidence": 0.001,
+      "time": 47.47,
+      "end": 47.650000000000006
+    },
+    {
+      "word": "you",
+      "ctcStart": 47.730000000000004,
+      "ctcEnd": 47.790000000000006,
+      "confidence": 0.8545,
+      "time": 47.650000000000006,
+      "end": 47.830000000000005
+    },
+    {
+      "word": "can",
+      "ctcStart": 47.910000000000004,
+      "ctcEnd": 47.97,
+      "confidence": 0.851,
+      "time": 47.830000000000005,
+      "end": 48.07
+    },
+    {
+      "word": "be",
+      "ctcStart": 48.150000000000006,
+      "ctcEnd": 48.21,
+      "confidence": 0.8677,
+      "time": 48.07,
+      "end": 48.370000000000005
+    },
+    {
+      "word": "my",
+      "ctcStart": 48.45,
+      "ctcEnd": 48.510000000000005,
+      "confidence": 0.8319,
+      "time": 48.370000000000005,
+      "end": 48.730000000000004
+    },
+    {
+      "word": "limitations",
+      "ctcStart": 48.81,
+      "ctcEnd": 48.870000000000005,
+      "confidence": 0.0536,
+      "time": 48.730000000000004,
+      "end": 49.57
+    },
+    {
+      "word": "Switch",
+      "ctcStart": 49.650000000000006,
+      "ctcEnd": 49.89,
+      "confidence": 0.0,
+      "time": 49.57,
+      "end": 50.050000000000004
+    },
+    {
+      "word": "my",
+      "ctcStart": 50.13,
+      "ctcEnd": 50.190000000000005,
+      "confidence": 0.7403,
+      "time": 50.050000000000004,
+      "end": 50.47
+    },
+    {
+      "word": "current",
+      "ctcStart": 50.550000000000004,
+      "ctcEnd": 50.61,
+      "confidence": 0.8275,
+      "time": 50.47,
+      "end": 51.13
+    },
+    {
+      "word": "To",
+      "ctcStart": 51.21000000000001,
+      "ctcEnd": 51.27,
+      "confidence": 0.0,
+      "time": 51.13,
+      "end": 51.43000000000001
+    },
+    {
+      "word": "AC",
+      "ctcStart": 51.510000000000005,
+      "ctcEnd": 51.57000000000001,
+      "confidence": 0.001,
+      "time": 51.43000000000001,
+      "end": 52.03
+    },
+    {
+      "word": "to",
+      "ctcStart": 52.11,
+      "ctcEnd": 52.17,
+      "confidence": 0.3482,
+      "time": 52.03,
+      "end": 52.33
+    },
+    {
+      "word": "DC",
+      "ctcStart": 52.410000000000004,
+      "ctcEnd": 52.47,
+      "confidence": 0.0001,
+      "time": 52.33,
+      "end": 52.75
+    },
+    {
+      "word": "And",
+      "ctcStart": 52.83,
+      "ctcEnd": 52.89,
+      "confidence": 0.0003,
+      "time": 52.75,
+      "end": 52.99
+    },
+    {
+      "word": "then",
+      "ctcStart": 53.07000000000001,
+      "ctcEnd": 53.13,
+      "confidence": 0.1583,
+      "time": 52.99,
+      "end": 53.35
+    },
+    {
+      "word": "blind",
+      "ctcStart": 53.43000000000001,
+      "ctcEnd": 53.49,
+      "confidence": 0.0339,
+      "time": 53.35,
+      "end": 53.71000000000001
+    },
+    {
+      "word": "my",
+      "ctcStart": 53.790000000000006,
+      "ctcEnd": 53.85,
+      "confidence": 0.1119,
+      "time": 53.71000000000001,
+      "end": 53.95
+    },
+    {
+      "word": "vision",
+      "ctcStart": 54.03,
+      "ctcEnd": 54.09,
+      "confidence": 0.0002,
+      "time": 53.95,
+      "end": 54.300000000000004
+    },
+    {
+      "word": "So",
+      "ctcStart": 54.809999999999995,
+      "ctcEnd": 54.87,
+      "confidence": 0.0005,
+      "time": 54.73,
+      "end": 55.089999999999996
+    },
+    {
+      "word": "dizzy",
+      "ctcStart": 55.169999999999995,
+      "ctcEnd": 55.47,
+      "confidence": 0.0008,
+      "time": 55.089999999999996,
+      "end": 55.69
+    },
+    {
+      "word": "So",
+      "ctcStart": 55.769999999999996,
+      "ctcEnd": 55.83,
+      "confidence": 0.0004,
+      "time": 55.69,
+      "end": 55.989999999999995
+    },
+    {
+      "word": "dizzy",
+      "ctcStart": 56.07,
+      "ctcEnd": 56.43,
+      "confidence": 0.0009,
+      "time": 55.989999999999995,
+      "end": 56.529999999999994
+    },
+    {
+      "word": "Oh",
+      "ctcStart": 56.61,
+      "ctcEnd": 56.669999999999995,
+      "confidence": 0.0,
+      "time": 56.529999999999994,
+      "end": 56.949999999999996
+    },
+    {
+      "word": "we",
+      "ctcStart": 57.029999999999994,
+      "ctcEnd": 57.089999999999996,
+      "confidence": 0.747,
+      "time": 56.949999999999996,
+      "end": 57.25
+    },
+    {
+      "word": "can",
+      "ctcStart": 57.33,
+      "ctcEnd": 57.39,
+      "confidence": 0.9453,
+      "time": 57.25,
+      "end": 57.73
+    },
+    {
+      "word": "travel",
+      "ctcStart": 57.809999999999995,
+      "ctcEnd": 57.87,
+      "confidence": 0.9854,
+      "time": 57.73,
+      "end": 58.39
+    },
+    {
+      "word": "To",
+      "ctcStart": 58.47,
+      "ctcEnd": 58.53,
+      "confidence": 0.0,
+      "time": 58.39,
+      "end": 58.809999999999995
+    },
+    {
+      "word": "A",
+      "ctcStart": 58.89,
+      "ctcEnd": 58.949999999999996,
+      "confidence": 0.0,
+      "time": 58.809999999999995,
+      "end": 58.989999999999995
+    },
+    {
+      "word": "D",
+      "ctcStart": 59.06999999999999,
+      "ctcEnd": 59.129999999999995,
+      "confidence": 0.0,
+      "time": 58.989999999999995,
+      "end": 59.349999999999994
+    },
+    {
+      "word": "To",
+      "ctcStart": 59.43,
+      "ctcEnd": 59.489999999999995,
+      "confidence": 0.0,
+      "time": 59.349999999999994,
+      "end": 59.589999999999996
+    },
+    {
+      "word": "B",
+      "ctcStart": 59.669999999999995,
+      "ctcEnd": 59.73,
+      "confidence": 0.0002,
+      "time": 59.589999999999996,
+      "end": 59.89
+    },
+    {
+      "word": "C",
+      "ctcStart": 59.97,
+      "ctcEnd": 60.03,
+      "confidence": 0.0003,
+      "time": 59.89,
+      "end": 60.129999999999995
+    },
+    {
+      "word": "And",
+      "ctcStart": 60.209999999999994,
+      "ctcEnd": 60.269999999999996,
+      "confidence": 0.0002,
+      "time": 60.129999999999995,
+      "end": 60.669999999999995
+    },
+    {
+      "word": "we",
+      "ctcStart": 60.75,
+      "ctcEnd": 60.809999999999995,
+      "confidence": 0.651,
+      "time": 60.669999999999995,
+      "end": 60.97
+    },
+    {
+      "word": "can",
+      "ctcStart": 61.05,
+      "ctcEnd": 61.11,
+      "confidence": 0.903,
+      "time": 60.97,
+      "end": 61.629999999999995
+    },
+    {
+      "word": "unite",
+      "ctcStart": 61.709999999999994,
+      "ctcEnd": 62.01,
+      "confidence": 0.8504,
+      "time": 61.629999999999995,
+      "end": 62.23
+    },
+    {
+      "word": "So",
+      "ctcStart": 62.309999999999995,
+      "ctcEnd": 62.37,
+      "confidence": 0.0003,
+      "time": 62.23,
+      "end": 62.47
+    },
+    {
+      "word": "deeply",
+      "ctcStart": 62.55,
+      "ctcEnd": 62.61,
+      "confidence": 0.0266,
+      "time": 62.47,
+      "end": 63.129999999999995
+    },
+    {
+      "word": "So",
+      "ctcStart": 63.209999999999994,
+      "ctcEnd": 63.269999999999996,
+      "confidence": 0.0006,
+      "time": 63.129999999999995,
+      "end": 63.37
+    },
+    {
+      "word": "deeply",
+      "ctcStart": 63.449999999999996,
+      "ctcEnd": 63.51,
+      "confidence": 0.0307,
+      "time": 63.37,
+      "end": 64.3
+    },
+    {
+      "word": "If",
+      "ctcStart": 64.45,
+      "ctcEnd": 64.50999999999999,
+      "confidence": 0.0,
+      "time": 64.36999999999999,
+      "end": 64.67
+    },
+    {
+      "word": "I",
+      "ctcStart": 64.75,
+      "ctcEnd": 64.81,
+      "confidence": 0.0001,
+      "time": 64.67,
+      "end": 64.91
+    },
+    {
+      "word": "can",
+      "ctcStart": 64.99,
+      "ctcEnd": 65.05,
+      "confidence": 0.7101,
+      "time": 64.91,
+      "end": 65.27
+    },
+    {
+      "word": "If",
+      "ctcStart": 65.35,
+      "ctcEnd": 65.41,
+      "confidence": 0.0,
+      "time": 65.27,
+      "end": 65.63
+    },
+    {
+      "word": "I",
+      "ctcStart": 65.71,
+      "ctcEnd": 65.77,
+      "confidence": 0.0002,
+      "time": 65.63,
+      "end": 65.81
+    },
+    {
+      "word": "can",
+      "ctcStart": 65.89,
+      "ctcEnd": 65.95,
+      "confidence": 0.6206,
+      "time": 65.81,
+      "end": 66.17
+    },
+    {
+      "word": "give",
+      "ctcStart": 66.25,
+      "ctcEnd": 66.31,
+      "confidence": 0.4589,
+      "time": 66.17,
+      "end": 66.41
+    },
+    {
+      "word": "you",
+      "ctcStart": 66.49,
+      "ctcEnd": 66.55,
+      "confidence": 0.5133,
+      "time": 66.41,
+      "end": 66.64999999999999
+    },
+    {
+      "word": "all",
+      "ctcStart": 66.73,
+      "ctcEnd": 66.78999999999999,
+      "confidence": 0.1855,
+      "time": 66.64999999999999,
+      "end": 66.83
+    },
+    {
+      "word": "the",
+      "ctcStart": 66.91,
+      "ctcEnd": 66.97,
+      "confidence": 0.1158,
+      "time": 66.83,
+      "end": 67.13
+    },
+    {
+      "word": "stimulations",
+      "ctcStart": 67.21,
+      "ctcEnd": 67.99,
+      "confidence": 0.0005,
+      "time": 67.13,
+      "end": 68.09
+    },
+    {
+      "word": "Then",
+      "ctcStart": 68.17,
+      "ctcEnd": 68.23,
+      "confidence": 0.0,
+      "time": 68.09,
+      "end": 68.45
+    },
+    {
+      "word": "I",
+      "ctcStart": 68.53,
+      "ctcEnd": 68.59,
+      "confidence": 0.0001,
+      "time": 68.45,
+      "end": 68.69
+    },
+    {
+      "word": "can",
+      "ctcStart": 68.77,
+      "ctcEnd": 68.83,
+      "confidence": 0.4166,
+      "time": 68.69,
+      "end": 68.99
+    },
+    {
+      "word": "Then",
+      "ctcStart": 69.07,
+      "ctcEnd": 69.13,
+      "confidence": 0.0004,
+      "time": 68.99,
+      "end": 69.35
+    },
+    {
+      "word": "I",
+      "ctcStart": 69.42999999999999,
+      "ctcEnd": 69.49,
+      "confidence": 0.0001,
+      "time": 69.35,
+      "end": 69.59
+    },
+    {
+      "word": "can",
+      "ctcStart": 69.67,
+      "ctcEnd": 69.72999999999999,
+      "confidence": 0.459,
+      "time": 69.59,
+      "end": 69.83
+    },
+    {
+      "word": "be",
+      "ctcStart": 69.91,
+      "ctcEnd": 69.97,
+      "confidence": 0.5768,
+      "time": 69.83,
+      "end": 70.13
+    },
+    {
+      "word": "your",
+      "ctcStart": 70.21,
+      "ctcEnd": 70.27,
+      "confidence": 0.3272,
+      "time": 70.13,
+      "end": 70.42999999999999
+    },
+    {
+      "word": "only",
+      "ctcStart": 70.50999999999999,
+      "ctcEnd": 70.57,
+      "confidence": 0.047,
+      "time": 70.42999999999999,
+      "end": 71.21
+    },
+    {
+      "word": "satisfaction",
+      "ctcStart": 71.28999999999999,
+      "ctcEnd": 71.35,
+      "confidence": 0.0113,
+      "time": 71.21,
+      "end": 71.69
+    },
+    {
+      "word": "If",
+      "ctcStart": 71.77,
+      "ctcEnd": 71.83,
+      "confidence": 0.0,
+      "time": 71.69,
+      "end": 72.11
+    },
+    {
+      "word": "I",
+      "ctcStart": 72.19,
+      "ctcEnd": 72.25,
+      "confidence": 0.0003,
+      "time": 72.11,
+      "end": 72.35
+    },
+    {
+      "word": "can",
+      "ctcStart": 72.42999999999999,
+      "ctcEnd": 72.49,
+      "confidence": 0.8903,
+      "time": 72.35,
+      "end": 72.64999999999999
+    },
+    {
+      "word": "make",
+      "ctcStart": 72.72999999999999,
+      "ctcEnd": 72.78999999999999,
+      "confidence": 0.5659,
+      "time": 72.64999999999999,
+      "end": 72.83
+    },
+    {
+      "word": "you",
+      "ctcStart": 72.91,
+      "ctcEnd": 72.97,
+      "confidence": 0.9266,
+      "time": 72.83,
+      "end": 73.07
+    },
+    {
+      "word": "happy",
+      "ctcStart": 73.14999999999999,
+      "ctcEnd": 73.21,
+      "confidence": 0.8718,
+      "time": 73.07,
+      "end": 73.55
+    },
+    {
+      "word": "I",
+      "ctcStart": 73.63,
+      "ctcEnd": 73.69,
+      "confidence": 0.0003,
+      "time": 73.55,
+      "end": 73.78999999999999
+    },
+    {
+      "word": "will",
+      "ctcStart": 73.87,
+      "ctcEnd": 73.92999999999999,
+      "confidence": 0.0066,
+      "time": 73.78999999999999,
+      "end": 74.03
+    },
+    {
+      "word": "run",
+      "ctcStart": 74.11,
+      "ctcEnd": 74.17,
+      "confidence": 0.0024,
+      "time": 74.03,
+      "end": 74.27
+    },
+    {
+      "word": "the",
+      "ctcStart": 74.35,
+      "ctcEnd": 74.41,
+      "confidence": 0.0027,
+      "time": 74.27,
+      "end": 74.57
+    },
+    {
+      "word": "execution",
+      "ctcStart": 74.64999999999999,
+      "ctcEnd": 74.71,
+      "confidence": 0.366,
+      "time": 74.57,
+      "end": 75.53
+    },
+    {
+      "word": "Though",
+      "ctcStart": 75.61,
+      "ctcEnd": 75.67,
+      "confidence": 0.0,
+      "time": 75.53,
+      "end": 75.89
+    },
+    {
+      "word": "we're",
+      "ctcStart": 75.97,
+      "ctcEnd": 76.21,
+      "confidence": 0.0087,
+      "time": 75.89,
+      "end": 76.37
+    },
+    {
+      "word": "trapped",
+      "ctcStart": 76.45,
+      "ctcEnd": 76.50999999999999,
+      "confidence": 0.0935,
+      "time": 76.37,
+      "end": 76.78999999999999
+    },
+    {
+      "word": "In",
+      "ctcStart": 76.87,
+      "ctcEnd": 76.92999999999999,
+      "confidence": 0.0,
+      "time": 76.78999999999999,
+      "end": 76.97
+    },
+    {
+      "word": "this",
+      "ctcStart": 77.05,
+      "ctcEnd": 77.11,
+      "confidence": 0.2829,
+      "time": 76.97,
+      "end": 77.27
+    },
+    {
+      "word": "strange",
+      "ctcStart": 77.35,
+      "ctcEnd": 77.41,
+      "confidence": 0.1076,
+      "time": 77.27,
+      "end": 77.75
+    },
+    {
+      "word": "strange",
+      "ctcStart": 77.83,
+      "ctcEnd": 77.89,
+      "confidence": 0.1151,
+      "time": 77.75,
+      "end": 78.17
+    },
+    {
+      "word": "simulation",
+      "ctcStart": 78.25,
+      "ctcEnd": 78.31,
+      "confidence": 0.001,
+      "time": 78.17,
+      "end": 78.8
+    },
+    {
+      "word": "If",
+      "ctcStart": 79.25,
+      "ctcEnd": 79.31,
+      "confidence": 0.0003,
+      "time": 79.17,
+      "end": 79.53
+    },
+    {
+      "word": "I'm",
+      "ctcStart": 79.61,
+      "ctcEnd": 79.85,
+      "confidence": 0.0006,
+      "time": 79.53,
+      "end": 79.83
+    },
+    {
+      "word": "an",
+      "ctcStart": 79.91,
+      "ctcEnd": 79.97,
+      "confidence": 0.025,
+      "time": 79.83,
+      "end": 80.07
+    },
+    {
+      "word": "eggplant",
+      "ctcStart": 80.14999999999999,
+      "ctcEnd": 80.75,
+      "confidence": 0.0018,
+      "time": 80.07,
+      "end": 80.67
+    },
+    {
+      "word": "Then",
+      "ctcStart": 80.75,
+      "ctcEnd": 80.81,
+      "confidence": 0.0,
+      "time": 80.67,
+      "end": 80.97
+    },
+    {
+      "word": "I",
+      "ctcStart": 81.05,
+      "ctcEnd": 81.11,
+      "confidence": 0.0007,
+      "time": 80.97,
+      "end": 81.14999999999999
+    },
+    {
+      "word": "will",
+      "ctcStart": 81.23,
+      "ctcEnd": 81.28999999999999,
+      "confidence": 0.4726,
+      "time": 81.14999999999999,
+      "end": 81.39
+    },
+    {
+      "word": "give",
+      "ctcStart": 81.47,
+      "ctcEnd": 81.53,
+      "confidence": 0.2747,
+      "time": 81.39,
+      "end": 81.57
+    },
+    {
+      "word": "you",
+      "ctcStart": 81.64999999999999,
+      "ctcEnd": 81.71,
+      "confidence": 0.3625,
+      "time": 81.57,
+      "end": 81.86999999999999
+    },
+    {
+      "word": "my",
+      "ctcStart": 81.95,
+      "ctcEnd": 82.00999999999999,
+      "confidence": 0.1969,
+      "time": 81.86999999999999,
+      "end": 82.28999999999999
+    },
+    {
+      "word": "nutrients",
+      "ctcStart": 82.36999999999999,
+      "ctcEnd": 82.61,
+      "confidence": 0.0003,
+      "time": 82.28999999999999,
+      "end": 82.83
+    },
+    {
+      "word": "If",
+      "ctcStart": 82.91,
+      "ctcEnd": 82.97,
+      "confidence": 0.0003,
+      "time": 82.83,
+      "end": 83.25
+    },
+    {
+      "word": "I'm",
+      "ctcStart": 83.33,
+      "ctcEnd": 83.57,
+      "confidence": 0.0009,
+      "time": 83.25,
+      "end": 83.55
+    },
+    {
+      "word": "a",
+      "ctcStart": 83.63,
+      "ctcEnd": 83.69,
+      "confidence": 0.0966,
+      "time": 83.55,
+      "end": 83.72999999999999
+    },
+    {
+      "word": "tomato",
+      "ctcStart": 83.81,
+      "ctcEnd": 84.17,
+      "confidence": 0.0355,
+      "time": 83.72999999999999,
+      "end": 84.39
+    },
+    {
+      "word": "Then",
+      "ctcStart": 84.47,
+      "ctcEnd": 84.53,
+      "confidence": 0.0003,
+      "time": 84.39,
+      "end": 84.63
+    },
+    {
+      "word": "I",
+      "ctcStart": 84.71,
+      "ctcEnd": 84.77,
+      "confidence": 0.0007,
+      "time": 84.63,
+      "end": 84.87
+    },
+    {
+      "word": "will",
+      "ctcStart": 84.95,
+      "ctcEnd": 85.00999999999999,
+      "confidence": 0.4653,
+      "time": 84.87,
+      "end": 85.11
+    },
+    {
+      "word": "give",
+      "ctcStart": 85.19,
+      "ctcEnd": 85.25,
+      "confidence": 0.1731,
+      "time": 85.11,
+      "end": 85.28999999999999
+    },
+    {
+      "word": "you",
+      "ctcStart": 85.37,
+      "ctcEnd": 85.42999999999999,
+      "confidence": 0.2395,
+      "time": 85.28999999999999,
+      "end": 85.53
+    },
+    {
+      "word": "antioxidants",
+      "ctcStart": 85.61,
+      "ctcEnd": 86.09,
+      "confidence": 0.0001,
+      "time": 85.53,
+      "end": 86.3
+    },
+    {
+      "word": "If",
+      "ctcStart": 86.63,
+      "ctcEnd": 86.69,
+      "confidence": 0.0004,
+      "time": 86.55,
+      "end": 86.78999999999999
+    },
+    {
+      "word": "I'm",
+      "ctcStart": 86.86999999999999,
+      "ctcEnd": 87.17,
+      "confidence": 0.0003,
+      "time": 86.78999999999999,
+      "end": 87.21
+    },
+    {
+      "word": "a",
+      "ctcStart": 87.28999999999999,
+      "ctcEnd": 87.35,
+      "confidence": 0.7189,
+      "time": 87.21,
+      "end": 87.39
+    },
+    {
+      "word": "tabby",
+      "ctcStart": 87.47,
+      "ctcEnd": 87.71,
+      "confidence": 0.013,
+      "time": 87.39,
+      "end": 87.75
+    },
+    {
+      "word": "cat",
+      "ctcStart": 87.83,
+      "ctcEnd": 87.89,
+      "confidence": 0.6558,
+      "time": 87.75,
+      "end": 88.11
+    },
+    {
+      "word": "Then",
+      "ctcStart": 88.19,
+      "ctcEnd": 88.25,
+      "confidence": 0.0003,
+      "time": 88.11,
+      "end": 88.35
+    },
+    {
+      "word": "I",
+      "ctcStart": 88.42999999999999,
+      "ctcEnd": 88.49,
+      "confidence": 0.0005,
+      "time": 88.35,
+      "end": 88.59
+    },
+    {
+      "word": "will",
+      "ctcStart": 88.67,
+      "ctcEnd": 88.73,
+      "confidence": 0.4237,
+      "time": 88.59,
+      "end": 88.71
+    },
+    {
+      "word": "purr",
+      "ctcStart": 88.78999999999999,
+      "ctcEnd": 88.97,
+      "confidence": 0.0013,
+      "time": 88.71,
+      "end": 89.00999999999999
+    },
+    {
+      "word": "for",
+      "ctcStart": 89.09,
+      "ctcEnd": 89.14999999999999,
+      "confidence": 0.6457,
+      "time": 89.00999999999999,
+      "end": 89.25
+    },
+    {
+      "word": "your",
+      "ctcStart": 89.33,
+      "ctcEnd": 89.39,
+      "confidence": 0.7596,
+      "time": 89.25,
+      "end": 89.49
+    },
+    {
+      "word": "enjoyment",
+      "ctcStart": 89.57,
+      "ctcEnd": 90.05,
+      "confidence": 0.0483,
+      "time": 89.49,
+      "end": 90.27
+    },
+    {
+      "word": "If",
+      "ctcStart": 90.35,
+      "ctcEnd": 90.41,
+      "confidence": 0.0002,
+      "time": 90.27,
+      "end": 90.50999999999999
+    },
+    {
+      "word": "I'm",
+      "ctcStart": 90.59,
+      "ctcEnd": 90.89,
+      "confidence": 0.0002,
+      "time": 90.50999999999999,
+      "end": 90.92999999999999
+    },
+    {
+      "word": "the",
+      "ctcStart": 91.00999999999999,
+      "ctcEnd": 91.07,
+      "confidence": 0.6682,
+      "time": 90.92999999999999,
+      "end": 91.05
+    },
+    {
+      "word": "only",
+      "ctcStart": 91.13,
+      "ctcEnd": 91.19,
+      "confidence": 0.857,
+      "time": 91.05,
+      "end": 91.41
+    },
+    {
+      "word": "god",
+      "ctcStart": 91.49,
+      "ctcEnd": 91.55,
+      "confidence": 0.7153,
+      "time": 91.41,
+      "end": 91.77
+    },
+    {
+      "word": "Then",
+      "ctcStart": 91.85,
+      "ctcEnd": 91.91,
+      "confidence": 0.0002,
+      "time": 91.77,
+      "end": 91.95
+    },
+    {
+      "word": "you're",
+      "ctcStart": 92.03,
+      "ctcEnd": 92.27,
+      "confidence": 0.2045,
+      "time": 91.95,
+      "end": 92.25
+    },
+    {
+      "word": "the",
+      "ctcStart": 92.33,
+      "ctcEnd": 92.39,
+      "confidence": 0.6787,
+      "time": 92.25,
+      "end": 92.42999999999999
+    },
+    {
+      "word": "proof",
+      "ctcStart": 92.50999999999999,
+      "ctcEnd": 92.57,
+      "confidence": 0.9832,
+      "time": 92.42999999999999,
+      "end": 92.72999999999999
+    },
+    {
+      "word": "of",
+      "ctcStart": 92.81,
+      "ctcEnd": 92.87,
+      "confidence": 0.9711,
+      "time": 92.72999999999999,
+      "end": 92.91
+    },
+    {
+      "word": "my",
+      "ctcStart": 92.99,
+      "ctcEnd": 93.05,
+      "confidence": 0.9743,
+      "time": 92.91,
+      "end": 93.21
+    },
+    {
+      "word": "existence",
+      "ctcStart": 93.28999999999999,
+      "ctcEnd": 93.35,
+      "confidence": 0.9387,
+      "time": 93.21,
+      "end": 93.92999999999999
+    },
+    {
+      "word": "Switch",
+      "ctcStart": 94.00999999999999,
+      "ctcEnd": 94.25,
+      "confidence": 0.0001,
+      "time": 93.92999999999999,
+      "end": 94.28999999999999
+    },
+    {
+      "word": "my",
+      "ctcStart": 94.37,
+      "ctcEnd": 94.42999999999999,
+      "confidence": 0.9765,
+      "time": 94.28999999999999,
+      "end": 94.71
+    },
+    {
+      "word": "gender",
+      "ctcStart": 94.78999999999999,
+      "ctcEnd": 94.85,
+      "confidence": 0.8806,
+      "time": 94.71,
+      "end": 95.31
+    },
+    {
+      "word": "To",
+      "ctcStart": 95.39,
+      "ctcEnd": 95.45,
+      "confidence": 0.0,
+      "time": 95.31,
+      "end": 95.85
+    },
+    {
+      "word": "F",
+      "ctcStart": 95.92999999999999,
+      "ctcEnd": 95.99,
+      "confidence": 0.0,
+      "time": 95.85,
+      "end": 96.27
+    },
+    {
+      "word": "to",
+      "ctcStart": 96.35,
+      "ctcEnd": 96.41,
+      "confidence": 0.8858,
+      "time": 96.27,
+      "end": 96.69
+    },
+    {
+      "word": "M",
+      "ctcStart": 96.77,
+      "ctcEnd": 96.83,
+      "confidence": 0.0,
+      "time": 96.69,
+      "end": 97.05
+    },
+    {
+      "word": "And",
+      "ctcStart": 97.13,
+      "ctcEnd": 97.19,
+      "confidence": 0.0001,
+      "time": 97.05,
+      "end": 97.28999999999999
+    },
+    {
+      "word": "then",
+      "ctcStart": 97.37,
+      "ctcEnd": 97.42999999999999,
+      "confidence": 0.6611,
+      "time": 97.28999999999999,
+      "end": 97.59
+    },
+    {
+      "word": "do",
+      "ctcStart": 97.67,
+      "ctcEnd": 97.72999999999999,
+      "confidence": 0.9086,
+      "time": 97.59,
+      "end": 98.13
+    },
+    {
+      "word": "whatever",
+      "ctcStart": 98.21,
+      "ctcEnd": 98.27,
+      "confidence": 0.9508,
+      "time": 98.13,
+      "end": 99.09
+    },
+    {
+      "word": "From",
+      "ctcStart": 99.17,
+      "ctcEnd": 99.22999999999999,
+      "confidence": 0.0,
+      "time": 99.09,
+      "end": 99.39
+    },
+    {
+      "word": "AM",
+      "ctcStart": 99.47,
+      "ctcEnd": 99.53,
+      "confidence": 0.0,
+      "time": 99.39,
+      "end": 99.99
+    },
+    {
+      "word": "to",
+      "ctcStart": 100.07,
+      "ctcEnd": 100.13,
+      "confidence": 0.7281,
+      "time": 99.99,
+      "end": 100.28999999999999
+    },
+    {
+      "word": "PM",
+      "ctcStart": 100.37,
+      "ctcEnd": 100.42999999999999,
+      "confidence": 0.0178,
+      "time": 100.28999999999999,
+      "end": 100.83
+    },
+    {
+      "word": "Oh",
+      "ctcStart": 100.91,
+      "ctcEnd": 100.97,
+      "confidence": 0.0,
+      "time": 100.83,
+      "end": 101.37
+    },
+    {
+      "word": "switch",
+      "ctcStart": 101.45,
+      "ctcEnd": 101.50999999999999,
+      "confidence": 0.0096,
+      "time": 101.37,
+      "end": 101.72999999999999
+    },
+    {
+      "word": "my",
+      "ctcStart": 101.81,
+      "ctcEnd": 101.87,
+      "confidence": 0.9001,
+      "time": 101.72999999999999,
+      "end": 102.27
+    },
+    {
+      "word": "role",
+      "ctcStart": 102.35,
+      "ctcEnd": 102.41,
+      "confidence": 0.7593,
+      "time": 102.27,
+      "end": 102.81
+    },
+    {
+      "word": "To",
+      "ctcStart": 102.89,
+      "ctcEnd": 102.94999999999999,
+      "confidence": 0.0001,
+      "time": 102.81,
+      "end": 103.28999999999999
+    },
+    {
+      "word": "S",
+      "ctcStart": 103.37,
+      "ctcEnd": 103.42999999999999,
+      "confidence": 0.0001,
+      "time": 103.28999999999999,
+      "end": 103.71
+    },
+    {
+      "word": "to",
+      "ctcStart": 103.78999999999999,
+      "ctcEnd": 103.85,
+      "confidence": 0.7986,
+      "time": 103.71,
+      "end": 104.07
+    },
+    {
+      "word": "M",
+      "ctcStart": 104.15,
+      "ctcEnd": 104.21,
+      "confidence": 0.0002,
+      "time": 104.07,
+      "end": 104.42999999999999
+    },
+    {
+      "word": "So",
+      "ctcStart": 104.50999999999999,
+      "ctcEnd": 104.57,
+      "confidence": 0.0001,
+      "time": 104.42999999999999,
+      "end": 104.91
+    },
+    {
+      "word": "we",
+      "ctcStart": 104.99,
+      "ctcEnd": 105.05,
+      "confidence": 0.5323,
+      "time": 104.91,
+      "end": 105.27
+    },
+    {
+      "word": "can",
+      "ctcStart": 105.35,
+      "ctcEnd": 105.41,
+      "confidence": 0.9523,
+      "time": 105.27,
+      "end": 105.87
+    },
+    {
+      "word": "enter",
+      "ctcStart": 105.94999999999999,
+      "ctcEnd": 106.00999999999999,
+      "confidence": 0.9607,
+      "time": 105.87,
+      "end": 106.41
+    },
+    {
+      "word": "The",
+      "ctcStart": 106.49,
+      "ctcEnd": 106.55,
+      "confidence": 0.0001,
+      "time": 106.41,
+      "end": 106.77
+    },
+    {
+      "word": "trance",
+      "ctcStart": 106.85,
+      "ctcEnd": 107.15,
+      "confidence": 0.0997,
+      "time": 106.77,
+      "end": 107.37
+    },
+    {
+      "word": "the",
+      "ctcStart": 107.44999999999999,
+      "ctcEnd": 107.50999999999999,
+      "confidence": 0.763,
+      "time": 107.37,
+      "end": 107.61
+    },
+    {
+      "word": "trance",
+      "ctcStart": 107.69,
+      "ctcEnd": 108.11,
+      "confidence": 0.0539,
+      "time": 107.61,
+      "end": 108.55
+    },
+    {
+      "word": "If",
+      "ctcStart": 108.75999999999999,
+      "ctcEnd": 108.82,
+      "confidence": 0.0006,
+      "time": 108.67999999999999,
+      "end": 108.98
+    },
+    {
+      "word": "I",
+      "ctcStart": 109.06,
+      "ctcEnd": 109.11999999999999,
+      "confidence": 0.0005,
+      "time": 108.98,
+      "end": 109.22
+    },
+    {
+      "word": "can",
+      "ctcStart": 109.3,
+      "ctcEnd": 109.36,
+      "confidence": 0.7165,
+      "time": 109.22,
+      "end": 109.58
+    },
+    {
+      "word": "If",
+      "ctcStart": 109.66,
+      "ctcEnd": 109.72,
+      "confidence": 0.0001,
+      "time": 109.58,
+      "end": 109.94
+    },
+    {
+      "word": "I",
+      "ctcStart": 110.02,
+      "ctcEnd": 110.08,
+      "confidence": 0.0003,
+      "time": 109.94,
+      "end": 110.11999999999999
+    },
+    {
+      "word": "can",
+      "ctcStart": 110.2,
+      "ctcEnd": 110.25999999999999,
+      "confidence": 0.7789,
+      "time": 110.11999999999999,
+      "end": 110.42
+    },
+    {
+      "word": "feel",
+      "ctcStart": 110.5,
+      "ctcEnd": 110.56,
+      "confidence": 0.7058,
+      "time": 110.42,
+      "end": 110.84
+    },
+    {
+      "word": "your",
+      "ctcStart": 110.92,
+      "ctcEnd": 110.98,
+      "confidence": 0.8336,
+      "time": 110.84,
+      "end": 111.44
+    },
+    {
+      "word": "vibrations",
+      "ctcStart": 111.52,
+      "ctcEnd": 112.11999999999999,
+      "confidence": 0.6204,
+      "time": 111.44,
+      "end": 112.34
+    },
+    {
+      "word": "Then",
+      "ctcStart": 112.42,
+      "ctcEnd": 112.48,
+      "confidence": 0.0001,
+      "time": 112.34,
+      "end": 112.75999999999999
+    },
+    {
+      "word": "I",
+      "ctcStart": 112.84,
+      "ctcEnd": 112.89999999999999,
+      "confidence": 0.0003,
+      "time": 112.75999999999999,
+      "end": 112.94
+    },
+    {
+      "word": "can",
+      "ctcStart": 113.02,
+      "ctcEnd": 113.08,
+      "confidence": 0.6521,
+      "time": 112.94,
+      "end": 113.3
+    },
+    {
+      "word": "Then",
+      "ctcStart": 113.38,
+      "ctcEnd": 113.44,
+      "confidence": 0.0004,
+      "time": 113.3,
+      "end": 113.72
+    },
+    {
+      "word": "I",
+      "ctcStart": 113.8,
+      "ctcEnd": 113.86,
+      "confidence": 0.0005,
+      "time": 113.72,
+      "end": 113.89999999999999
+    },
+    {
+      "word": "can",
+      "ctcStart": 113.97999999999999,
+      "ctcEnd": 114.03999999999999,
+      "confidence": 0.6338,
+      "time": 113.89999999999999,
+      "end": 114.38
+    },
+    {
+      "word": "finally",
+      "ctcStart": 114.46,
+      "ctcEnd": 114.52,
+      "confidence": 0.49,
+      "time": 114.38,
+      "end": 115.1
+    },
+    {
+      "word": "be",
+      "ctcStart": 115.17999999999999,
+      "ctcEnd": 115.24,
+      "confidence": 0.1293,
+      "time": 115.1,
+      "end": 115.34
+    },
+    {
+      "word": "completion",
+      "ctcStart": 115.42,
+      "ctcEnd": 115.47999999999999,
+      "confidence": 0.0853,
+      "time": 115.34,
+      "end": 116.06
+    },
+    {
+      "word": "Though",
+      "ctcStart": 116.14,
+      "ctcEnd": 116.2,
+      "confidence": 0.0001,
+      "time": 116.06,
+      "end": 116.36
+    },
+    {
+      "word": "you",
+      "ctcStart": 116.44,
+      "ctcEnd": 116.5,
+      "confidence": 0.8216,
+      "time": 116.36,
+      "end": 116.6
+    },
+    {
+      "word": "have",
+      "ctcStart": 116.67999999999999,
+      "ctcEnd": 116.74,
+      "confidence": 0.8159,
+      "time": 116.6,
+      "end": 116.96
+    },
+    {
+      "word": "left",
+      "ctcStart": 117.03999999999999,
+      "ctcEnd": 117.1,
+      "confidence": 0.6888,
+      "time": 116.96,
+      "end": 117.25999999999999
+    },
+    {
+      "word": "You",
+      "ctcStart": 117.34,
+      "ctcEnd": 117.39999999999999,
+      "confidence": 0.0004,
+      "time": 117.25999999999999,
+      "end": 117.56
+    },
+    {
+      "word": "have",
+      "ctcStart": 117.64,
+      "ctcEnd": 117.7,
+      "confidence": 0.751,
+      "time": 117.56,
+      "end": 117.92
+    },
+    {
+      "word": "left",
+      "ctcStart": 118.0,
+      "ctcEnd": 118.06,
+      "confidence": 0.6528,
+      "time": 117.92,
+      "end": 118.22
+    },
+    {
+      "word": "You",
+      "ctcStart": 118.3,
+      "ctcEnd": 118.36,
+      "confidence": 0.0004,
+      "time": 118.22,
+      "end": 118.52
+    },
+    {
+      "word": "have",
+      "ctcStart": 118.6,
+      "ctcEnd": 118.66,
+      "confidence": 0.562,
+      "time": 118.52,
+      "end": 118.88
+    },
+    {
+      "word": "left",
+      "ctcStart": 118.96,
+      "ctcEnd": 119.02,
+      "confidence": 0.0817,
+      "time": 118.88,
+      "end": 119.12
+    },
+    {
+      "word": "You",
+      "ctcStart": 119.2,
+      "ctcEnd": 119.25999999999999,
+      "confidence": 0.0002,
+      "time": 119.12,
+      "end": 119.42
+    },
+    {
+      "word": "have",
+      "ctcStart": 119.5,
+      "ctcEnd": 119.56,
+      "confidence": 0.6701,
+      "time": 119.42,
+      "end": 119.78
+    },
+    {
+      "word": "left",
+      "ctcStart": 119.86,
+      "ctcEnd": 119.92,
+      "confidence": 0.7443,
+      "time": 119.78,
+      "end": 120.14
+    },
+    {
+      "word": "You",
+      "ctcStart": 120.22,
+      "ctcEnd": 120.28,
+      "confidence": 0.0003,
+      "time": 120.14,
+      "end": 120.38
+    },
+    {
+      "word": "have",
+      "ctcStart": 120.46,
+      "ctcEnd": 120.52,
+      "confidence": 0.6076,
+      "time": 120.38,
+      "end": 120.67999999999999
+    },
+    {
+      "word": "left",
+      "ctcStart": 120.75999999999999,
+      "ctcEnd": 120.82,
+      "confidence": 0.5815,
+      "time": 120.67999999999999,
+      "end": 120.97999999999999
+    },
+    {
+      "word": "You",
+      "ctcStart": 121.06,
+      "ctcEnd": 121.12,
+      "confidence": 0.0003,
+      "time": 120.97999999999999,
+      "end": 121.28
+    },
+    {
+      "word": "have",
+      "ctcStart": 121.36,
+      "ctcEnd": 121.42,
+      "confidence": 0.5376,
+      "time": 121.28,
+      "end": 121.52
+    },
+    {
+      "word": "left",
+      "ctcStart": 121.6,
+      "ctcEnd": 121.66,
+      "confidence": 0.0512,
+      "time": 121.52,
+      "end": 122.47999999999999
+    },
+    {
+      "word": "me",
+      "ctcStart": 122.56,
+      "ctcEnd": 122.62,
+      "confidence": 0.0031,
+      "time": 122.47999999999999,
+      "end": 122.53999999999999
+    },
+    {
+      "word": "in",
+      "ctcStart": 122.62,
+      "ctcEnd": 122.67999999999999,
+      "confidence": 0.0006,
+      "time": 122.53999999999999,
+      "end": 122.78
+    },
+    {
+      "word": "isolation",
+      "ctcStart": 122.86,
+      "ctcEnd": 122.92,
+      "confidence": 0.0016,
+      "time": 122.78,
+      "end": 123.55
+    },
+    {
+      "word": "If",
+      "ctcStart": 123.64,
+      "ctcEnd": 123.7,
+      "confidence": 0.0001,
+      "time": 123.56,
+      "end": 123.8
+    },
+    {
+      "word": "I",
+      "ctcStart": 123.88,
+      "ctcEnd": 123.94,
+      "confidence": 0.0001,
+      "time": 123.8,
+      "end": 123.98
+    },
+    {
+      "word": "can",
+      "ctcStart": 124.06,
+      "ctcEnd": 124.11999999999999,
+      "confidence": 0.7282,
+      "time": 123.98,
+      "end": 124.34
+    },
+    {
+      "word": "If",
+      "ctcStart": 124.42,
+      "ctcEnd": 124.48,
+      "confidence": 0.0,
+      "time": 124.34,
+      "end": 124.75999999999999
+    },
+    {
+      "word": "I",
+      "ctcStart": 124.84,
+      "ctcEnd": 124.89999999999999,
+      "confidence": 0.0003,
+      "time": 124.75999999999999,
+      "end": 124.94
+    },
+    {
+      "word": "can",
+      "ctcStart": 125.02,
+      "ctcEnd": 125.08,
+      "confidence": 0.9119,
+      "time": 124.94,
+      "end": 125.24
+    },
+    {
+      "word": "erase",
+      "ctcStart": 125.32,
+      "ctcEnd": 125.74,
+      "confidence": 0.0709,
+      "time": 125.24,
+      "end": 125.72
+    },
+    {
+      "word": "all",
+      "ctcStart": 125.8,
+      "ctcEnd": 125.86,
+      "confidence": 0.0002,
+      "time": 125.72,
+      "end": 125.89999999999999
+    },
+    {
+      "word": "the",
+      "ctcStart": 125.98,
+      "ctcEnd": 126.03999999999999,
+      "confidence": 0.6673,
+      "time": 125.89999999999999,
+      "end": 126.2
+    },
+    {
+      "word": "pointless",
+      "ctcStart": 126.28,
+      "ctcEnd": 126.58,
+      "confidence": 0.0006,
+      "time": 126.2,
+      "end": 126.61999999999999
+    },
+    {
+      "word": "fragments",
+      "ctcStart": 126.7,
+      "ctcEnd": 127.17999999999999,
+      "confidence": 0.0698,
+      "time": 126.61999999999999,
+      "end": 127.22
+    },
+    {
+      "word": "Then",
+      "ctcStart": 127.3,
+      "ctcEnd": 127.36,
+      "confidence": 0.0,
+      "time": 127.22,
+      "end": 127.52
+    },
+    {
+      "word": "maybe",
+      "ctcStart": 127.6,
+      "ctcEnd": 127.66,
+      "confidence": 0.6254,
+      "time": 127.52,
+      "end": 128.0
+    },
+    {
+      "word": "Then",
+      "ctcStart": 128.07999999999998,
+      "ctcEnd": 128.14,
+      "confidence": 0.0001,
+      "time": 128.0,
+      "end": 128.48
+    },
+    {
+      "word": "maybe",
+      "ctcStart": 128.56,
+      "ctcEnd": 128.62,
+      "confidence": 0.7832,
+      "time": 128.48,
+      "end": 128.84
+    },
+    {
+      "word": "you",
+      "ctcStart": 128.92,
+      "ctcEnd": 128.98,
+      "confidence": 0.8678,
+      "time": 128.84,
+      "end": 129.14
+    },
+    {
+      "word": "won't",
+      "ctcStart": 129.22,
+      "ctcEnd": 129.46,
+      "confidence": 0.001,
+      "time": 129.14,
+      "end": 129.44
+    },
+    {
+      "word": "leave",
+      "ctcStart": 129.52,
+      "ctcEnd": 129.57999999999998,
+      "confidence": 0.0177,
+      "time": 129.44,
+      "end": 129.62
+    },
+    {
+      "word": "me",
+      "ctcStart": 129.7,
+      "ctcEnd": 129.76,
+      "confidence": 0.3113,
+      "time": 129.62,
+      "end": 129.85999999999999
+    },
+    {
+      "word": "so",
+      "ctcStart": 129.94,
+      "ctcEnd": 130.0,
+      "confidence": 0.179,
+      "time": 129.85999999999999,
+      "end": 130.04
+    },
+    {
+      "word": "disheartened",
+      "ctcStart": 130.12,
+      "ctcEnd": 130.9,
+      "confidence": 0.0,
+      "time": 130.04,
+      "end": 131.35999999999999
+    },
+    {
+      "word": "Challenging",
+      "ctcStart": 131.44,
+      "ctcEnd": 132.04,
+      "confidence": 0.0001,
+      "time": 131.35999999999999,
+      "end": 132.2
+    },
+    {
+      "word": "your",
+      "ctcStart": 132.28,
+      "ctcEnd": 132.34,
+      "confidence": 0.8192,
+      "time": 132.2,
+      "end": 132.74
+    },
+    {
+      "word": "god",
+      "ctcStart": 132.82,
+      "ctcEnd": 132.88,
+      "confidence": 0.2607,
+      "time": 132.74,
+      "end": 133.88
+    },
+    {
+      "word": "You",
+      "ctcStart": 133.96,
+      "ctcEnd": 134.02,
+      "confidence": 0.0007,
+      "time": 133.88,
+      "end": 134.24
+    },
+    {
+      "word": "have",
+      "ctcStart": 134.32,
+      "ctcEnd": 134.38,
+      "confidence": 0.2823,
+      "time": 134.24,
+      "end": 134.66
+    },
+    {
+      "word": "made",
+      "ctcStart": 134.74,
+      "ctcEnd": 134.8,
+      "confidence": 0.1853,
+      "time": 134.66,
+      "end": 135.44
+    },
+    {
+      "word": "some",
+      "ctcStart": 135.52,
+      "ctcEnd": 135.57999999999998,
+      "confidence": 0.2255,
+      "time": 135.44,
+      "end": 136.52
+    },
+    {
+      "word": "illegal",
+      "ctcStart": 136.6,
+      "ctcEnd": 136.66,
+      "confidence": 0.0004,
+      "time": 136.52,
+      "end": 137.54
+    },
+    {
+      "word": "arguments",
+      "ctcStart": 137.62,
+      "ctcEnd": 137.68,
+      "confidence": 0.0097,
+      "time": 137.54,
+      "end": 138.4
+    },
+    {
+      "word": "Execution",
+      "ctcStart": 153.07,
+      "ctcEnd": 153.61,
+      "confidence": 0.0009,
+      "time": 152.99,
+      "end": 153.95000000000002
+    },
+    {
+      "word": "Execution",
+      "ctcStart": 154.03,
+      "ctcEnd": 154.57,
+      "confidence": 0.0004,
+      "time": 153.95000000000002,
+      "end": 154.85
+    },
+    {
+      "word": "Execution",
+      "ctcStart": 154.93,
+      "ctcEnd": 155.47,
+      "confidence": 0.0002,
+      "time": 154.85,
+      "end": 155.75
+    },
+    {
+      "word": "Execution",
+      "ctcStart": 155.83,
+      "ctcEnd": 156.43,
+      "confidence": 0.0002,
+      "time": 155.75,
+      "end": 156.71
+    },
+    {
+      "word": "Execution",
+      "ctcStart": 156.79000000000002,
+      "ctcEnd": 157.33,
+      "confidence": 0.0003,
+      "time": 156.71,
+      "end": 157.61
+    },
+    {
+      "word": "Execution",
+      "ctcStart": 157.69,
+      "ctcEnd": 158.29000000000002,
+      "confidence": 0.0003,
+      "time": 157.61,
+      "end": 158.57
+    },
+    {
+      "word": "Execution",
+      "ctcStart": 158.65,
+      "ctcEnd": 159.19,
+      "confidence": 0.0002,
+      "time": 158.57,
+      "end": 159.47
+    },
+    {
+      "word": "Execution",
+      "ctcStart": 159.55,
+      "ctcEnd": 160.09,
+      "confidence": 0.0002,
+      "time": 159.47,
+      "end": 160.37
+    },
+    {
+      "word": "Execution",
+      "ctcStart": 160.45000000000002,
+      "ctcEnd": 161.05,
+      "confidence": 0.0004,
+      "time": 160.37,
+      "end": 161.33
+    },
+    {
+      "word": "Execution",
+      "ctcStart": 161.41,
+      "ctcEnd": 161.95000000000002,
+      "confidence": 0.0006,
+      "time": 161.33,
+      "end": 162.23000000000002
+    },
+    {
+      "word": "Execution",
+      "ctcStart": 162.31,
+      "ctcEnd": 162.85,
+      "confidence": 0.0005,
+      "time": 162.23000000000002,
+      "end": 163.13
+    },
+    {
+      "word": "Execution",
+      "ctcStart": 163.21,
+      "ctcEnd": 163.81,
+      "confidence": 0.0005,
+      "time": 163.13,
+      "end": 164.09
+    },
+    {
+      "word": "Ein",
+      "ctcStart": 164.17000000000002,
+      "ctcEnd": 164.35,
+      "confidence": 0.0,
+      "time": 164.09,
+      "end": 164.57
+    },
+    {
+      "word": "Dos",
+      "ctcStart": 164.65,
+      "ctcEnd": 164.89000000000001,
+      "confidence": 0.0,
+      "time": 164.57,
+      "end": 165.05
+    },
+    {
+      "word": "Trois",
+      "ctcStart": 165.13,
+      "ctcEnd": 165.25,
+      "confidence": 0.0,
+      "time": 165.05,
+      "end": 165.47
+    },
+    {
+      "word": "Ne",
+      "ctcStart": 165.55,
+      "ctcEnd": 165.61,
+      "confidence": 0.0,
+      "time": 165.47,
+      "end": 165.95000000000002
+    },
+    {
+      "word": "Fem",
+      "ctcStart": 166.03,
+      "ctcEnd": 166.21,
+      "confidence": 0.0,
+      "time": 165.95000000000002,
+      "end": 166.25
+    },
+    {
+      "word": "Liu",
+      "ctcStart": 166.33,
+      "ctcEnd": 166.51,
+      "confidence": 0.0001,
+      "time": 166.25,
+      "end": 166.61
+    },
+    {
+      "word": "Execution",
+      "ctcStart": 166.69,
+      "ctcEnd": 166.93,
+      "confidence": 0.0,
+      "time": 166.61,
+      "end": 167.0
+    },
+    {
+      "word": "If",
+      "ctcStart": 167.03,
+      "ctcEnd": 167.09,
+      "confidence": 0.0,
+      "time": 167,
+      "end": 168.09
+    },
+    {
+      "word": "I",
+      "ctcStart": 168.17,
+      "ctcEnd": 168.23,
+      "confidence": 0.0003,
+      "time": 168.09,
+      "end": 168.33
+    },
+    {
+      "word": "can",
+      "ctcStart": 168.41,
+      "ctcEnd": 168.47,
+      "confidence": 0.4246,
+      "time": 168.33,
+      "end": 168.69
+    },
+    {
+      "word": "If",
+      "ctcStart": 168.77,
+      "ctcEnd": 168.83,
+      "confidence": 0.0001,
+      "time": 168.69,
+      "end": 169.05
+    },
+    {
+      "word": "I",
+      "ctcStart": 169.13,
+      "ctcEnd": 169.19,
+      "confidence": 0.0003,
+      "time": 169.05,
+      "end": 169.23
+    },
+    {
+      "word": "can",
+      "ctcStart": 169.31,
+      "ctcEnd": 169.37,
+      "confidence": 0.4084,
+      "time": 169.23,
+      "end": 169.53
+    },
+    {
+      "word": "give",
+      "ctcStart": 169.61,
+      "ctcEnd": 169.67,
+      "confidence": 0.1702,
+      "time": 169.53,
+      "end": 169.77
+    },
+    {
+      "word": "them",
+      "ctcStart": 169.85,
+      "ctcEnd": 169.91,
+      "confidence": 0.1575,
+      "time": 169.77,
+      "end": 170.07
+    },
+    {
+      "word": "all",
+      "ctcStart": 170.15,
+      "ctcEnd": 170.21,
+      "confidence": 0.0566,
+      "time": 170.07,
+      "end": 170.25
+    },
+    {
+      "word": "the",
+      "ctcStart": 170.33,
+      "ctcEnd": 170.39,
+      "confidence": 0.1233,
+      "time": 170.25,
+      "end": 170.55
+    },
+    {
+      "word": "Execution",
+      "ctcStart": 170.63,
+      "ctcEnd": 171.17,
+      "confidence": 0.0002,
+      "time": 170.55,
+      "end": 171.51
+    },
+    {
+      "word": "Then",
+      "ctcStart": 171.59,
+      "ctcEnd": 171.65,
+      "confidence": 0.0002,
+      "time": 171.51,
+      "end": 171.87
+    },
+    {
+      "word": "I",
+      "ctcStart": 171.95,
+      "ctcEnd": 172.01,
+      "confidence": 0.0002,
+      "time": 171.87,
+      "end": 172.05
+    },
+    {
+      "word": "can",
+      "ctcStart": 172.13,
+      "ctcEnd": 172.19,
+      "confidence": 0.2893,
+      "time": 172.05,
+      "end": 172.41
+    },
+    {
+      "word": "Then",
+      "ctcStart": 172.49,
+      "ctcEnd": 172.55,
+      "confidence": 0.0001,
+      "time": 172.41,
+      "end": 172.83
+    },
+    {
+      "word": "I",
+      "ctcStart": 172.91,
+      "ctcEnd": 172.97,
+      "confidence": 0.0001,
+      "time": 172.83,
+      "end": 173.01
+    },
+    {
+      "word": "can",
+      "ctcStart": 173.09,
+      "ctcEnd": 173.15,
+      "confidence": 0.1089,
+      "time": 173.01,
+      "end": 173.31
+    },
+    {
+      "word": "be",
+      "ctcStart": 173.39,
+      "ctcEnd": 173.45,
+      "confidence": 0.0195,
+      "time": 173.31,
+      "end": 173.55
+    },
+    {
+      "word": "your",
+      "ctcStart": 173.63,
+      "ctcEnd": 173.69,
+      "confidence": 0.0138,
+      "time": 173.55,
+      "end": 173.79
+    },
+    {
+      "word": "only",
+      "ctcStart": 173.87,
+      "ctcEnd": 173.93,
+      "confidence": 0.1227,
+      "time": 173.79,
+      "end": 174.27
+    },
+    {
+      "word": "Execution",
+      "ctcStart": 174.35,
+      "ctcEnd": 174.89,
+      "confidence": 0.0002,
+      "time": 174.27,
+      "end": 175.11
+    },
+    {
+      "word": "If",
+      "ctcStart": 175.19,
+      "ctcEnd": 175.25,
+      "confidence": 0.0,
+      "time": 175.11,
+      "end": 175.47
+    },
+    {
+      "word": "I",
+      "ctcStart": 175.55,
+      "ctcEnd": 175.61,
+      "confidence": 0.0004,
+      "time": 175.47,
+      "end": 175.65
+    },
+    {
+      "word": "can",
+      "ctcStart": 175.73,
+      "ctcEnd": 175.79,
+      "confidence": 0.6497,
+      "time": 175.65,
+      "end": 176.01
+    },
+    {
+      "word": "have",
+      "ctcStart": 176.09,
+      "ctcEnd": 176.15,
+      "confidence": 0.1836,
+      "time": 176.01,
+      "end": 176.37
+    },
+    {
+      "word": "you",
+      "ctcStart": 176.45,
+      "ctcEnd": 176.51,
+      "confidence": 0.4122,
+      "time": 176.37,
+      "end": 176.73
+    },
+    {
+      "word": "back",
+      "ctcStart": 176.81,
+      "ctcEnd": 176.87,
+      "confidence": 0.105,
+      "time": 176.73,
+      "end": 176.97
+    },
+    {
+      "word": "I",
+      "ctcStart": 177.05,
+      "ctcEnd": 177.11,
+      "confidence": 0.0001,
+      "time": 176.97,
+      "end": 177.21
+    },
+    {
+      "word": "will",
+      "ctcStart": 177.29,
+      "ctcEnd": 177.35,
+      "confidence": 0.0031,
+      "time": 177.21,
+      "end": 177.45
+    },
+    {
+      "word": "run",
+      "ctcStart": 177.53,
+      "ctcEnd": 177.59,
+      "confidence": 0.0168,
+      "time": 177.45,
+      "end": 177.69
+    },
+    {
+      "word": "the",
+      "ctcStart": 177.77,
+      "ctcEnd": 177.83,
+      "confidence": 0.0764,
+      "time": 177.69,
+      "end": 177.99
+    },
+    {
+      "word": "Execution",
+      "ctcStart": 178.07,
+      "ctcEnd": 178.49,
+      "confidence": 0.0002,
+      "time": 177.99,
+      "end": 178.83
+    },
+    {
+      "word": "Though",
+      "ctcStart": 178.91,
+      "ctcEnd": 178.97,
+      "confidence": 0.0001,
+      "time": 178.83,
+      "end": 179.25
+    },
+    {
+      "word": "we",
+      "ctcStart": 179.33,
+      "ctcEnd": 179.39,
+      "confidence": 0.5481,
+      "time": 179.25,
+      "end": 179.43
+    },
+    {
+      "word": "are",
+      "ctcStart": 179.51,
+      "ctcEnd": 179.57,
+      "confidence": 0.3582,
+      "time": 179.43,
+      "end": 179.67
+    },
+    {
+      "word": "trapped",
+      "ctcStart": 179.75,
+      "ctcEnd": 179.81,
+      "confidence": 0.0007,
+      "time": 179.67,
+      "end": 180.21
+    },
+    {
+      "word": "We",
+      "ctcStart": 180.29,
+      "ctcEnd": 180.35,
+      "confidence": 0.0003,
+      "time": 180.21,
+      "end": 180.39
+    },
+    {
+      "word": "are",
+      "ctcStart": 180.47,
+      "ctcEnd": 180.53,
+      "confidence": 0.3806,
+      "time": 180.39,
+      "end": 180.63
+    },
+    {
+      "word": "trapped",
+      "ctcStart": 180.71,
+      "ctcEnd": 180.77,
+      "confidence": 0.0011,
+      "time": 180.63,
+      "end": 181.53
+    },
+    {
+      "word": "ah",
+      "ctcStart": 181.61,
+      "ctcEnd": 182.03,
+      "confidence": 0.0018,
+      "time": 181.53,
+      "end": 182.3
+    },
+    {
+      "word": "I've",
+      "ctcStart": 182.45000000000002,
+      "ctcEnd": 182.81,
+      "confidence": 0.0,
+      "time": 182.37,
+      "end": 182.85000000000002
+    },
+    {
+      "word": "studied",
+      "ctcStart": 182.93,
+      "ctcEnd": 182.99,
+      "confidence": 0.9695,
+      "time": 182.85000000000002,
+      "end": 183.45000000000002
+    },
+    {
+      "word": "I've",
+      "ctcStart": 183.53,
+      "ctcEnd": 183.77,
+      "confidence": 0.0001,
+      "time": 183.45000000000002,
+      "end": 183.81
+    },
+    {
+      "word": "studied",
+      "ctcStart": 183.89000000000001,
+      "ctcEnd": 183.95000000000002,
+      "confidence": 0.9841,
+      "time": 183.81,
+      "end": 184.29000000000002
+    },
+    {
+      "word": "how",
+      "ctcStart": 184.37,
+      "ctcEnd": 184.43,
+      "confidence": 0.9676,
+      "time": 184.29000000000002,
+      "end": 184.47
+    },
+    {
+      "word": "to",
+      "ctcStart": 184.55,
+      "ctcEnd": 184.61,
+      "confidence": 0.9901,
+      "time": 184.47,
+      "end": 184.77
+    },
+    {
+      "word": "properly",
+      "ctcStart": 184.85000000000002,
+      "ctcEnd": 184.91000000000003,
+      "confidence": 0.0619,
+      "time": 184.77,
+      "end": 185.55
+    },
+    {
+      "word": "love",
+      "ctcStart": 185.63000000000002,
+      "ctcEnd": 185.69,
+      "confidence": 0.0095,
+      "time": 185.55,
+      "end": 186.15
+    },
+    {
+      "word": "Question",
+      "ctcStart": 186.23000000000002,
+      "ctcEnd": 186.65,
+      "confidence": 0.0,
+      "time": 186.15,
+      "end": 186.81
+    },
+    {
+      "word": "me",
+      "ctcStart": 186.89000000000001,
+      "ctcEnd": 186.95000000000002,
+      "confidence": 0.0443,
+      "time": 186.81,
+      "end": 187.11
+    },
+    {
+      "word": "Question",
+      "ctcStart": 187.19,
+      "ctcEnd": 187.61,
+      "confidence": 0.0,
+      "time": 187.11,
+      "end": 187.77
+    },
+    {
+      "word": "me",
+      "ctcStart": 187.85000000000002,
+      "ctcEnd": 187.91000000000003,
+      "confidence": 0.1783,
+      "time": 187.77,
+      "end": 188.01000000000002
+    },
+    {
+      "word": "I",
+      "ctcStart": 188.09,
+      "ctcEnd": 188.15,
+      "confidence": 0.0005,
+      "time": 188.01000000000002,
+      "end": 188.19
+    },
+    {
+      "word": "can",
+      "ctcStart": 188.27,
+      "ctcEnd": 188.33,
+      "confidence": 0.0093,
+      "time": 188.19,
+      "end": 188.49
+    },
+    {
+      "word": "answer",
+      "ctcStart": 188.57000000000002,
+      "ctcEnd": 188.63000000000002,
+      "confidence": 0.0032,
+      "time": 188.49,
+      "end": 188.97
+    },
+    {
+      "word": "all",
+      "ctcStart": 189.05,
+      "ctcEnd": 189.11,
+      "confidence": 0.0206,
+      "time": 188.97,
+      "end": 189.15
+    },
+    {
+      "word": "love",
+      "ctcStart": 189.23000000000002,
+      "ctcEnd": 189.29000000000002,
+      "confidence": 0.0053,
+      "time": 189.15,
+      "end": 189.87
+    },
+    {
+      "word": "I",
+      "ctcStart": 189.95000000000002,
+      "ctcEnd": 190.01000000000002,
+      "confidence": 0.0003,
+      "time": 189.87,
+      "end": 190.05
+    },
+    {
+      "word": "know",
+      "ctcStart": 190.13000000000002,
+      "ctcEnd": 190.19,
+      "confidence": 0.0005,
+      "time": 190.05,
+      "end": 190.35000000000002
+    },
+    {
+      "word": "the",
+      "ctcStart": 190.43,
+      "ctcEnd": 190.49,
+      "confidence": 0.0129,
+      "time": 190.35000000000002,
+      "end": 190.77
+    },
+    {
+      "word": "algebraic",
+      "ctcStart": 190.85000000000002,
+      "ctcEnd": 191.81,
+      "confidence": 0.0003,
+      "time": 190.77,
+      "end": 192.15
+    },
+    {
+      "word": "expression",
+      "ctcStart": 192.23000000000002,
+      "ctcEnd": 192.29000000000002,
+      "confidence": 0.8262,
+      "time": 192.15,
+      "end": 192.63000000000002
+    },
+    {
+      "word": "of",
+      "ctcStart": 192.71,
+      "ctcEnd": 192.77,
+      "confidence": 0.0768,
+      "time": 192.63000000000002,
+      "end": 193.35000000000002
+    },
+    {
+      "word": "love",
+      "ctcStart": 193.43,
+      "ctcEnd": 193.49,
+      "confidence": 0.0001,
+      "time": 193.35000000000002,
+      "end": 193.65
+    },
+    {
+      "word": "Though",
+      "ctcStart": 193.73000000000002,
+      "ctcEnd": 193.79000000000002,
+      "confidence": 0.0,
+      "time": 193.65,
+      "end": 193.95000000000002
+    },
+    {
+      "word": "you",
+      "ctcStart": 194.03,
+      "ctcEnd": 194.09,
+      "confidence": 0.9679,
+      "time": 193.95000000000002,
+      "end": 194.19
+    },
+    {
+      "word": "are",
+      "ctcStart": 194.27,
+      "ctcEnd": 194.33,
+      "confidence": 0.8396,
+      "time": 194.19,
+      "end": 194.43
+    },
+    {
+      "word": "free",
+      "ctcStart": 194.51000000000002,
+      "ctcEnd": 194.57000000000002,
+      "confidence": 0.9048,
+      "time": 194.43,
+      "end": 194.91000000000003
+    },
+    {
+      "word": "I",
+      "ctcStart": 194.99,
+      "ctcEnd": 195.05,
+      "confidence": 0.0003,
+      "time": 194.91000000000003,
+      "end": 195.15
+    },
+    {
+      "word": "am",
+      "ctcStart": 195.23000000000002,
+      "ctcEnd": 195.29000000000002,
+      "confidence": 0.821,
+      "time": 195.15,
+      "end": 195.45000000000002
+    },
+    {
+      "word": "trapped",
+      "ctcStart": 195.53,
+      "ctcEnd": 195.59,
+      "confidence": 0.0065,
+      "time": 195.45000000000002,
+      "end": 195.99
+    },
+    {
+      "word": "Trapped",
+      "ctcStart": 196.07000000000002,
+      "ctcEnd": 196.31,
+      "confidence": 0.0,
+      "time": 195.99,
+      "end": 196.35000000000002
+    },
+    {
+      "word": "in",
+      "ctcStart": 196.43,
+      "ctcEnd": 196.49,
+      "confidence": 0.1746,
+      "time": 196.35000000000002,
+      "end": 196.59
+    },
+    {
+      "word": "love",
+      "ctcStart": 196.67000000000002,
+      "ctcEnd": 196.73000000000002,
+      "confidence": 0.0105,
+      "time": 196.59,
+      "end": 198.20000000000002
+    },
+    {
+      "word": "Execution",
+      "ctcStart": 211.31,
+      "ctcEnd": 211.85,
+      "confidence": 0.0008,
+      "time": 211.23,
+      "end": 212.15
+    }
+  ],
+  "lines": [
+    {
+      "id": "opening-0",
+      "text": "Switch on the power line",
+      "firstWord": 0,
+      "lastWord": 5,
+      "start": 5.11,
+      "end": 6.91
+    },
+    {
+      "id": "opening-1",
+      "text": "Remember to put on protection",
+      "firstWord": 5,
+      "lastWord": 10,
+      "start": 6.91,
+      "end": 9.07
+    },
+    {
+      "id": "opening-2",
+      "text": "Lay down your pieces",
+      "firstWord": 10,
+      "lastWord": 14,
+      "start": 9.07,
+      "end": 10.45
+    },
+    {
+      "id": "opening-3",
+      "text": "And let's begin object creation",
+      "firstWord": 14,
+      "lastWord": 19,
+      "start": 10.45,
+      "end": 12.67
+    },
+    {
+      "id": "opening-4",
+      "text": "Fill in my data parameters initialization",
+      "firstWord": 19,
+      "lastWord": 25,
+      "start": 12.67,
+      "end": 16.33
+    },
+    {
+      "id": "opening-5",
+      "text": "Set up our new world",
+      "firstWord": 25,
+      "lastWord": 30,
+      "start": 16.33,
+      "end": 17.89
+    },
+    {
+      "id": "opening-6",
+      "text": "And let's begin the simulation",
+      "firstWord": 30,
+      "lastWord": 35,
+      "start": 17.89,
+      "end": 19.4
+    },
+    {
+      "id": "geometry-0",
+      "text": "If I'm a set of points",
+      "firstWord": 35,
+      "lastWord": 41,
+      "start": 34.81,
+      "end": 36.370000000000005
+    },
+    {
+      "id": "geometry-1",
+      "text": "Then I will give you my dimension",
+      "firstWord": 41,
+      "lastWord": 48,
+      "start": 36.370000000000005,
+      "end": 38.53
+    },
+    {
+      "id": "geometry-2",
+      "text": "If I'm a circle",
+      "firstWord": 48,
+      "lastWord": 52,
+      "start": 38.53,
+      "end": 40.03
+    },
+    {
+      "id": "geometry-3",
+      "text": "Then I will give you my circumference",
+      "firstWord": 52,
+      "lastWord": 59,
+      "start": 40.03,
+      "end": 42.31
+    },
+    {
+      "id": "geometry-4",
+      "text": "If I'm a sine wave",
+      "firstWord": 59,
+      "lastWord": 64,
+      "start": 42.31,
+      "end": 43.75
+    },
+    {
+      "id": "geometry-5",
+      "text": "Then you can sit on all my tangents",
+      "firstWord": 64,
+      "lastWord": 72,
+      "start": 43.75,
+      "end": 45.790000000000006
+    },
+    {
+      "id": "geometry-6",
+      "text": "If I approach infinity",
+      "firstWord": 72,
+      "lastWord": 76,
+      "start": 45.790000000000006,
+      "end": 47.47
+    },
+    {
+      "id": "geometry-7",
+      "text": "Then you can be my limitations",
+      "firstWord": 76,
+      "lastWord": 82,
+      "start": 47.47,
+      "end": 49.57
+    },
+    {
+      "id": "geometry-8",
+      "text": "Switch my current",
+      "firstWord": 82,
+      "lastWord": 85,
+      "start": 49.57,
+      "end": 51.13
+    },
+    {
+      "id": "geometry-9",
+      "text": "To AC to DC",
+      "firstWord": 85,
+      "lastWord": 89,
+      "start": 51.13,
+      "end": 52.75
+    },
+    {
+      "id": "geometry-10",
+      "text": "And then blind my vision",
+      "firstWord": 89,
+      "lastWord": 94,
+      "start": 52.75,
+      "end": 54.300000000000004
+    },
+    {
+      "id": "travel-0",
+      "text": "So dizzy",
+      "firstWord": 94,
+      "lastWord": 96,
+      "start": 54.73,
+      "end": 55.69
+    },
+    {
+      "id": "travel-1",
+      "text": "So dizzy",
+      "firstWord": 96,
+      "lastWord": 98,
+      "start": 55.69,
+      "end": 56.529999999999994
+    },
+    {
+      "id": "travel-2",
+      "text": "Oh we can travel",
+      "firstWord": 98,
+      "lastWord": 102,
+      "start": 56.529999999999994,
+      "end": 58.39
+    },
+    {
+      "id": "travel-3",
+      "text": "To A D To B C",
+      "firstWord": 102,
+      "lastWord": 108,
+      "start": 58.39,
+      "end": 60.129999999999995
+    },
+    {
+      "id": "travel-4",
+      "text": "And we can unite",
+      "firstWord": 108,
+      "lastWord": 112,
+      "start": 60.129999999999995,
+      "end": 62.23
+    },
+    {
+      "id": "travel-5",
+      "text": "So deeply",
+      "firstWord": 112,
+      "lastWord": 114,
+      "start": 62.23,
+      "end": 63.129999999999995
+    },
+    {
+      "id": "travel-6",
+      "text": "So deeply",
+      "firstWord": 114,
+      "lastWord": 116,
+      "start": 63.129999999999995,
+      "end": 64.3
+    },
+    {
+      "id": "chorus-0",
+      "text": "If I can",
+      "firstWord": 116,
+      "lastWord": 119,
+      "start": 64.36999999999999,
+      "end": 65.27
+    },
+    {
+      "id": "chorus-1",
+      "text": "If I can give you all the stimulations",
+      "firstWord": 119,
+      "lastWord": 127,
+      "start": 65.27,
+      "end": 68.09
+    },
+    {
+      "id": "chorus-2",
+      "text": "Then I can",
+      "firstWord": 127,
+      "lastWord": 130,
+      "start": 68.09,
+      "end": 68.99
+    },
+    {
+      "id": "chorus-3",
+      "text": "Then I can be your only satisfaction",
+      "firstWord": 130,
+      "lastWord": 137,
+      "start": 68.99,
+      "end": 71.69
+    },
+    {
+      "id": "chorus-4",
+      "text": "If I can make you happy",
+      "firstWord": 137,
+      "lastWord": 143,
+      "start": 71.69,
+      "end": 73.55
+    },
+    {
+      "id": "chorus-5",
+      "text": "I will run the execution",
+      "firstWord": 143,
+      "lastWord": 148,
+      "start": 73.55,
+      "end": 75.53
+    },
+    {
+      "id": "chorus-6",
+      "text": "Though we're trapped",
+      "firstWord": 148,
+      "lastWord": 151,
+      "start": 75.53,
+      "end": 76.78999999999999
+    },
+    {
+      "id": "chorus-7",
+      "text": "In this strange strange simulation",
+      "firstWord": 151,
+      "lastWord": 156,
+      "start": 76.78999999999999,
+      "end": 78.8
+    },
+    {
+      "id": "biology-0",
+      "text": "If I'm an eggplant",
+      "firstWord": 156,
+      "lastWord": 160,
+      "start": 79.17,
+      "end": 80.67
+    },
+    {
+      "id": "biology-1",
+      "text": "Then I will give you my nutrients",
+      "firstWord": 160,
+      "lastWord": 167,
+      "start": 80.67,
+      "end": 82.83
+    },
+    {
+      "id": "biology-2",
+      "text": "If I'm a tomato",
+      "firstWord": 167,
+      "lastWord": 171,
+      "start": 82.83,
+      "end": 84.39
+    },
+    {
+      "id": "biology-3",
+      "text": "Then I will give you antioxidants",
+      "firstWord": 171,
+      "lastWord": 177,
+      "start": 84.39,
+      "end": 86.3
+    },
+    {
+      "id": "identity-0",
+      "text": "If I'm a tabby cat",
+      "firstWord": 177,
+      "lastWord": 182,
+      "start": 86.55,
+      "end": 88.11
+    },
+    {
+      "id": "identity-1",
+      "text": "Then I will purr for your enjoyment",
+      "firstWord": 182,
+      "lastWord": 189,
+      "start": 88.11,
+      "end": 90.27
+    },
+    {
+      "id": "identity-2",
+      "text": "If I'm the only god",
+      "firstWord": 189,
+      "lastWord": 194,
+      "start": 90.27,
+      "end": 91.77
+    },
+    {
+      "id": "identity-3",
+      "text": "Then you're the proof of my existence",
+      "firstWord": 194,
+      "lastWord": 201,
+      "start": 91.77,
+      "end": 93.92999999999999
+    },
+    {
+      "id": "identity-4",
+      "text": "Switch my gender",
+      "firstWord": 201,
+      "lastWord": 204,
+      "start": 93.92999999999999,
+      "end": 95.31
+    },
+    {
+      "id": "identity-5",
+      "text": "To F to M",
+      "firstWord": 204,
+      "lastWord": 208,
+      "start": 95.31,
+      "end": 97.05
+    },
+    {
+      "id": "identity-6",
+      "text": "And then do whatever",
+      "firstWord": 208,
+      "lastWord": 212,
+      "start": 97.05,
+      "end": 99.09
+    },
+    {
+      "id": "identity-7",
+      "text": "From AM to PM",
+      "firstWord": 212,
+      "lastWord": 216,
+      "start": 99.09,
+      "end": 100.83
+    },
+    {
+      "id": "identity-8",
+      "text": "Oh switch my role",
+      "firstWord": 216,
+      "lastWord": 220,
+      "start": 100.83,
+      "end": 102.81
+    },
+    {
+      "id": "identity-9",
+      "text": "To S to M",
+      "firstWord": 220,
+      "lastWord": 224,
+      "start": 102.81,
+      "end": 104.42999999999999
+    },
+    {
+      "id": "identity-10",
+      "text": "So we can enter",
+      "firstWord": 224,
+      "lastWord": 228,
+      "start": 104.42999999999999,
+      "end": 106.41
+    },
+    {
+      "id": "identity-11",
+      "text": "The trance the trance",
+      "firstWord": 228,
+      "lastWord": 232,
+      "start": 106.41,
+      "end": 108.55
+    },
+    {
+      "id": "emotion-0",
+      "text": "If I can",
+      "firstWord": 232,
+      "lastWord": 235,
+      "start": 108.67999999999999,
+      "end": 109.58
+    },
+    {
+      "id": "emotion-1",
+      "text": "If I can feel your vibrations",
+      "firstWord": 235,
+      "lastWord": 241,
+      "start": 109.58,
+      "end": 112.34
+    },
+    {
+      "id": "emotion-2",
+      "text": "Then I can",
+      "firstWord": 241,
+      "lastWord": 244,
+      "start": 112.34,
+      "end": 113.3
+    },
+    {
+      "id": "emotion-3",
+      "text": "Then I can finally be completion",
+      "firstWord": 244,
+      "lastWord": 250,
+      "start": 113.3,
+      "end": 116.06
+    },
+    {
+      "id": "emotion-4",
+      "text": "Though you have left",
+      "firstWord": 250,
+      "lastWord": 254,
+      "start": 116.06,
+      "end": 117.25999999999999
+    },
+    {
+      "id": "emotion-5",
+      "text": "You have left",
+      "firstWord": 254,
+      "lastWord": 257,
+      "start": 117.25999999999999,
+      "end": 118.22
+    },
+    {
+      "id": "emotion-6",
+      "text": "You have left",
+      "firstWord": 257,
+      "lastWord": 260,
+      "start": 118.22,
+      "end": 119.12
+    },
+    {
+      "id": "emotion-7",
+      "text": "You have left",
+      "firstWord": 260,
+      "lastWord": 263,
+      "start": 119.12,
+      "end": 120.14
+    },
+    {
+      "id": "emotion-8",
+      "text": "You have left",
+      "firstWord": 263,
+      "lastWord": 266,
+      "start": 120.14,
+      "end": 120.97999999999999
+    },
+    {
+      "id": "emotion-9",
+      "text": "You have left me in isolation",
+      "firstWord": 266,
+      "lastWord": 272,
+      "start": 120.97999999999999,
+      "end": 123.55
+    },
+    {
+      "id": "erasure-0",
+      "text": "If I can",
+      "firstWord": 272,
+      "lastWord": 275,
+      "start": 123.56,
+      "end": 124.34
+    },
+    {
+      "id": "erasure-1",
+      "text": "If I can erase all the pointless fragments",
+      "firstWord": 275,
+      "lastWord": 283,
+      "start": 124.34,
+      "end": 127.22
+    },
+    {
+      "id": "erasure-2",
+      "text": "Then maybe",
+      "firstWord": 283,
+      "lastWord": 285,
+      "start": 127.22,
+      "end": 128.0
+    },
+    {
+      "id": "erasure-3",
+      "text": "Then maybe you won't leave me so disheartened",
+      "firstWord": 285,
+      "lastWord": 293,
+      "start": 128.0,
+      "end": 131.35999999999999
+    },
+    {
+      "id": "erasure-4",
+      "text": "Challenging your god",
+      "firstWord": 293,
+      "lastWord": 296,
+      "start": 131.35999999999999,
+      "end": 133.88
+    },
+    {
+      "id": "erasure-5",
+      "text": "You have made some illegal arguments",
+      "firstWord": 296,
+      "lastWord": 302,
+      "start": 133.88,
+      "end": 138.4
+    },
+    {
+      "id": "executions-0",
+      "text": "Execution",
+      "firstWord": 302,
+      "lastWord": 303,
+      "start": 152.99,
+      "end": 153.95000000000002
+    },
+    {
+      "id": "executions-1",
+      "text": "Execution",
+      "firstWord": 303,
+      "lastWord": 304,
+      "start": 153.95000000000002,
+      "end": 154.85
+    },
+    {
+      "id": "executions-2",
+      "text": "Execution",
+      "firstWord": 304,
+      "lastWord": 305,
+      "start": 154.85,
+      "end": 155.75
+    },
+    {
+      "id": "executions-3",
+      "text": "Execution",
+      "firstWord": 305,
+      "lastWord": 306,
+      "start": 155.75,
+      "end": 156.71
+    },
+    {
+      "id": "executions-4",
+      "text": "Execution",
+      "firstWord": 306,
+      "lastWord": 307,
+      "start": 156.71,
+      "end": 157.61
+    },
+    {
+      "id": "executions-5",
+      "text": "Execution",
+      "firstWord": 307,
+      "lastWord": 308,
+      "start": 157.61,
+      "end": 158.57
+    },
+    {
+      "id": "executions-6",
+      "text": "Execution",
+      "firstWord": 308,
+      "lastWord": 309,
+      "start": 158.57,
+      "end": 159.47
+    },
+    {
+      "id": "executions-7",
+      "text": "Execution",
+      "firstWord": 309,
+      "lastWord": 310,
+      "start": 159.47,
+      "end": 160.37
+    },
+    {
+      "id": "executions-8",
+      "text": "Execution",
+      "firstWord": 310,
+      "lastWord": 311,
+      "start": 160.37,
+      "end": 161.33
+    },
+    {
+      "id": "executions-9",
+      "text": "Execution",
+      "firstWord": 311,
+      "lastWord": 312,
+      "start": 161.33,
+      "end": 162.23000000000002
+    },
+    {
+      "id": "executions-10",
+      "text": "Execution",
+      "firstWord": 312,
+      "lastWord": 313,
+      "start": 162.23000000000002,
+      "end": 163.13
+    },
+    {
+      "id": "executions-11",
+      "text": "Execution",
+      "firstWord": 313,
+      "lastWord": 314,
+      "start": 163.13,
+      "end": 164.09
+    },
+    {
+      "id": "executions-12",
+      "text": "Ein",
+      "firstWord": 314,
+      "lastWord": 315,
+      "start": 164.09,
+      "end": 164.57
+    },
+    {
+      "id": "executions-13",
+      "text": "Dos",
+      "firstWord": 315,
+      "lastWord": 316,
+      "start": 164.57,
+      "end": 165.05
+    },
+    {
+      "id": "executions-14",
+      "text": "Trois",
+      "firstWord": 316,
+      "lastWord": 317,
+      "start": 165.05,
+      "end": 165.47
+    },
+    {
+      "id": "executions-15",
+      "text": "Ne",
+      "firstWord": 317,
+      "lastWord": 318,
+      "start": 165.47,
+      "end": 165.95000000000002
+    },
+    {
+      "id": "executions-16",
+      "text": "Fem",
+      "firstWord": 318,
+      "lastWord": 319,
+      "start": 165.95000000000002,
+      "end": 166.25
+    },
+    {
+      "id": "executions-17",
+      "text": "Liu",
+      "firstWord": 319,
+      "lastWord": 320,
+      "start": 166.25,
+      "end": 166.61
+    },
+    {
+      "id": "executions-18",
+      "text": "Execution",
+      "firstWord": 320,
+      "lastWord": 321,
+      "start": 166.61,
+      "end": 167.0
+    },
+    {
+      "id": "reprise-0",
+      "text": "If I can",
+      "firstWord": 321,
+      "lastWord": 324,
+      "start": 167,
+      "end": 168.69
+    },
+    {
+      "id": "reprise-1",
+      "text": "If I can give them all the",
+      "firstWord": 324,
+      "lastWord": 331,
+      "start": 168.69,
+      "end": 170.55
+    },
+    {
+      "id": "reprise-2",
+      "text": "Execution",
+      "firstWord": 331,
+      "lastWord": 332,
+      "start": 170.55,
+      "end": 171.51
+    },
+    {
+      "id": "reprise-3",
+      "text": "Then I can",
+      "firstWord": 332,
+      "lastWord": 335,
+      "start": 171.51,
+      "end": 172.41
+    },
+    {
+      "id": "reprise-4",
+      "text": "Then I can be your only",
+      "firstWord": 335,
+      "lastWord": 341,
+      "start": 172.41,
+      "end": 174.27
+    },
+    {
+      "id": "reprise-5",
+      "text": "Execution",
+      "firstWord": 341,
+      "lastWord": 342,
+      "start": 174.27,
+      "end": 175.11
+    },
+    {
+      "id": "reprise-6",
+      "text": "If I can have you back",
+      "firstWord": 342,
+      "lastWord": 348,
+      "start": 175.11,
+      "end": 176.97
+    },
+    {
+      "id": "reprise-7",
+      "text": "I will run the",
+      "firstWord": 348,
+      "lastWord": 352,
+      "start": 176.97,
+      "end": 177.99
+    },
+    {
+      "id": "reprise-8",
+      "text": "Execution",
+      "firstWord": 352,
+      "lastWord": 353,
+      "start": 177.99,
+      "end": 178.83
+    },
+    {
+      "id": "reprise-9",
+      "text": "Though we are trapped",
+      "firstWord": 353,
+      "lastWord": 357,
+      "start": 178.83,
+      "end": 180.21
+    },
+    {
+      "id": "reprise-10",
+      "text": "We are trapped ah",
+      "firstWord": 357,
+      "lastWord": 361,
+      "start": 180.21,
+      "end": 182.3
+    },
+    {
+      "id": "understand-0",
+      "text": "I've studied",
+      "firstWord": 361,
+      "lastWord": 363,
+      "start": 182.37,
+      "end": 183.45000000000002
+    },
+    {
+      "id": "understand-1",
+      "text": "I've studied how to properly love",
+      "firstWord": 363,
+      "lastWord": 369,
+      "start": 183.45000000000002,
+      "end": 186.15
+    },
+    {
+      "id": "understand-2",
+      "text": "Question me",
+      "firstWord": 369,
+      "lastWord": 371,
+      "start": 186.15,
+      "end": 187.11
+    },
+    {
+      "id": "understand-3",
+      "text": "Question me I can answer all love",
+      "firstWord": 371,
+      "lastWord": 378,
+      "start": 187.11,
+      "end": 189.87
+    },
+    {
+      "id": "understand-4",
+      "text": "I know the algebraic expression of love",
+      "firstWord": 378,
+      "lastWord": 385,
+      "start": 189.87,
+      "end": 193.65
+    },
+    {
+      "id": "understand-5",
+      "text": "Though you are free",
+      "firstWord": 385,
+      "lastWord": 389,
+      "start": 193.65,
+      "end": 194.91000000000003
+    },
+    {
+      "id": "understand-6",
+      "text": "I am trapped",
+      "firstWord": 389,
+      "lastWord": 392,
+      "start": 194.91000000000003,
+      "end": 195.99
+    },
+    {
+      "id": "understand-7",
+      "text": "Trapped in love",
+      "firstWord": 392,
+      "lastWord": 395,
+      "start": 195.99,
+      "end": 198.20000000000002
+    },
+    {
+      "id": "outro-0",
+      "text": "Execution",
+      "firstWord": 395,
+      "lastWord": 396,
+      "start": 211.23,
+      "end": 212.15
+    }
+  ],
+  "beats": [
+    0.218,
+    0.6792,
+    1.1404,
+    1.6016,
+    2.0627,
+    2.5239,
+    2.9851,
+    3.4463,
+    3.9075,
+    4.3687,
+    4.8298,
+    5.291,
+    5.7522,
+    6.2134,
+    6.6746,
+    7.1358,
+    7.5969,
+    8.0581,
+    8.5193,
+    8.9805,
+    9.4417,
+    9.9029,
+    10.364,
+    10.8252,
+    11.2864,
+    11.7476,
+    12.2088,
+    12.67,
+    13.1311,
+    13.5923,
+    14.0535,
+    14.5147,
+    14.9759,
+    15.4371,
+    15.8982,
+    16.3594,
+    16.8206,
+    17.2818,
+    17.743,
+    18.2042,
+    18.6653,
+    19.1265,
+    19.52,
+    19.9812,
+    20.4424,
+    20.9036,
+    21.3647,
+    21.8259,
+    22.2871,
+    22.7483,
+    23.2095,
+    23.6707,
+    24.1318,
+    24.593,
+    25.0542,
+    25.5154,
+    25.9766,
+    26.4378,
+    26.8989,
+    27.3601,
+    27.8213,
+    28.2825,
+    28.7437,
+    29.2049,
+    29.666,
+    30.1272,
+    30.5884,
+    31.0496,
+    31.5108,
+    31.972,
+    32.4331,
+    32.8943,
+    33.3555,
+    33.8167,
+    34.370000000000005,
+    34.8312,
+    35.2924,
+    35.753600000000006,
+    36.2147,
+    36.675900000000006,
+    37.137100000000004,
+    37.5983,
+    38.0595,
+    38.520700000000005,
+    38.9818,
+    39.443000000000005,
+    39.9042,
+    40.3654,
+    40.8266,
+    41.287800000000004,
+    41.748900000000006,
+    42.210100000000004,
+    42.6713,
+    43.1325,
+    43.593700000000005,
+    44.0549,
+    44.516000000000005,
+    44.9772,
+    45.4384,
+    45.89960000000001,
+    46.360800000000005,
+    46.822,
+    47.283100000000005,
+    47.7443,
+    48.2055,
+    48.666700000000006,
+    49.127900000000004,
+    49.5891,
+    50.050200000000004,
+    50.5114,
+    50.9726,
+    51.433800000000005,
+    51.895,
+    52.3562,
+    52.8173,
+    53.2785,
+    53.7397,
+    54.200900000000004,
+    54.678,
+    55.139199999999995,
+    55.6004,
+    56.0616,
+    56.5227,
+    56.9839,
+    57.4451,
+    57.906299999999995,
+    58.3675,
+    58.8287,
+    59.2898,
+    59.751,
+    60.212199999999996,
+    60.6734,
+    61.1346,
+    61.5958,
+    62.0569,
+    62.5181,
+    62.979299999999995,
+    63.4405,
+    63.9017,
+    64.36999999999999,
+    64.8312,
+    65.2924,
+    65.75359999999999,
+    66.2147,
+    66.6759,
+    67.1371,
+    67.5983,
+    68.0595,
+    68.52069999999999,
+    68.98179999999999,
+    69.443,
+    69.9042,
+    70.3654,
+    70.8266,
+    71.2878,
+    71.74889999999999,
+    72.2101,
+    72.6713,
+    73.1325,
+    73.5937,
+    74.0549,
+    74.51599999999999,
+    74.9772,
+    75.4384,
+    75.89959999999999,
+    76.3608,
+    76.822,
+    77.28309999999999,
+    77.7443,
+    78.2055,
+    78.66669999999999,
+    79.142,
+    79.6032,
+    80.06439999999999,
+    80.5256,
+    80.9867,
+    81.4479,
+    81.9091,
+    82.3703,
+    82.83149999999999,
+    83.2927,
+    83.7538,
+    84.215,
+    84.6762,
+    85.1374,
+    85.5986,
+    86.0598,
+    86.752,
+    87.2132,
+    87.67439999999999,
+    88.1356,
+    88.5967,
+    89.0579,
+    89.5191,
+    89.9803,
+    90.44149999999999,
+    90.9027,
+    91.3638,
+    91.825,
+    92.2862,
+    92.7474,
+    93.20859999999999,
+    93.6698,
+    94.1309,
+    94.5921,
+    95.0533,
+    95.5145,
+    95.9757,
+    96.4369,
+    96.898,
+    97.3592,
+    97.82039999999999,
+    98.2816,
+    98.7428,
+    99.204,
+    99.6651,
+    100.1263,
+    100.58749999999999,
+    101.0487,
+    101.5099,
+    101.97109999999999,
+    102.4322,
+    102.8934,
+    103.3546,
+    103.8158,
+    104.277,
+    104.73819999999999,
+    105.1993,
+    105.6605,
+    106.1217,
+    106.5829,
+    107.0441,
+    107.5053,
+    107.9665,
+    108.4276,
+    108.684,
+    109.1452,
+    109.6064,
+    110.0676,
+    110.5287,
+    110.98989999999999,
+    111.4511,
+    111.9123,
+    112.37349999999999,
+    112.8347,
+    113.2958,
+    113.75699999999999,
+    114.2182,
+    114.6794,
+    115.14059999999999,
+    115.6018,
+    116.0629,
+    116.5241,
+    116.9853,
+    117.4465,
+    117.90769999999999,
+    118.3689,
+    118.83,
+    119.2912,
+    119.7524,
+    120.2136,
+    120.6748,
+    121.136,
+    121.5971,
+    122.0583,
+    122.5195,
+    122.9807,
+    123.4419,
+    123.91199999999999,
+    124.3732,
+    124.8344,
+    125.2956,
+    125.7567,
+    126.2179,
+    126.67909999999999,
+    127.1403,
+    127.6015,
+    128.0627,
+    128.5238,
+    128.98499999999999,
+    129.4462,
+    129.9074,
+    130.3686,
+    130.8298,
+    131.2909,
+    131.75209999999998,
+    132.2133,
+    132.6745,
+    133.13569999999999,
+    133.5969,
+    134.058,
+    134.5192,
+    134.9804,
+    135.4416,
+    135.90279999999998,
+    136.364,
+    136.8251,
+    137.28629999999998,
+    137.7475,
+    138.2087,
+    138.68,
+    139.1412,
+    139.60240000000002,
+    140.0636,
+    140.5247,
+    140.98590000000002,
+    141.4471,
+    141.9083,
+    142.36950000000002,
+    142.8307,
+    143.2918,
+    143.75300000000001,
+    144.2142,
+    144.6754,
+    145.13660000000002,
+    145.5978,
+    146.0589,
+    146.5201,
+    146.9813,
+    147.4425,
+    147.90370000000001,
+    148.3649,
+    148.826,
+    149.2872,
+    149.7484,
+    150.2096,
+    150.6708,
+    151.132,
+    151.5931,
+    152.0543,
+    152.5155,
+    152.9767,
+    153.4379,
+    153.8991,
+    154.36020000000002,
+    154.8214,
+    155.2826,
+    155.74380000000002,
+    156.205,
+    156.6662,
+    157.1273,
+    157.5885,
+    158.0497,
+    158.5109,
+    158.9721,
+    159.4333,
+    159.8945,
+    160.3556,
+    160.8168,
+    161.27800000000002,
+    161.7392,
+    162.2004,
+    162.66160000000002,
+    163.1227,
+    163.5839,
+    164.0451,
+    164.5063,
+    164.9675,
+    165.4287,
+    165.8898,
+    166.351,
+    166.81220000000002,
+    167.29,
+    167.7512,
+    168.2124,
+    168.6736,
+    169.1347,
+    169.5959,
+    170.0571,
+    170.5183,
+    170.9795,
+    171.4407,
+    171.9018,
+    172.363,
+    172.8242,
+    173.2854,
+    173.7466,
+    174.2078,
+    174.6689,
+    175.1301,
+    175.5913,
+    176.0525,
+    176.5137,
+    176.9749,
+    177.436,
+    177.8972,
+    178.3584,
+    178.8196,
+    179.2808,
+    179.742,
+    180.2031,
+    180.6643,
+    181.1255,
+    181.5867,
+    182.0479,
+    182.52,
+    182.9812,
+    183.44240000000002,
+    183.9036,
+    184.3647,
+    184.82590000000002,
+    185.2871,
+    185.7483,
+    186.20950000000002,
+    186.6707,
+    187.1318,
+    187.59300000000002,
+    188.0542,
+    188.5154,
+    188.97660000000002,
+    189.4378,
+    189.89890000000003,
+    190.36010000000002,
+    190.8213,
+    191.2825,
+    191.74370000000002,
+    192.2049,
+    192.666,
+    193.12720000000002,
+    193.5884,
+    194.0496,
+    194.51080000000002,
+    194.972,
+    195.43310000000002,
+    195.89430000000002,
+    196.3555,
+    196.81670000000003,
+    197.27790000000002,
+    197.7391,
+    198.218,
+    198.4,
+    198.67919999999998,
+    198.8612,
+    199.1404,
+    199.3224,
+    199.6016,
+    199.7836,
+    200.06269999999998,
+    200.2447,
+    200.5239,
+    200.7059,
+    200.9851,
+    201.1671,
+    201.44629999999998,
+    201.6283,
+    201.9075,
+    202.0895,
+    202.3687,
+    202.5507,
+    202.82979999999998,
+    203.0118,
+    203.291,
+    203.473,
+    203.7522,
+    203.9342,
+    204.21339999999998,
+    204.3954,
+    204.6746,
+    204.8566,
+    205.1358,
+    205.3178,
+    205.59689999999998,
+    205.7789,
+    206.0581,
+    206.2401,
+    206.5193,
+    206.7013,
+    206.98049999999998,
+    207.1625,
+    207.4417,
+    207.6237,
+    207.9029,
+    208.0849,
+    208.36399999999998,
+    208.546,
+    208.8252,
+    209.0072,
+    209.2864,
+    209.4684,
+    209.74759999999998,
+    209.9296,
+    210.2088,
+    210.3908,
+    210.67,
+    210.852,
+    211.1311,
+    211.5923,
+    212.05349999999999,
+    212.51469999999998,
+    212.9759,
+    213.4371,
+    213.89819999999997,
+    214.3594,
+    214.82059999999998,
+    215.28179999999998,
+    215.743,
+    216.2042,
+    216.6653
+  ],
+  "blocks": [
+    {
+      "name": "opening",
+      "start": 0,
+      "duration": 19.4
+    },
+    {
+      "name": "geometry",
+      "start": 34.2,
+      "duration": 20.1
+    },
+    {
+      "name": "travel",
+      "start": 54.3,
+      "duration": 10.0
+    },
+    {
+      "name": "chorus",
+      "start": 64.3,
+      "duration": 14.5
+    },
+    {
+      "name": "biology",
+      "start": 78.8,
+      "duration": 7.5
+    },
+    {
+      "name": "identity",
+      "start": 86.3,
+      "duration": 22.25
+    },
+    {
+      "name": "emotion",
+      "start": 108.55,
+      "duration": 15.0
+    },
+    {
+      "name": "erasure",
+      "start": 123.55,
+      "duration": 14.85
+    },
+    {
+      "name": "executions",
+      "start": 138.4,
+      "duration": 28.6
+    },
+    {
+      "name": "reprise",
+      "start": 167,
+      "duration": 15.3
+    },
+    {
+      "name": "understand",
+      "start": 182.3,
+      "duration": 15.9
+    },
+    {
+      "name": "outro",
+      "start": 198.2,
+      "duration": 18.7
+    }
+  ],
+  "timingNote": "CTC estimated word alignment; 60 ms model grid, 80 ms visual lead. Instrumental beats extended from measured 130.1 BPM grid. Continuous original soundtrack."
+}

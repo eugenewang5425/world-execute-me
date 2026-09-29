@@ -1,0 +1,22 @@
+{
+  "name": "world-execute-me",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Code-rendered world.execute(me); MV: Canvas 2D, WebGL2 and GLSL, native 4K at 60 fps.",
+  "scripts": {
+    "preview": "node serve.mjs",
+    "render": "node render-worldme-4k.mjs",
+    "prepare:audio": "node prepare-audio.mjs"
+  },
+  "dependencies": {
+    "ffmpeg-static": "^5.2.0",
+    "puppeteer-core": "25.12.0"
+  },
+  "engines": {
+    "node": ">=24"
+  },
+  "optionalDependencies": {
+    "@ffprobe-installer/win32-x64": "5.1.0"
+  }
+}

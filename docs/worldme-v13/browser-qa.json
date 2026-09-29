@@ -1,0 +1,115 @@
+{
+  "passed": true,
+  "studies": [
+    {
+      "name": "opening",
+      "frames": 2052,
+      "checked": 258,
+      "phases": [
+        "type launch command / move terminal aside",
+        "process alive / golden-section cursor",
+        "eight identical sandbox allocations",
+        "flat construction / relief world",
+        "simulation waves / sandbox wraps",
+        "parallel simulation flight"
+      ],
+      "maxStdout": 1118.1826171875,
+      "maxShakeGain": 0,
+      "deterministic": true
+    },
+    {
+      "name": "geometry",
+      "frames": 1206,
+      "checked": 152,
+      "phases": [
+        "dimension boundary continuously becomes circle",
+        "rolling circle / cycloid contact trace / reposition",
+        "same circle / sin cos / depth surface",
+        "same sine / tangent contact",
+        "growth / exponential envelope presses amplitude",
+        "same bounded curve / AC / DC / shutter"
+      ],
+      "maxStdout": 1045.6083984375,
+      "maxShakeGain": 0,
+      "deterministic": true
+    },
+    {
+      "name": "training",
+      "frames": 222,
+      "checked": 29,
+      "phases": [
+        "training iterations approach you / front tracked"
+      ],
+      "maxStdout": 1190.7568359375,
+      "maxShakeGain": 0.6599999999999999,
+      "deterministic": true
+    },
+    {
+      "name": "execution",
+      "frames": 846,
+      "checked": 107,
+      "phases": [
+        "cursor division / 1D 2D 3D spatial lattice",
+        "multilingual / native script spatial counting"
+      ],
+      "maxStdout": 537.5888671875,
+      "maxShakeGain": 1,
+      "deterministic": true
+    },
+    {
+      "name": "love",
+      "frames": 1845,
+      "checked": 310,
+      "phases": [
+        "all forms of love / 2D curves unfold into 3D",
+        "you leaves / me remains in heart boundary",
+        "heart unlit / same surface particles / containment ring",
+        "dead sandbox array / few survivors / execution turns all red",
+        "attempt / cracked screen / retained matrix / me exits"
+      ],
+      "maxStdout": 1081.8955078125,
+      "maxShakeGain": 1,
+      "deterministic": true
+    }
+  ],
+  "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 Laptop GPU (0x00002D58) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "finalImpact": {
+    "before": {
+      "x": 960,
+      "y": 470,
+      "z": -1.10020898829422,
+      "stopped": false
+    },
+    "at": {
+      "x": 960,
+      "y": 470,
+      "z": 0,
+      "stopped": true
+    },
+    "after": {
+      "x": 960,
+      "y": 470,
+      "z": -250.54140444155,
+      "stopped": true
+    },
+    "questions": [
+      {
+        "gain": 1,
+        "dx": 1.4412397691114125,
+        "dy": 7.957881846738562,
+        "zoom": 1.036,
+        "invert": false,
+        "hit": "Question"
+      },
+      {
+        "gain": 1,
+        "dx": -13.660066131087998,
+        "dy": -6.738705906406978,
+        "zoom": 1.036,
+        "invert": false,
+        "hit": "Question"
+      }
+    ],
+    "windows": 4
+  }
+}

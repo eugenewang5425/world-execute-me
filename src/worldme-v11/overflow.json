@@ -1,0 +1,37 @@
+{
+  "dtype": "float32",
+  "unroll": 32,
+  "lr": 0.006,
+  "trace": [
+    {
+      "epoch": 0,
+      "a": 1.1299999952316284,
+      "loss": 77.95970916748047,
+      "gradient": 4415.41650390625
+    },
+    {
+      "epoch": 1,
+      "a": -25.362499237060547,
+      "loss": "inf",
+      "gradient": "-inf"
+    },
+    {
+      "epoch": 2,
+      "a": "inf",
+      "loss": "inf",
+      "gradient": "nan"
+    },
+    {
+      "epoch": 3,
+      "a": "nan",
+      "loss": "nan",
+      "gradient": "nan"
+    },
+    {
+      "epoch": 4,
+      "a": "nan",
+      "loss": "nan",
+      "gradient": "nan"
+    }
+  ]
+}

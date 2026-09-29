@@ -1,0 +1,340 @@
+{
+  "passed": true,
+  "inheritedLoveFrames": [
+    {
+      "frame": 11130,
+      "invert": false,
+      "expectedMAE": 0.0611938978909465,
+      "oppositeMAE": 231.99746415252056
+    },
+    {
+      "frame": 11131,
+      "invert": false,
+      "expectedMAE": 0.059514049639917695,
+      "oppositeMAE": 232.00597591949588
+    },
+    {
+      "frame": 11132,
+      "invert": false,
+      "expectedMAE": 0.060699588477366256,
+      "oppositeMAE": 232.00593171296296
+    },
+    {
+      "frame": 11133,
+      "invert": true,
+      "expectedMAE": 1.3857783564814814,
+      "oppositeMAE": 225.28695666152262
+    },
+    {
+      "frame": 11134,
+      "invert": true,
+      "expectedMAE": 1.3859431262860082,
+      "oppositeMAE": 225.29762651105966
+    },
+    {
+      "frame": 11135,
+      "invert": false,
+      "expectedMAE": 0.032564139660493825,
+      "oppositeMAE": 226.42944235468107
+    },
+    {
+      "frame": 11136,
+      "invert": false,
+      "expectedMAE": 0.03370949074074074,
+      "oppositeMAE": 226.41037326388889
+    },
+    {
+      "frame": 11137,
+      "invert": false,
+      "expectedMAE": 0.03281330375514403,
+      "oppositeMAE": 226.50034963348764
+    },
+    {
+      "frame": 11138,
+      "invert": true,
+      "expectedMAE": 1.3859672389403292,
+      "oppositeMAE": 225.3734688464506
+    },
+    {
+      "frame": 11139,
+      "invert": true,
+      "expectedMAE": 1.6026797196502058,
+      "oppositeMAE": 233.00156732253086
+    },
+    {
+      "frame": 11140,
+      "invert": true,
+      "expectedMAE": 1.6042992862654322,
+      "oppositeMAE": 233.0104447980967
+    },
+    {
+      "frame": 11141,
+      "invert": false,
+      "expectedMAE": 0.05194267618312757,
+      "oppositeMAE": 232.10564155735597
+    },
+    {
+      "frame": 11142,
+      "invert": false,
+      "expectedMAE": 0.05596547067901234,
+      "oppositeMAE": 232.09938432355966
+    },
+    {
+      "frame": 11143,
+      "invert": true,
+      "expectedMAE": 1.602514949845679,
+      "oppositeMAE": 233.00578301826133
+    },
+    {
+      "frame": 11144,
+      "invert": true,
+      "expectedMAE": 1.6030936535493827,
+      "oppositeMAE": 233.0123738104424
+    },
+    {
+      "frame": 11145,
+      "invert": false,
+      "expectedMAE": 0.05147649819958848,
+      "oppositeMAE": 232.0998304076646
+    },
+    {
+      "frame": 11146,
+      "invert": false,
+      "expectedMAE": 0.05424945344650206,
+      "oppositeMAE": 232.11542325745884
+    },
+    {
+      "frame": 11147,
+      "invert": true,
+      "expectedMAE": 1.6037165637860082,
+      "oppositeMAE": 233.04243827160494
+    },
+    {
+      "frame": 11148,
+      "invert": true,
+      "expectedMAE": 1.6043635866769548,
+      "oppositeMAE": 233.04330230838477
+    },
+    {
+      "frame": 11149,
+      "invert": true,
+      "expectedMAE": 1.6042751736111112,
+      "oppositeMAE": 233.0444034529321
+    },
+    {
+      "frame": 11150,
+      "invert": false,
+      "expectedMAE": 0.05271428112139918,
+      "oppositeMAE": 232.13804896476339
+    },
+    {
+      "frame": 11151,
+      "invert": false,
+      "expectedMAE": 0.053546167695473254,
+      "oppositeMAE": 232.12954925411523
+    },
+    {
+      "frame": 11152,
+      "invert": false,
+      "expectedMAE": 0.052649980709876545,
+      "oppositeMAE": 232.1310000321502
+    },
+    {
+      "frame": 11153,
+      "invert": true,
+      "expectedMAE": 1.6027199074074074,
+      "oppositeMAE": 233.04320183899176
+    },
+    {
+      "frame": 11154,
+      "invert": true,
+      "expectedMAE": 1.602466724537037,
+      "oppositeMAE": 233.04246640303498
+    },
+    {
+      "frame": 11155,
+      "invert": true,
+      "expectedMAE": 1.6029610339506173,
+      "oppositeMAE": 233.05194669495884
+    },
+    {
+      "frame": 11156,
+      "invert": false,
+      "expectedMAE": 0.033809960133744855,
+      "oppositeMAE": 232.12702144418725
+    },
+    {
+      "frame": 11157,
+      "invert": false,
+      "expectedMAE": 0.034408757716049385,
+      "oppositeMAE": 232.1273148148148
+    },
+    {
+      "frame": 11158,
+      "invert": false,
+      "expectedMAE": 0.03396267361111111,
+      "oppositeMAE": 232.12678031764403
+    },
+    {
+      "frame": 11159,
+      "invert": false,
+      "expectedMAE": 0.03589570473251029,
+      "oppositeMAE": 232.1250964506173
+    },
+    {
+      "frame": 11160,
+      "invert": true,
+      "expectedMAE": 1.6046850887345678,
+      "oppositeMAE": 233.03960503472223
+    },
+    {
+      "frame": 11161,
+      "invert": true,
+      "expectedMAE": 1.6057339891975309,
+      "oppositeMAE": 233.03905446244855
+    },
+    {
+      "frame": 11162,
+      "invert": true,
+      "expectedMAE": 1.6051432291666667,
+      "oppositeMAE": 233.04220116383746
+    },
+    {
+      "frame": 11163,
+      "invert": false,
+      "expectedMAE": 0.034645865483539096,
+      "oppositeMAE": 232.13890094521605
+    },
+    {
+      "frame": 11164,
+      "invert": false,
+      "expectedMAE": 0.03537326388888889,
+      "oppositeMAE": 232.12765239197532
+    },
+    {
+      "frame": 11165,
+      "invert": false,
+      "expectedMAE": 0.03499549897119342,
+      "oppositeMAE": 232.12608506944446
+    },
+    {
+      "frame": 11166,
+      "invert": true,
+      "expectedMAE": 1.6049985532407407,
+      "oppositeMAE": 233.04197611239712
+    },
+    {
+      "frame": 11167,
+      "invert": true,
+      "expectedMAE": 1.6056214634773662,
+      "oppositeMAE": 233.05924479166666
+    },
+    {
+      "frame": 11168,
+      "invert": false,
+      "expectedMAE": 0.03555009002057613,
+      "oppositeMAE": 232.13350372942386
+    }
+  ],
+  "heldGenerations": [
+    {
+      "generation": 1,
+      "light": true,
+      "backgroundMedians": [
+        244.0,
+        244.0
+      ]
+    },
+    {
+      "generation": 2,
+      "light": false,
+      "backgroundMedians": [
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "generation": 3,
+      "light": true,
+      "backgroundMedians": [
+        244.0,
+        244.0
+      ]
+    },
+    {
+      "generation": 4,
+      "light": false,
+      "backgroundMedians": [
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "generation": 5,
+      "light": true,
+      "backgroundMedians": [
+        244.0,
+        244.0
+      ]
+    },
+    {
+      "generation": 6,
+      "light": false,
+      "backgroundMedians": [
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "generation": 7,
+      "light": true,
+      "backgroundMedians": [
+        244.0,
+        244.0
+      ]
+    },
+    {
+      "generation": 8,
+      "light": false,
+      "backgroundMedians": [
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "generation": 9,
+      "light": true,
+      "backgroundMedians": [
+        244.0,
+        244.0
+      ]
+    },
+    {
+      "generation": 10,
+      "light": false,
+      "backgroundMedians": [
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "generation": 11,
+      "light": true,
+      "backgroundMedians": [
+        244.0,
+        244.0
+      ]
+    },
+    {
+      "generation": 12,
+      "light": false,
+      "backgroundMedians": [
+        8.0,
+        8.0
+      ]
+    }
+  ],
+  "repeatWordImpulses": 115,
+  "loveWindows": 4,
+  "inversionIntervals": 35
+}

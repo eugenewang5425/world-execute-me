@@ -1,0 +1,3 @@
+export const FX=await fetch(new URL('./effects.json',import.meta.url)).then(r=>r.json());
+export function effectAt(frame){let gain=0,hit=null;for(const e of FX.shake){let age=frame-e.frame;if(age>=0&&age<e.duration){let g=e.gain*(1-age/e.duration);if(g>gain){gain=g;hit=e;}}}return {gain,dx:Math.sin(frame*2.3)*gain*14,dy:Math.cos(frame*1.7)*gain*9,zoom:1+gain*.036,invert:FX.inversions.some(([a,b])=>frame>=a&&frame<b),hit:hit?.word??null};}
+export function applyEffects(c,source,frame){const s=effectAt(frame);c.save();c.translate(960+s.dx,540+s.dy);c.scale(s.zoom,s.zoom);c.drawImage(source,-960,-540);c.restore();if(s.invert){c.save();c.globalCompositeOperation='difference';c.fillStyle='#fff';c.fillRect(0,0,1920,1080);c.restore();}return s;}

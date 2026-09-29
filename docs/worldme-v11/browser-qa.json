@@ -1,0 +1,137 @@
+{
+  "passed": true,
+  "studies": [
+    {
+      "study": "opening",
+      "frames": 2052,
+      "checked": 229,
+      "maxCursor": 1118.1826171875,
+      "minContrast": 213,
+      "phases": [
+        "cursor / pull back",
+        "Enable-Power",
+        "Enable-Protection",
+        "New-Object -Name me",
+        "Set-Parameters",
+        "Start-Simulation",
+        "parallel sandbox traversal"
+      ],
+      "deterministic": true
+    },
+    {
+      "study": "geometry",
+      "frames": 1272,
+      "checked": 171,
+      "maxCursor": 1045.6083984375,
+      "minContrast": 213,
+      "phases": [
+        "points / line / plane / volume",
+        "rolling / unspooling circumference",
+        "circle projections / sin cos",
+        "sine / depth-coded wave surface",
+        "tangent / dolly to contact",
+        "limit / track growth constrained by ceiling",
+        "AC / DC / shutter",
+        "shutter opens / same dizzy spiral"
+      ],
+      "deterministic": true
+    },
+    {
+      "study": "sensation",
+      "frames": 444,
+      "checked": 69,
+      "maxCursor": 1063.751953125,
+      "minContrast": 213,
+      "phases": [
+        "circuit contact / ion channel / action potential"
+      ],
+      "deterministic": true
+    },
+    {
+      "study": "roles",
+      "frames": 879,
+      "checked": 117,
+      "maxCursor": 1045.6083984375,
+      "minContrast": 213,
+      "phases": [
+        "F / M parameter switch",
+        "Earth rotation / day night",
+        "role hierarchy / exchange / trance"
+      ],
+      "deterministic": true
+    },
+    {
+      "study": "systems",
+      "frames": 2870,
+      "checked": 445,
+      "maxCursor": 1190.7568359375,
+      "minContrast": 213,
+      "phases": [
+        "challenge / collision / ordered error stack",
+        "forward cube traversal",
+        "backprop retreat",
+        "NaN / cube explosion",
+        "PowerShell / left-to-right code column collapse",
+        "sandbox impacts / accumulating cracks",
+        "system intercept / frozen",
+        "execution / accumulating rotating binary tree",
+        "multilingual / native script spatial counting",
+        "rotating layered network / highlighted reception",
+        "light spheres / attack along network routes"
+      ],
+      "deterministic": true
+    },
+    {
+      "study": "learning",
+      "frames": 231,
+      "checked": 36,
+      "maxCursor": 973.0341796875,
+      "minContrast": 213,
+      "phases": [
+        "left network / particle LOVE reconstruction"
+      ],
+      "deterministic": true
+    }
+  ],
+  "constraints": {
+    "rollingNoSlip": true,
+    "tangentDerivative": true,
+    "functionBounded": true,
+    "meInsideSandbox": true,
+    "lossMonotonic": true,
+    "nativeKoreanAndChinese": true,
+    "treeTopology": true,
+    "actualFloat32NaN": [
+      {
+        "epoch": 0,
+        "a": 1.1299999952316284,
+        "loss": 77.95970916748047,
+        "gradient": 4415.41650390625
+      },
+      {
+        "epoch": 1,
+        "a": -25.362499237060547,
+        "loss": "inf",
+        "gradient": "-inf"
+      },
+      {
+        "epoch": 2,
+        "a": "inf",
+        "loss": "inf",
+        "gradient": "nan"
+      },
+      {
+        "epoch": 3,
+        "a": "nan",
+        "loss": "nan",
+        "gradient": "nan"
+      },
+      {
+        "epoch": 4,
+        "a": "nan",
+        "loss": "nan",
+        "gradient": "nan"
+      }
+    ]
+  }
+}

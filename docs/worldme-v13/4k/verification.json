@@ -1,0 +1,484 @@
+{
+  "passed": true,
+  "file": "D:\\\u9879\u76ee\\vibe-motion\\output\\worldme-v13-full-4k.mp4",
+  "sha256": "4ce5e19536ef5cc93bb94dcfff9315f774149ddebc73264dedb39a267b6f5eb6",
+  "native4kSamples": 36,
+  "hdRegression": [
+    {
+      "film": "worldme-v13-opening",
+      "frame": 240,
+      "meanPixelError": 0.0
+    },
+    {
+      "film": "worldme-v13-opening",
+      "frame": 720,
+      "meanPixelError": 0.0
+    },
+    {
+      "film": "worldme-v13-opening",
+      "frame": 1260,
+      "meanPixelError": 0.0
+    },
+    {
+      "film": "worldme-v13-opening",
+      "frame": 1800,
+      "meanPixelError": 0.0
+    },
+    {
+      "film": "worldme-v13-geometry",
+      "frame": 288,
+      "meanPixelError": 0.0
+    },
+    {
+      "film": "worldme-v13-geometry",
+      "frame": 768,
+      "meanPixelError": 0.0
+    },
+    {
+      "film": "worldme-v13-geometry",
+      "frame": 1140,
+      "meanPixelError": 0.0
+    },
+    {
+      "film": "worldme-v11-geometry",
+      "frame": 1242,
+      "meanPixelError": 0.0
+    },
+    {
+      "film": "worldme-v11-sensation",
+      "frame": 102,
+      "meanPixelError": 0.0
+    },
+    {
+      "film": "worldme-v11-roles",
+      "frame": 126,
+      "meanPixelError": 1.6075102880658437e-07
+    },
+    {
+      "film": "worldme-v11-roles",
+      "frame": 786,
+      "meanPixelError": 0.0
+    },
+    {
+      "film": "worldme-v10-collapse",
+      "frame": 87,
+      "meanPixelError": 0.0
+    },
+    {
+      "film": "worldme-v13-training",
+      "frame": 72,
+      "meanPixelError": 0.0
+    },
+    {
+      "film": "worldme-v11-systems",
+      "frame": 300,
+      "meanPixelError": 0.0
+    },
+    {
+      "film": "worldme-v11-systems",
+      "frame": 780,
+      "meanPixelError": 0.0
+    },
+    {
+      "film": "worldme-v12-boundary",
+      "frame": 288,
+      "meanPixelError": 0.0
+    },
+    {
+      "film": "worldme-v13-execution",
+      "frame": 66,
+      "meanPixelError": 0.0
+    },
+    {
+      "film": "worldme-v13-execution",
+      "frame": 606,
+      "meanPixelError": 0.0
+    },
+    {
+      "film": "worldme-v11-systems",
+      "frame": 2520,
+      "meanPixelError": 0.0
+    },
+    {
+      "film": "worldme-v11-systems",
+      "frame": 2820,
+      "meanPixelError": 0.0
+    },
+    {
+      "film": "worldme-v11-learning",
+      "frame": 102,
+      "meanPixelError": 0.0
+    },
+    {
+      "film": "worldme-v13-love",
+      "frame": 171,
+      "meanPixelError": 0.0
+    },
+    {
+      "film": "worldme-v13-love",
+      "frame": 591,
+      "meanPixelError": 0.0
+    },
+    {
+      "film": "worldme-v13-love",
+      "frame": 891,
+      "meanPixelError": 0.0
+    },
+    {
+      "film": "worldme-v13-love",
+      "frame": 1071,
+      "meanPixelError": 0.0
+    },
+    {
+      "film": "worldme-v13-love",
+      "frame": 1251,
+      "meanPixelError": 0.0
+    },
+    {
+      "film": "worldme-v13-love",
+      "frame": 1497,
+      "meanPixelError": 0.0
+    },
+    {
+      "film": "worldme-v13-love",
+      "frame": 1515,
+      "meanPixelError": 0.0
+    },
+    {
+      "film": "worldme-v13-love",
+      "frame": 1611,
+      "meanPixelError": 0.0
+    },
+    {
+      "film": "worldme-v13-love",
+      "frame": 1844,
+      "meanPixelError": 0.0
+    }
+  ],
+  "encodedKeyframes": [
+    {
+      "frame": 240,
+      "sourceToEncodedMAE": 1.5153440072016462
+    },
+    {
+      "frame": 720,
+      "sourceToEncodedMAE": 2.095756172839506
+    },
+    {
+      "frame": 1260,
+      "sourceToEncodedMAE": 2.1034394290123455
+    },
+    {
+      "frame": 1800,
+      "sourceToEncodedMAE": 4.212657536008231
+    },
+    {
+      "frame": 2340,
+      "sourceToEncodedMAE": 2.1240303497942388
+    },
+    {
+      "frame": 2820,
+      "sourceToEncodedMAE": 2.127994470164609
+    },
+    {
+      "frame": 3192,
+      "sourceToEncodedMAE": 2.0820820473251027
+    },
+    {
+      "frame": 3294,
+      "sourceToEncodedMAE": 2.8948173868312757
+    },
+    {
+      "frame": 3480,
+      "sourceToEncodedMAE": 2.0859844393004114
+    },
+    {
+      "frame": 3960,
+      "sourceToEncodedMAE": 2.682145061728395
+    },
+    {
+      "frame": 4680,
+      "sourceToEncodedMAE": 2.5546379886831274
+    },
+    {
+      "frame": 4920,
+      "sourceToEncodedMAE": 1.7468775720164609
+    },
+    {
+      "frame": 5760,
+      "sourceToEncodedMAE": 2.108874742798354
+    },
+    {
+      "frame": 6420,
+      "sourceToEncodedMAE": 2.0913284465020574
+    },
+    {
+      "frame": 6660,
+      "sourceToEncodedMAE": 1.8589859825102881
+    },
+    {
+      "frame": 7200,
+      "sourceToEncodedMAE": 1.7752469135802469
+    },
+    {
+      "frame": 7500,
+      "sourceToEncodedMAE": 1.8876395318930042
+    },
+    {
+      "frame": 7710,
+      "sourceToEncodedMAE": 2.110210262345679
+    },
+    {
+      "frame": 8160,
+      "sourceToEncodedMAE": 2.103559670781893
+    },
+    {
+      "frame": 8640,
+      "sourceToEncodedMAE": 1.997539866255144
+    },
+    {
+      "frame": 9000,
+      "sourceToEncodedMAE": 2.146240354938272
+    },
+    {
+      "frame": 9240,
+      "sourceToEncodedMAE": 2.1702154063786008
+    },
+    {
+      "frame": 9780,
+      "sourceToEncodedMAE": 1.5077430555555555
+    },
+    {
+      "frame": 10380,
+      "sourceToEncodedMAE": 2.5679873971193414
+    },
+    {
+      "frame": 10680,
+      "sourceToEncodedMAE": 1.0872029320987655
+    },
+    {
+      "frame": 10800,
+      "sourceToEncodedMAE": 1.946230066872428
+    },
+    {
+      "frame": 11040,
+      "sourceToEncodedMAE": 2.500999871399177
+    },
+    {
+      "frame": 11340,
+      "sourceToEncodedMAE": 2.1281661522633746
+    },
+    {
+      "frame": 11760,
+      "sourceToEncodedMAE": 1.2171289866255144
+    },
+    {
+      "frame": 12060,
+      "sourceToEncodedMAE": 2.0140072016460904
+    },
+    {
+      "frame": 12240,
+      "sourceToEncodedMAE": 2.1217663323045266
+    },
+    {
+      "frame": 12420,
+      "sourceToEncodedMAE": 2.81529771090535
+    },
+    {
+      "frame": 12666,
+      "sourceToEncodedMAE": 1.6195408950617285
+    },
+    {
+      "frame": 12684,
+      "sourceToEncodedMAE": 1.603051054526749
+    },
+    {
+      "frame": 12780,
+      "sourceToEncodedMAE": 2.588244598765432
+    },
+    {
+      "frame": 13013,
+      "sourceToEncodedMAE": 1.2466640946502057
+    }
+  ],
+  "joins": [
+    {
+      "frame": 0,
+      "mae": 0.0
+    },
+    {
+      "frame": 2051,
+      "mae": 0.0
+    },
+    {
+      "frame": 2052,
+      "mae": 0.0
+    },
+    {
+      "frame": 3257,
+      "mae": 0.0
+    },
+    {
+      "frame": 3258,
+      "mae": 0.0
+    },
+    {
+      "frame": 3323,
+      "mae": 0.0
+    },
+    {
+      "frame": 3324,
+      "mae": 0.0
+    },
+    {
+      "frame": 3857,
+      "mae": 0.0
+    },
+    {
+      "frame": 3858,
+      "mae": 0.0
+    },
+    {
+      "frame": 4301,
+      "mae": 0.0
+    },
+    {
+      "frame": 4302,
+      "mae": 0.0
+    },
+    {
+      "frame": 5633,
+      "mae": 0.0
+    },
+    {
+      "frame": 5634,
+      "mae": 0.0
+    },
+    {
+      "frame": 6512,
+      "mae": 0.0
+    },
+    {
+      "frame": 6513,
+      "mae": 0.0
+    },
+    {
+      "frame": 7412,
+      "mae": 0.0
+    },
+    {
+      "frame": 7413,
+      "mae": 0.0
+    },
+    {
+      "frame": 7637,
+      "mae": 0.0
+    },
+    {
+      "frame": 7638,
+      "mae": 0.0
+    },
+    {
+      "frame": 7859,
+      "mae": 0.0
+    },
+    {
+      "frame": 7860,
+      "mae": 0.0
+    },
+    {
+      "frame": 8711,
+      "mae": 0.0
+    },
+    {
+      "frame": 8712,
+      "mae": 0.0
+    },
+    {
+      "frame": 9173,
+      "mae": 0.0
+    },
+    {
+      "frame": 9174,
+      "mae": 0.0
+    },
+    {
+      "frame": 10019,
+      "mae": 0.0
+    },
+    {
+      "frame": 10020,
+      "mae": 0.0
+    },
+    {
+      "frame": 10729,
+      "mae": 0.0
+    },
+    {
+      "frame": 10730,
+      "mae": 0.0
+    },
+    {
+      "frame": 10937,
+      "mae": 0.0
+    },
+    {
+      "frame": 10938,
+      "mae": 0.0
+    },
+    {
+      "frame": 11168,
+      "mae": 0.0
+    },
+    {
+      "frame": 11169,
+      "mae": 0.0
+    },
+    {
+      "frame": 13013,
+      "mae": 0.0
+    }
+  ],
+  "audio": [
+    {
+      "start": 0,
+      "silent": true,
+      "encodedPeak": 0.0
+    },
+    {
+      "start": 34,
+      "correlation": 0.9995593025359177
+    },
+    {
+      "start": 54.1,
+      "correlation": 0.9995867358945784
+    },
+    {
+      "start": 127.1,
+      "correlation": 0.9997623278993567
+    },
+    {
+      "start": 130.8,
+      "correlation": 0.9996364926659684
+    },
+    {
+      "start": 152.7,
+      "correlation": 0.9996857739340358
+    },
+    {
+      "start": 166.8,
+      "correlation": 0.9992951527954254
+    },
+    {
+      "start": 185.9,
+      "correlation": 0.9993546467864723
+    },
+    {
+      "start": 211.1,
+      "correlation": 0.9995518747519869
+    }
+  ],
+  "maxSourceMAE": 4.212657536008231,
+  "maxJoinMAE": 0.0,
+  "audioMinCorrelation": 0.9992951527954254
+}

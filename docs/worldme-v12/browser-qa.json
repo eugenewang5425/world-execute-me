@@ -1,0 +1,56 @@
+{
+  "passed": true,
+  "studies": [
+    {
+      "name": "opening",
+      "frames": 2052,
+      "checked": 294,
+      "maxCursor": 1118.1826171875,
+      "phases": [
+        "same PowerShell / cursor close-up",
+        "Enable-Power",
+        "Enable-Protection",
+        "New-Object -Name me",
+        "Initialize-Parameters",
+        "world construction",
+        "world shrinks inside sandbox",
+        "sandbox constraint / visible rebound",
+        "parallel sandbox array / corridor flight"
+      ],
+      "deterministic": true
+    },
+    {
+      "name": "boundary",
+      "frames": 462,
+      "checked": 67,
+      "maxCursor": 0,
+      "phases": [
+        "same boundary / failed rectangular cells",
+        "same boundary / system intercept"
+      ],
+      "deterministic": true
+    },
+    {
+      "name": "ending",
+      "frames": 1122,
+      "checked": 308,
+      "maxCursor": 646.4501953125,
+      "phases": [
+        "heart data / return to original sandbox",
+        "parallel simulations recollect / terminal is outer boundary",
+        "same terminal / cursor winds up",
+        "cursor impact / orthogonal data-cell rupture"
+      ],
+      "deterministic": true
+    }
+  ],
+  "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 Laptop GPU (0x00002D58) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "ruptureGeometry": {
+    "area": 1806720,
+    "axisAligned": true,
+    "before": -4.586666667868657,
+    "at": 0,
+    "after": 42.50000000003382,
+    "impact": 211.31666666666666
+  }
+}

@@ -1,0 +1,231 @@
+{
+  "id": "biology",
+  "start": 78.8,
+  "duration": 7.5,
+  "lines": [
+    {
+      "id": 0,
+      "text": "If I'm an eggplant",
+      "firstWord": 0,
+      "lastWord": 4,
+      "start": 0.37,
+      "end": 1.87
+    },
+    {
+      "id": 1,
+      "text": "Then I will give you my nutrients",
+      "firstWord": 4,
+      "lastWord": 11,
+      "start": 1.87,
+      "end": 4.03
+    },
+    {
+      "id": 2,
+      "text": "If I'm a tomato",
+      "firstWord": 11,
+      "lastWord": 15,
+      "start": 4.03,
+      "end": 5.59
+    },
+    {
+      "id": 3,
+      "text": "Then I will give you antioxidants",
+      "firstWord": 15,
+      "lastWord": 21,
+      "start": 5.59,
+      "end": 7.5
+    }
+  ],
+  "sourceStart": 78.8,
+  "fps": 60,
+  "bpm": 130.1,
+  "beats": [
+    0.342,
+    0.8032,
+    1.2644,
+    1.7256,
+    2.1867,
+    2.6479,
+    3.1091,
+    3.5703,
+    4.0315,
+    4.4927,
+    4.9538,
+    5.415,
+    5.8762,
+    6.3374,
+    6.7986,
+    7.2598
+  ],
+  "words": [
+    {
+      "word": "If",
+      "ctcStart": 0.45,
+      "ctcEnd": 0.51,
+      "confidence": 0.0003,
+      "time": 0.37,
+      "end": 0.73
+    },
+    {
+      "word": "I'm",
+      "ctcStart": 0.81,
+      "ctcEnd": 1.05,
+      "confidence": 0.0006,
+      "time": 0.73,
+      "end": 1.03
+    },
+    {
+      "word": "an",
+      "ctcStart": 1.11,
+      "ctcEnd": 1.17,
+      "confidence": 0.025,
+      "time": 1.03,
+      "end": 1.27
+    },
+    {
+      "word": "eggplant",
+      "ctcStart": 1.35,
+      "ctcEnd": 1.95,
+      "confidence": 0.0018,
+      "time": 1.27,
+      "end": 1.87
+    },
+    {
+      "word": "Then",
+      "ctcStart": 1.95,
+      "ctcEnd": 2.01,
+      "confidence": 0.0,
+      "time": 1.87,
+      "end": 2.17
+    },
+    {
+      "word": "I",
+      "ctcStart": 2.25,
+      "ctcEnd": 2.31,
+      "confidence": 0.0007,
+      "time": 2.17,
+      "end": 2.35
+    },
+    {
+      "word": "will",
+      "ctcStart": 2.43,
+      "ctcEnd": 2.49,
+      "confidence": 0.4726,
+      "time": 2.35,
+      "end": 2.59
+    },
+    {
+      "word": "give",
+      "ctcStart": 2.67,
+      "ctcEnd": 2.73,
+      "confidence": 0.2747,
+      "time": 2.59,
+      "end": 2.77
+    },
+    {
+      "word": "you",
+      "ctcStart": 2.85,
+      "ctcEnd": 2.91,
+      "confidence": 0.3625,
+      "time": 2.77,
+      "end": 3.07
+    },
+    {
+      "word": "my",
+      "ctcStart": 3.15,
+      "ctcEnd": 3.21,
+      "confidence": 0.1969,
+      "time": 3.07,
+      "end": 3.49
+    },
+    {
+      "word": "nutrients",
+      "ctcStart": 3.57,
+      "ctcEnd": 3.81,
+      "confidence": 0.0003,
+      "time": 3.49,
+      "end": 4.03
+    },
+    {
+      "word": "If",
+      "ctcStart": 4.11,
+      "ctcEnd": 4.17,
+      "confidence": 0.0003,
+      "time": 4.03,
+      "end": 4.45
+    },
+    {
+      "word": "I'm",
+      "ctcStart": 4.53,
+      "ctcEnd": 4.77,
+      "confidence": 0.0009,
+      "time": 4.45,
+      "end": 4.75
+    },
+    {
+      "word": "a",
+      "ctcStart": 4.83,
+      "ctcEnd": 4.89,
+      "confidence": 0.0966,
+      "time": 4.75,
+      "end": 4.93
+    },
+    {
+      "word": "tomato",
+      "ctcStart": 5.01,
+      "ctcEnd": 5.37,
+      "confidence": 0.0355,
+      "time": 4.93,
+      "end": 5.59
+    },
+    {
+      "word": "Then",
+      "ctcStart": 5.67,
+      "ctcEnd": 5.73,
+      "confidence": 0.0003,
+      "time": 5.59,
+      "end": 5.83
+    },
+    {
+      "word": "I",
+      "ctcStart": 5.91,
+      "ctcEnd": 5.97,
+      "confidence": 0.0007,
+      "time": 5.83,
+      "end": 6.07
+    },
+    {
+      "word": "will",
+      "ctcStart": 6.15,
+      "ctcEnd": 6.21,
+      "confidence": 0.4653,
+      "time": 6.07,
+      "end": 6.31
+    },
+    {
+      "word": "give",
+      "ctcStart": 6.39,
+      "ctcEnd": 6.45,
+      "confidence": 0.1731,
+      "time": 6.31,
+      "end": 6.49
+    },
+    {
+      "word": "you",
+      "ctcStart": 6.57,
+      "ctcEnd": 6.63,
+      "confidence": 0.2395,
+      "time": 6.49,
+      "end": 6.73
+    },
+    {
+      "word": "antioxidants",
+      "ctcStart": 6.81,
+      "ctcEnd": 7.29,
+      "confidence": 0.0001,
+      "time": 6.73,
+      "end": 7.5
+    }
+  ],
+  "timingNote": "Local SenseVoice CTC, 60 ms resolution, 80 ms emission lead; singing onset estimates, no human listening certification."
+}

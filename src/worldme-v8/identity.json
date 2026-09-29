@@ -1,0 +1,599 @@
+{
+  "id": "identity",
+  "start": 86.3,
+  "duration": 22.25,
+  "lines": [
+    {
+      "id": 0,
+      "text": "If I'm a tabby cat",
+      "firstWord": 0,
+      "lastWord": 5,
+      "start": 0.25,
+      "end": 1.81
+    },
+    {
+      "id": 1,
+      "text": "Then I will purr for your enjoyment",
+      "firstWord": 5,
+      "lastWord": 12,
+      "start": 1.81,
+      "end": 3.97
+    },
+    {
+      "id": 2,
+      "text": "If I'm the only god",
+      "firstWord": 12,
+      "lastWord": 17,
+      "start": 3.97,
+      "end": 5.47
+    },
+    {
+      "id": 3,
+      "text": "Then you're the proof of my existence",
+      "firstWord": 17,
+      "lastWord": 24,
+      "start": 5.47,
+      "end": 7.63
+    },
+    {
+      "id": 4,
+      "text": "Switch my gender",
+      "firstWord": 24,
+      "lastWord": 27,
+      "start": 7.63,
+      "end": 9.01
+    },
+    {
+      "id": 5,
+      "text": "To F to M",
+      "firstWord": 27,
+      "lastWord": 31,
+      "start": 9.01,
+      "end": 10.75
+    },
+    {
+      "id": 6,
+      "text": "And then do whatever",
+      "firstWord": 31,
+      "lastWord": 35,
+      "start": 10.75,
+      "end": 12.79
+    },
+    {
+      "id": 7,
+      "text": "From AM to PM",
+      "firstWord": 35,
+      "lastWord": 39,
+      "start": 12.79,
+      "end": 14.53
+    },
+    {
+      "id": 8,
+      "text": "Oh switch my role",
+      "firstWord": 39,
+      "lastWord": 43,
+      "start": 14.53,
+      "end": 16.51
+    },
+    {
+      "id": 9,
+      "text": "To S to M",
+      "firstWord": 43,
+      "lastWord": 47,
+      "start": 16.51,
+      "end": 18.13
+    },
+    {
+      "id": 10,
+      "text": "So we can enter",
+      "firstWord": 47,
+      "lastWord": 51,
+      "start": 18.13,
+      "end": 20.11
+    },
+    {
+      "id": 11,
+      "text": "The trance the trance",
+      "firstWord": 51,
+      "lastWord": 55,
+      "start": 20.11,
+      "end": 22.25
+    }
+  ],
+  "sourceStart": 86.3,
+  "fps": 60,
+  "bpm": 130.1,
+  "beats": [
+    0.452,
+    0.9132,
+    1.3744,
+    1.8356,
+    2.2967,
+    2.7579,
+    3.2191,
+    3.6803,
+    4.1415,
+    4.6027,
+    5.0638,
+    5.525,
+    5.9862,
+    6.4474,
+    6.9086,
+    7.3698,
+    7.8309,
+    8.2921,
+    8.7533,
+    9.2145,
+    9.6757,
+    10.1369,
+    10.598,
+    11.0592,
+    11.5204,
+    11.9816,
+    12.4428,
+    12.904,
+    13.3651,
+    13.8263,
+    14.2875,
+    14.7487,
+    15.2099,
+    15.6711,
+    16.1322,
+    16.5934,
+    17.0546,
+    17.5158,
+    17.977,
+    18.4382,
+    18.8993,
+    19.3605,
+    19.8217,
+    20.2829,
+    20.7441,
+    21.2053,
+    21.6665,
+    22.1276
+  ],
+  "words": [
+    {
+      "word": "If",
+      "ctcStart": 0.33,
+      "ctcEnd": 0.39,
+      "confidence": 0.0004,
+      "time": 0.25,
+      "end": 0.49
+    },
+    {
+      "word": "I'm",
+      "ctcStart": 0.57,
+      "ctcEnd": 0.87,
+      "confidence": 0.0003,
+      "time": 0.49,
+      "end": 0.91
+    },
+    {
+      "word": "a",
+      "ctcStart": 0.99,
+      "ctcEnd": 1.05,
+      "confidence": 0.7189,
+      "time": 0.91,
+      "end": 1.09
+    },
+    {
+      "word": "tabby",
+      "ctcStart": 1.17,
+      "ctcEnd": 1.41,
+      "confidence": 0.013,
+      "time": 1.09,
+      "end": 1.45
+    },
+    {
+      "word": "cat",
+      "ctcStart": 1.53,
+      "ctcEnd": 1.59,
+      "confidence": 0.6558,
+      "time": 1.45,
+      "end": 1.81
+    },
+    {
+      "word": "Then",
+      "ctcStart": 1.89,
+      "ctcEnd": 1.95,
+      "confidence": 0.0003,
+      "time": 1.81,
+      "end": 2.05
+    },
+    {
+      "word": "I",
+      "ctcStart": 2.13,
+      "ctcEnd": 2.19,
+      "confidence": 0.0005,
+      "time": 2.05,
+      "end": 2.29
+    },
+    {
+      "word": "will",
+      "ctcStart": 2.37,
+      "ctcEnd": 2.43,
+      "confidence": 0.4237,
+      "time": 2.29,
+      "end": 2.41
+    },
+    {
+      "word": "purr",
+      "ctcStart": 2.49,
+      "ctcEnd": 2.67,
+      "confidence": 0.0013,
+      "time": 2.41,
+      "end": 2.71
+    },
+    {
+      "word": "for",
+      "ctcStart": 2.79,
+      "ctcEnd": 2.85,
+      "confidence": 0.6457,
+      "time": 2.71,
+      "end": 2.95
+    },
+    {
+      "word": "your",
+      "ctcStart": 3.03,
+      "ctcEnd": 3.09,
+      "confidence": 0.7596,
+      "time": 2.95,
+      "end": 3.19
+    },
+    {
+      "word": "enjoyment",
+      "ctcStart": 3.27,
+      "ctcEnd": 3.75,
+      "confidence": 0.0483,
+      "time": 3.19,
+      "end": 3.97
+    },
+    {
+      "word": "If",
+      "ctcStart": 4.05,
+      "ctcEnd": 4.11,
+      "confidence": 0.0002,
+      "time": 3.97,
+      "end": 4.21
+    },
+    {
+      "word": "I'm",
+      "ctcStart": 4.29,
+      "ctcEnd": 4.59,
+      "confidence": 0.0002,
+      "time": 4.21,
+      "end": 4.63
+    },
+    {
+      "word": "the",
+      "ctcStart": 4.71,
+      "ctcEnd": 4.77,
+      "confidence": 0.6682,
+      "time": 4.63,
+      "end": 4.75
+    },
+    {
+      "word": "only",
+      "ctcStart": 4.83,
+      "ctcEnd": 4.89,
+      "confidence": 0.857,
+      "time": 4.75,
+      "end": 5.11
+    },
+    {
+      "word": "god",
+      "ctcStart": 5.19,
+      "ctcEnd": 5.25,
+      "confidence": 0.7153,
+      "time": 5.11,
+      "end": 5.47
+    },
+    {
+      "word": "Then",
+      "ctcStart": 5.55,
+      "ctcEnd": 5.61,
+      "confidence": 0.0002,
+      "time": 5.47,
+      "end": 5.65
+    },
+    {
+      "word": "you're",
+      "ctcStart": 5.73,
+      "ctcEnd": 5.97,
+      "confidence": 0.2045,
+      "time": 5.65,
+      "end": 5.95
+    },
+    {
+      "word": "the",
+      "ctcStart": 6.03,
+      "ctcEnd": 6.09,
+      "confidence": 0.6787,
+      "time": 5.95,
+      "end": 6.13
+    },
+    {
+      "word": "proof",
+      "ctcStart": 6.21,
+      "ctcEnd": 6.27,
+      "confidence": 0.9832,
+      "time": 6.13,
+      "end": 6.43
+    },
+    {
+      "word": "of",
+      "ctcStart": 6.51,
+      "ctcEnd": 6.57,
+      "confidence": 0.9711,
+      "time": 6.43,
+      "end": 6.61
+    },
+    {
+      "word": "my",
+      "ctcStart": 6.69,
+      "ctcEnd": 6.75,
+      "confidence": 0.9743,
+      "time": 6.61,
+      "end": 6.91
+    },
+    {
+      "word": "existence",
+      "ctcStart": 6.99,
+      "ctcEnd": 7.05,
+      "confidence": 0.9387,
+      "time": 6.91,
+      "end": 7.63
+    },
+    {
+      "word": "Switch",
+      "ctcStart": 7.71,
+      "ctcEnd": 7.95,
+      "confidence": 0.0001,
+      "time": 7.63,
+      "end": 7.99
+    },
+    {
+      "word": "my",
+      "ctcStart": 8.07,
+      "ctcEnd": 8.13,
+      "confidence": 0.9765,
+      "time": 7.99,
+      "end": 8.41
+    },
+    {
+      "word": "gender",
+      "ctcStart": 8.49,
+      "ctcEnd": 8.55,
+      "confidence": 0.8806,
+      "time": 8.41,
+      "end": 9.01
+    },
+    {
+      "word": "To",
+      "ctcStart": 9.09,
+      "ctcEnd": 9.15,
+      "confidence": 0.0,
+      "time": 9.01,
+      "end": 9.55
+    },
+    {
+      "word": "F",
+      "ctcStart": 9.63,
+      "ctcEnd": 9.69,
+      "confidence": 0.0,
+      "time": 9.55,
+      "end": 9.97
+    },
+    {
+      "word": "to",
+      "ctcStart": 10.05,
+      "ctcEnd": 10.11,
+      "confidence": 0.8858,
+      "time": 9.97,
+      "end": 10.39
+    },
+    {
+      "word": "M",
+      "ctcStart": 10.47,
+      "ctcEnd": 10.53,
+      "confidence": 0.0,
+      "time": 10.39,
+      "end": 10.75
+    },
+    {
+      "word": "And",
+      "ctcStart": 10.83,
+      "ctcEnd": 10.89,
+      "confidence": 0.0001,
+      "time": 10.75,
+      "end": 10.99
+    },
+    {
+      "word": "then",
+      "ctcStart": 11.07,
+      "ctcEnd": 11.13,
+      "confidence": 0.6611,
+      "time": 10.99,
+      "end": 11.29
+    },
+    {
+      "word": "do",
+      "ctcStart": 11.37,
+      "ctcEnd": 11.43,
+      "confidence": 0.9086,
+      "time": 11.29,
+      "end": 11.83
+    },
+    {
+      "word": "whatever",
+      "ctcStart": 11.91,
+      "ctcEnd": 11.97,
+      "confidence": 0.9508,
+      "time": 11.83,
+      "end": 12.79
+    },
+    {
+      "word": "From",
+      "ctcStart": 12.87,
+      "ctcEnd": 12.93,
+      "confidence": 0.0,
+      "time": 12.79,
+      "end": 13.09
+    },
+    {
+      "word": "AM",
+      "ctcStart": 13.17,
+      "ctcEnd": 13.23,
+      "confidence": 0.0,
+      "time": 13.09,
+      "end": 13.69
+    },
+    {
+      "word": "to",
+      "ctcStart": 13.77,
+      "ctcEnd": 13.83,
+      "confidence": 0.7281,
+      "time": 13.69,
+      "end": 13.99
+    },
+    {
+      "word": "PM",
+      "ctcStart": 14.07,
+      "ctcEnd": 14.13,
+      "confidence": 0.0178,
+      "time": 13.99,
+      "end": 14.53
+    },
+    {
+      "word": "Oh",
+      "ctcStart": 14.61,
+      "ctcEnd": 14.67,
+      "confidence": 0.0,
+      "time": 14.53,
+      "end": 15.07
+    },
+    {
+      "word": "switch",
+      "ctcStart": 15.15,
+      "ctcEnd": 15.21,
+      "confidence": 0.0096,
+      "time": 15.07,
+      "end": 15.43
+    },
+    {
+      "word": "my",
+      "ctcStart": 15.51,
+      "ctcEnd": 15.57,
+      "confidence": 0.9001,
+      "time": 15.43,
+      "end": 15.97
+    },
+    {
+      "word": "role",
+      "ctcStart": 16.05,
+      "ctcEnd": 16.11,
+      "confidence": 0.7593,
+      "time": 15.97,
+      "end": 16.51
+    },
+    {
+      "word": "To",
+      "ctcStart": 16.59,
+      "ctcEnd": 16.65,
+      "confidence": 0.0001,
+      "time": 16.51,
+      "end": 16.99
+    },
+    {
+      "word": "S",
+      "ctcStart": 17.07,
+      "ctcEnd": 17.13,
+      "confidence": 0.0001,
+      "time": 16.99,
+      "end": 17.41
+    },
+    {
+      "word": "to",
+      "ctcStart": 17.49,
+      "ctcEnd": 17.55,
+      "confidence": 0.7986,
+      "time": 17.41,
+      "end": 17.77
+    },
+    {
+      "word": "M",
+      "ctcStart": 17.85,
+      "ctcEnd": 17.91,
+      "confidence": 0.0002,
+      "time": 17.77,
+      "end": 18.13
+    },
+    {
+      "word": "So",
+      "ctcStart": 18.21,
+      "ctcEnd": 18.27,
+      "confidence": 0.0001,
+      "time": 18.13,
+      "end": 18.61
+    },
+    {
+      "word": "we",
+      "ctcStart": 18.69,
+      "ctcEnd": 18.75,
+      "confidence": 0.5323,
+      "time": 18.61,
+      "end": 18.97
+    },
+    {
+      "word": "can",
+      "ctcStart": 19.05,
+      "ctcEnd": 19.11,
+      "confidence": 0.9523,
+      "time": 18.97,
+      "end": 19.57
+    },
+    {
+      "word": "enter",
+      "ctcStart": 19.65,
+      "ctcEnd": 19.71,
+      "confidence": 0.9607,
+      "time": 19.57,
+      "end": 20.11
+    },
+    {
+      "word": "The",
+      "ctcStart": 20.19,
+      "ctcEnd": 20.25,
+      "confidence": 0.0001,
+      "time": 20.11,
+      "end": 20.47
+    },
+    {
+      "word": "trance",
+      "ctcStart": 20.55,
+      "ctcEnd": 20.85,
+      "confidence": 0.0997,
+      "time": 20.47,
+      "end": 21.07
+    },
+    {
+      "word": "the",
+      "ctcStart": 21.15,
+      "ctcEnd": 21.21,
+      "confidence": 0.763,
+      "time": 21.07,
+      "end": 21.31
+    },
+    {
+      "word": "trance",
+      "ctcStart": 21.39,
+      "ctcEnd": 21.81,
+      "confidence": 0.0539,
+      "time": 21.31,
+      "end": 22.25
+    }
+  ],
+  "timingNote": "Local SenseVoice CTC, 60 ms resolution, 80 ms emission lead; singing onset estimates, no human listening certification."
+}

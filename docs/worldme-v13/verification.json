@@ -1,0 +1,52 @@
+{
+  "passed": true,
+  "frameSize": [
+    1920,
+    1080
+  ],
+  "fps": 60,
+  "totalFrames": 13014,
+  "newFrames": 6171,
+  "rendererRequired": "NVIDIA GeForce RTX 5070 Laptop GPU / ANGLE D3D11",
+  "encoder": "h264_nvenc",
+  "browserSamples": 856,
+  "encodedKeyframes": 51,
+  "joinFrames": 16,
+  "audioCorrelationMinimum": 0.9992951527954254,
+  "maxEncodedSourceMAE": 5.818085133744856,
+  "maxEncodedJoinMAE": 0,
+  "fullDecode": true,
+  "reviewPlayer": true,
+  "rhythm": {
+    "passed": true,
+    "heldGenerations": 12,
+    "inheritedLoveFrames": 39,
+    "repeatWordImpulses": 115,
+    "loveWindows": 4
+  },
+  "finalAttempt": {
+    "escaped": false,
+    "impactDepth": 0,
+    "recoilDepth": -250.54140444155
+  },
+  "visualReview": "Encoded keyframes, transition samples and rhythm contact sheets inspected; not a claim of frame-by-frame review of the entire MV.",
+  "sources": {
+    "src/worldme-v13/anim.js": "8f5cfc046637879592bfa5dcb2cef2cb9849c238fdf876d10da74fa72b4c96d1",
+    "src/worldme-v13/common.js": "a62ad2e6485e0619f6d17021debab47543eab9b487f4d4b7f13f364ce14a5dcd",
+    "src/worldme-v13/effects.js": "397e14545650fe146788f45d65d25b2c5dfcfecdf47f000c03ecacb7a15332cd",
+    "src/worldme-v13/effects.json": "de12726c95a9974812328933a99680fedcc7aa2b264d8b6995614106b0984c47",
+    "src/worldme-v13/ending.js": "99a3d47358f9c834732d03eaa60f1bc182f3ba484ba8296009cb5c47d1c46360",
+    "src/worldme-v13/execution.js": "ab3ef0528be0d364baf4bf8fb13f53a063e78ad6068d6cbe827e10111cd03180",
+    "src/worldme-v13/geometry.js": "2f96352c82b0273737e63477a14679a5a0f92203db307bd6ea0eb84ae6d9bc5c",
+    "src/worldme-v13/heart.js": "f032f868fff4beec92ef8c5c9ef090a61f4f7f3227bc6f8ff777170f43330a98",
+    "src/worldme-v13/languages.js": "206e2d378ea2345af7cdc2da746f2d0e52a4b35feadb1452c647e786ef178d87",
+    "src/worldme-v13/love.js": "52b4a03298ad3d1de793db02441641ceeab394c5056f2037cd4b2efbdfbcd064",
+    "src/worldme-v13/music.js": "ec27c5722d5c7e2a34119b70abf9da153347d590cc912cb6e642bd4403941e00",
+    "src/worldme-v13/opening.js": "f125661fd5c4e9640780f8dee6db73119628449b16280a4ee25ecd134d02bca8",
+    "src/worldme-v13/sandbox.js": "cef1bd2689cd56587b415b99f45bebf59abb68686c3964ee9c34d5d37e56071a",
+    "src/worldme-v13/timeline.js": "f9765f7c11dee589ce4217f6e4b9da1133a5f67c2f2e2200b4836887c4d2c660",
+    "src/worldme-v8/full.wav": "7acaf15afdb2724704fe28fd6482987c5325f760b4bafdf425669a09916727b7",
+    "output/worldme-v13-full.mp4": "008f3e299c7d6989736d77a490034e9b4d67374d3f787d61b622465283838d95",
+    "output/worldme-v13-studies.mp4": "c29c9c2d2388274d51d70be0ba3cb38c2ac4fc0021fff52823d9425520e127d2"
+  }
+}

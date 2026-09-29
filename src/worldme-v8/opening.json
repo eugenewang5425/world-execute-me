@@ -1,0 +1,393 @@
+{
+  "id": "opening",
+  "start": 0,
+  "duration": 19.4,
+  "lines": [
+    {
+      "id": 0,
+      "text": "Switch on the power line",
+      "firstWord": 0,
+      "lastWord": 5,
+      "start": 5.11,
+      "end": 6.91
+    },
+    {
+      "id": 1,
+      "text": "Remember to put on protection",
+      "firstWord": 5,
+      "lastWord": 10,
+      "start": 6.91,
+      "end": 9.07
+    },
+    {
+      "id": 2,
+      "text": "Lay down your pieces",
+      "firstWord": 10,
+      "lastWord": 14,
+      "start": 9.07,
+      "end": 10.45
+    },
+    {
+      "id": 3,
+      "text": "And let's begin object creation",
+      "firstWord": 14,
+      "lastWord": 19,
+      "start": 10.45,
+      "end": 12.67
+    },
+    {
+      "id": 4,
+      "text": "Fill in my data parameters initialization",
+      "firstWord": 19,
+      "lastWord": 25,
+      "start": 12.67,
+      "end": 16.33
+    },
+    {
+      "id": 5,
+      "text": "Set up our new world",
+      "firstWord": 25,
+      "lastWord": 30,
+      "start": 16.33,
+      "end": 17.89
+    },
+    {
+      "id": 6,
+      "text": "And let's begin the simulation",
+      "firstWord": 30,
+      "lastWord": 35,
+      "start": 17.89,
+      "end": 19.4
+    }
+  ],
+  "sourceStart": 0,
+  "fps": 60,
+  "bpm": 130.1,
+  "beats": [
+    0.218,
+    0.6792,
+    1.1404,
+    1.6016,
+    2.0627,
+    2.5239,
+    2.9851,
+    3.4463,
+    3.9075,
+    4.3687,
+    4.8298,
+    5.291,
+    5.7522,
+    6.2134,
+    6.6746,
+    7.1358,
+    7.5969,
+    8.0581,
+    8.5193,
+    8.9805,
+    9.4417,
+    9.9029,
+    10.364,
+    10.8252,
+    11.2864,
+    11.7476,
+    12.2088,
+    12.67,
+    13.1311,
+    13.5923,
+    14.0535,
+    14.5147,
+    14.9759,
+    15.4371,
+    15.8982,
+    16.3594,
+    16.8206,
+    17.2818,
+    17.743,
+    18.2042,
+    18.6653,
+    19.1265
+  ],
+  "words": [
+    {
+      "word": "Switch",
+      "ctcStart": 5.19,
+      "ctcEnd": 5.55,
+      "confidence": 0.0003,
+      "time": 5.11,
+      "end": 5.65
+    },
+    {
+      "word": "on",
+      "ctcStart": 5.73,
+      "ctcEnd": 5.79,
+      "confidence": 0.846,
+      "time": 5.65,
+      "end": 5.95
+    },
+    {
+      "word": "the",
+      "ctcStart": 6.03,
+      "ctcEnd": 6.09,
+      "confidence": 0.8555,
+      "time": 5.95,
+      "end": 6.13
+    },
+    {
+      "word": "power",
+      "ctcStart": 6.21,
+      "ctcEnd": 6.27,
+      "confidence": 0.9433,
+      "time": 6.13,
+      "end": 6.55
+    },
+    {
+      "word": "line",
+      "ctcStart": 6.63,
+      "ctcEnd": 6.69,
+      "confidence": 0.3132,
+      "time": 6.55,
+      "end": 6.91
+    },
+    {
+      "word": "Remember",
+      "ctcStart": 6.99,
+      "ctcEnd": 7.05,
+      "confidence": 0.0021,
+      "time": 6.91,
+      "end": 7.45
+    },
+    {
+      "word": "to",
+      "ctcStart": 7.53,
+      "ctcEnd": 7.59,
+      "confidence": 0.9131,
+      "time": 7.45,
+      "end": 7.75
+    },
+    {
+      "word": "put",
+      "ctcStart": 7.83,
+      "ctcEnd": 7.89,
+      "confidence": 0.5613,
+      "time": 7.75,
+      "end": 7.99
+    },
+    {
+      "word": "on",
+      "ctcStart": 8.07,
+      "ctcEnd": 8.13,
+      "confidence": 0.1153,
+      "time": 7.99,
+      "end": 8.29
+    },
+    {
+      "word": "protection",
+      "ctcStart": 8.37,
+      "ctcEnd": 8.43,
+      "confidence": 0.7916,
+      "time": 8.29,
+      "end": 9.07
+    },
+    {
+      "word": "Lay",
+      "ctcStart": 9.15,
+      "ctcEnd": 9.27,
+      "confidence": 0.0002,
+      "time": 9.07,
+      "end": 9.37
+    },
+    {
+      "word": "down",
+      "ctcStart": 9.45,
+      "ctcEnd": 9.51,
+      "confidence": 0.8395,
+      "time": 9.37,
+      "end": 9.67
+    },
+    {
+      "word": "your",
+      "ctcStart": 9.75,
+      "ctcEnd": 9.81,
+      "confidence": 0.7766,
+      "time": 9.67,
+      "end": 9.85
+    },
+    {
+      "word": "pieces",
+      "ctcStart": 9.93,
+      "ctcEnd": 9.99,
+      "confidence": 0.8719,
+      "time": 9.85,
+      "end": 10.45
+    },
+    {
+      "word": "And",
+      "ctcStart": 10.53,
+      "ctcEnd": 10.59,
+      "confidence": 0.0002,
+      "time": 10.45,
+      "end": 10.69
+    },
+    {
+      "word": "let's",
+      "ctcStart": 10.77,
+      "ctcEnd": 11.01,
+      "confidence": 0.5403,
+      "time": 10.69,
+      "end": 10.99
+    },
+    {
+      "word": "begin",
+      "ctcStart": 11.07,
+      "ctcEnd": 11.13,
+      "confidence": 0.8504,
+      "time": 10.99,
+      "end": 11.53
+    },
+    {
+      "word": "object",
+      "ctcStart": 11.61,
+      "ctcEnd": 11.67,
+      "confidence": 0.3391,
+      "time": 11.53,
+      "end": 12.01
+    },
+    {
+      "word": "creation",
+      "ctcStart": 12.09,
+      "ctcEnd": 12.15,
+      "confidence": 0.5991,
+      "time": 12.01,
+      "end": 12.67
+    },
+    {
+      "word": "Fill",
+      "ctcStart": 12.75,
+      "ctcEnd": 12.99,
+      "confidence": 0.0,
+      "time": 12.67,
+      "end": 13.03
+    },
+    {
+      "word": "in",
+      "ctcStart": 13.11,
+      "ctcEnd": 13.17,
+      "confidence": 0.8583,
+      "time": 13.03,
+      "end": 13.33
+    },
+    {
+      "word": "my",
+      "ctcStart": 13.41,
+      "ctcEnd": 13.47,
+      "confidence": 0.7818,
+      "time": 13.33,
+      "end": 13.57
+    },
+    {
+      "word": "data",
+      "ctcStart": 13.65,
+      "ctcEnd": 13.71,
+      "confidence": 0.8244,
+      "time": 13.57,
+      "end": 14.23
+    },
+    {
+      "word": "parameters",
+      "ctcStart": 14.31,
+      "ctcEnd": 14.37,
+      "confidence": 0.07,
+      "time": 14.23,
+      "end": 15.25
+    },
+    {
+      "word": "initialization",
+      "ctcStart": 15.33,
+      "ctcEnd": 15.99,
+      "confidence": 0.5009,
+      "time": 15.25,
+      "end": 16.33
+    },
+    {
+      "word": "Set",
+      "ctcStart": 16.41,
+      "ctcEnd": 16.59,
+      "confidence": 0.0001,
+      "time": 16.33,
+      "end": 16.69
+    },
+    {
+      "word": "up",
+      "ctcStart": 16.77,
+      "ctcEnd": 16.83,
+      "confidence": 0.4253,
+      "time": 16.69,
+      "end": 17.11
+    },
+    {
+      "word": "our",
+      "ctcStart": 17.19,
+      "ctcEnd": 17.25,
+      "confidence": 0.001,
+      "time": 17.11,
+      "end": 17.41
+    },
+    {
+      "word": "new",
+      "ctcStart": 17.49,
+      "ctcEnd": 17.55,
+      "confidence": 0.0347,
+      "time": 17.41,
+      "end": 17.59
+    },
+    {
+      "word": "world",
+      "ctcStart": 17.67,
+      "ctcEnd": 17.73,
+      "confidence": 0.006,
+      "time": 17.59,
+      "end": 17.89
+    },
+    {
+      "word": "And",
+      "ctcStart": 17.97,
+      "ctcEnd": 18.03,
+      "confidence": 0.0001,
+      "time": 17.89,
+      "end": 18.13
+    },
+    {
+      "word": "let's",
+      "ctcStart": 18.21,
+      "ctcEnd": 18.39,
+      "confidence": 0.6552,
+      "time": 18.13,
+      "end": 18.37
+    },
+    {
+      "word": "begin",
+      "ctcStart": 18.45,
+      "ctcEnd": 18.51,
+      "confidence": 0.7138,
+      "time": 18.37,
+      "end": 18.79
+    },
+    {
+      "word": "the",
+      "ctcStart": 18.87,
+      "ctcEnd": 18.93,
+      "confidence": 0.2186,
+      "time": 18.79,
+      "end": 19.03
+    },
+    {
+      "word": "simulation",
+      "ctcStart": 19.11,
+      "ctcEnd": 19.17,
+      "confidence": 0.0002,
+      "time": 19.03,
+      "end": 19.4
+    }
+  ],
+  "timingNote": "Local SenseVoice CTC, 60 ms resolution, 80 ms emission lead; singing onset estimates, no human listening certification."
+}

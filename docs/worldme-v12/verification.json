@@ -1,0 +1,35 @@
+{
+  "passed": true,
+  "frameSize": [
+    1920,
+    1080
+  ],
+  "fps": 60,
+  "totalFrames": 13014,
+  "newFrames": 3636,
+  "rendererRequired": "NVIDIA GeForce RTX 5070 Laptop GPU / ANGLE D3D11",
+  "encoder": "h264_nvenc",
+  "browserSamples": 669,
+  "encodedKeyframes": 29,
+  "joinFrames": 10,
+  "audioCorrelationMinimum": 0.999533158449021,
+  "maxEncodedSourceMAE": 6.289585262345679,
+  "maxEncodedJoinMAE": 0.17661008230452674,
+  "fullDecode": true,
+  "reviewPlayer": true,
+  "visualReview": "Keyframes and dense reference contact sheets inspected; not a claim of frame-by-frame review of the entire MV.",
+  "sources": {
+    "src/worldme-v12/anim.js": "3192febe05c704b10255047ada8a585985e29ffd217228e2ec5261ee52da8dc8",
+    "src/worldme-v12/boundary.js": "7a631e1ad17dc10cb50ae99adca712d12219d2972ac7be2994c48f4f21f2ab6a",
+    "src/worldme-v12/common.js": "bcd0ccb60c16204d5974d517c434be1751a17128669ec871150bf543a1eaa814",
+    "src/worldme-v12/ending.js": "9cc45aa57ccccaae0e943d5fbff372d9bbca9dec9731e67af2109a50977df83c",
+    "src/worldme-v12/music.js": "ec27c5722d5c7e2a34119b70abf9da153347d590cc912cb6e642bd4403941e00",
+    "src/worldme-v12/opening.js": "78a974445b286cbff6c003ea58f14c6a313c442204f7ae2c004ede4d90ef2a7e",
+    "src/worldme-v12/sandbox.js": "5a91891d147217c7e944e93d51a6bf8d65b8a0f2ac6ad27cc4d3539f9dd92e18",
+    "src/worldme-v12/screen.js": "d81ef6defe9c607edd7474af6df2a8d0697eb829bf70fe983a83e36fed6bc934",
+    "src/worldme-v12/timeline.js": "dcc6dab26aa6cd4321ed5b0050292c1677a22fb2cb9e47ce8ac6fbab1e0e3ce1",
+    "src/worldme-v8/full.wav": "7acaf15afdb2724704fe28fd6482987c5325f760b4bafdf425669a09916727b7",
+    "output/worldme-v12-full.mp4": "a4183fb414107fea6e922a6ba850728bf362c7a900fc1a5d3a58c78737e222f3",
+    "output/worldme-v12-studies.mp4": "43bcb873ceebc8e019b54989b715f1c72628b28f6e09129105ad3934bb1dd439"
+  }
+}

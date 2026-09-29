@@ -1,0 +1,431 @@
+{
+  "id": "chorus",
+  "start": 64.3,
+  "duration": 14.5,
+  "lines": [
+    {
+      "id": 0,
+      "text": "If I can",
+      "firstWord": 0,
+      "lastWord": 3,
+      "start": 0.07,
+      "end": 0.97
+    },
+    {
+      "id": 1,
+      "text": "If I can give you all the stimulations",
+      "firstWord": 3,
+      "lastWord": 11,
+      "start": 0.97,
+      "end": 3.79
+    },
+    {
+      "id": 2,
+      "text": "Then I can",
+      "firstWord": 11,
+      "lastWord": 14,
+      "start": 3.79,
+      "end": 4.69
+    },
+    {
+      "id": 3,
+      "text": "Then I can be your only satisfaction",
+      "firstWord": 14,
+      "lastWord": 21,
+      "start": 4.69,
+      "end": 7.39
+    },
+    {
+      "id": 4,
+      "text": "If I can make you happy",
+      "firstWord": 21,
+      "lastWord": 27,
+      "start": 7.39,
+      "end": 9.25
+    },
+    {
+      "id": 5,
+      "text": "I will run the execution",
+      "firstWord": 27,
+      "lastWord": 32,
+      "start": 9.25,
+      "end": 11.23
+    },
+    {
+      "id": 6,
+      "text": "Though we're trapped",
+      "firstWord": 32,
+      "lastWord": 35,
+      "start": 11.23,
+      "end": 12.49
+    },
+    {
+      "id": 7,
+      "text": "In this strange strange simulation",
+      "firstWord": 35,
+      "lastWord": 40,
+      "start": 12.49,
+      "end": 14.5
+    }
+  ],
+  "sourceStart": 64.3,
+  "fps": 60,
+  "bpm": 130.1,
+  "beats": [
+    0.07,
+    0.5312,
+    0.9924,
+    1.4536,
+    1.9147,
+    2.3759,
+    2.8371,
+    3.2983,
+    3.7595,
+    4.2207,
+    4.6818,
+    5.143,
+    5.6042,
+    6.0654,
+    6.5266,
+    6.9878,
+    7.4489,
+    7.9101,
+    8.3713,
+    8.8325,
+    9.2937,
+    9.7549,
+    10.216,
+    10.6772,
+    11.1384,
+    11.5996,
+    12.0608,
+    12.522,
+    12.9831,
+    13.4443,
+    13.9055,
+    14.3667
+  ],
+  "words": [
+    {
+      "word": "If",
+      "ctcStart": 0.15,
+      "ctcEnd": 0.21,
+      "confidence": 0.0,
+      "time": 0.07,
+      "end": 0.37
+    },
+    {
+      "word": "I",
+      "ctcStart": 0.45,
+      "ctcEnd": 0.51,
+      "confidence": 0.0001,
+      "time": 0.37,
+      "end": 0.61
+    },
+    {
+      "word": "can",
+      "ctcStart": 0.69,
+      "ctcEnd": 0.75,
+      "confidence": 0.7101,
+      "time": 0.61,
+      "end": 0.97
+    },
+    {
+      "word": "If",
+      "ctcStart": 1.05,
+      "ctcEnd": 1.11,
+      "confidence": 0.0,
+      "time": 0.97,
+      "end": 1.33
+    },
+    {
+      "word": "I",
+      "ctcStart": 1.41,
+      "ctcEnd": 1.47,
+      "confidence": 0.0002,
+      "time": 1.33,
+      "end": 1.51
+    },
+    {
+      "word": "can",
+      "ctcStart": 1.59,
+      "ctcEnd": 1.65,
+      "confidence": 0.6206,
+      "time": 1.51,
+      "end": 1.87
+    },
+    {
+      "word": "give",
+      "ctcStart": 1.95,
+      "ctcEnd": 2.01,
+      "confidence": 0.4589,
+      "time": 1.87,
+      "end": 2.11
+    },
+    {
+      "word": "you",
+      "ctcStart": 2.19,
+      "ctcEnd": 2.25,
+      "confidence": 0.5133,
+      "time": 2.11,
+      "end": 2.35
+    },
+    {
+      "word": "all",
+      "ctcStart": 2.43,
+      "ctcEnd": 2.49,
+      "confidence": 0.1855,
+      "time": 2.35,
+      "end": 2.53
+    },
+    {
+      "word": "the",
+      "ctcStart": 2.61,
+      "ctcEnd": 2.67,
+      "confidence": 0.1158,
+      "time": 2.53,
+      "end": 2.83
+    },
+    {
+      "word": "stimulations",
+      "ctcStart": 2.91,
+      "ctcEnd": 3.69,
+      "confidence": 0.0005,
+      "time": 2.83,
+      "end": 3.79
+    },
+    {
+      "word": "Then",
+      "ctcStart": 3.87,
+      "ctcEnd": 3.93,
+      "confidence": 0.0,
+      "time": 3.79,
+      "end": 4.15
+    },
+    {
+      "word": "I",
+      "ctcStart": 4.23,
+      "ctcEnd": 4.29,
+      "confidence": 0.0001,
+      "time": 4.15,
+      "end": 4.39
+    },
+    {
+      "word": "can",
+      "ctcStart": 4.47,
+      "ctcEnd": 4.53,
+      "confidence": 0.4166,
+      "time": 4.39,
+      "end": 4.69
+    },
+    {
+      "word": "Then",
+      "ctcStart": 4.77,
+      "ctcEnd": 4.83,
+      "confidence": 0.0004,
+      "time": 4.69,
+      "end": 5.05
+    },
+    {
+      "word": "I",
+      "ctcStart": 5.13,
+      "ctcEnd": 5.19,
+      "confidence": 0.0001,
+      "time": 5.05,
+      "end": 5.29
+    },
+    {
+      "word": "can",
+      "ctcStart": 5.37,
+      "ctcEnd": 5.43,
+      "confidence": 0.459,
+      "time": 5.29,
+      "end": 5.53
+    },
+    {
+      "word": "be",
+      "ctcStart": 5.61,
+      "ctcEnd": 5.67,
+      "confidence": 0.5768,
+      "time": 5.53,
+      "end": 5.83
+    },
+    {
+      "word": "your",
+      "ctcStart": 5.91,
+      "ctcEnd": 5.97,
+      "confidence": 0.3272,
+      "time": 5.83,
+      "end": 6.13
+    },
+    {
+      "word": "only",
+      "ctcStart": 6.21,
+      "ctcEnd": 6.27,
+      "confidence": 0.047,
+      "time": 6.13,
+      "end": 6.91
+    },
+    {
+      "word": "satisfaction",
+      "ctcStart": 6.99,
+      "ctcEnd": 7.05,
+      "confidence": 0.0113,
+      "time": 6.91,
+      "end": 7.39
+    },
+    {
+      "word": "If",
+      "ctcStart": 7.47,
+      "ctcEnd": 7.53,
+      "confidence": 0.0,
+      "time": 7.39,
+      "end": 7.81
+    },
+    {
+      "word": "I",
+      "ctcStart": 7.89,
+      "ctcEnd": 7.95,
+      "confidence": 0.0003,
+      "time": 7.81,
+      "end": 8.05
+    },
+    {
+      "word": "can",
+      "ctcStart": 8.13,
+      "ctcEnd": 8.19,
+      "confidence": 0.8903,
+      "time": 8.05,
+      "end": 8.35
+    },
+    {
+      "word": "make",
+      "ctcStart": 8.43,
+      "ctcEnd": 8.49,
+      "confidence": 0.5659,
+      "time": 8.35,
+      "end": 8.53
+    },
+    {
+      "word": "you",
+      "ctcStart": 8.61,
+      "ctcEnd": 8.67,
+      "confidence": 0.9266,
+      "time": 8.53,
+      "end": 8.77
+    },
+    {
+      "word": "happy",
+      "ctcStart": 8.85,
+      "ctcEnd": 8.91,
+      "confidence": 0.8718,
+      "time": 8.77,
+      "end": 9.25
+    },
+    {
+      "word": "I",
+      "ctcStart": 9.33,
+      "ctcEnd": 9.39,
+      "confidence": 0.0003,
+      "time": 9.25,
+      "end": 9.49
+    },
+    {
+      "word": "will",
+      "ctcStart": 9.57,
+      "ctcEnd": 9.63,
+      "confidence": 0.0066,
+      "time": 9.49,
+      "end": 9.73
+    },
+    {
+      "word": "run",
+      "ctcStart": 9.81,
+      "ctcEnd": 9.87,
+      "confidence": 0.0024,
+      "time": 9.73,
+      "end": 9.97
+    },
+    {
+      "word": "the",
+      "ctcStart": 10.05,
+      "ctcEnd": 10.11,
+      "confidence": 0.0027,
+      "time": 9.97,
+      "end": 10.27
+    },
+    {
+      "word": "execution",
+      "ctcStart": 10.35,
+      "ctcEnd": 10.41,
+      "confidence": 0.366,
+      "time": 10.27,
+      "end": 11.23
+    },
+    {
+      "word": "Though",
+      "ctcStart": 11.31,
+      "ctcEnd": 11.37,
+      "confidence": 0.0,
+      "time": 11.23,
+      "end": 11.59
+    },
+    {
+      "word": "we're",
+      "ctcStart": 11.67,
+      "ctcEnd": 11.91,
+      "confidence": 0.0087,
+      "time": 11.59,
+      "end": 12.07
+    },
+    {
+      "word": "trapped",
+      "ctcStart": 12.15,
+      "ctcEnd": 12.21,
+      "confidence": 0.0935,
+      "time": 12.07,
+      "end": 12.49
+    },
+    {
+      "word": "In",
+      "ctcStart": 12.57,
+      "ctcEnd": 12.63,
+      "confidence": 0.0,
+      "time": 12.49,
+      "end": 12.67
+    },
+    {
+      "word": "this",
+      "ctcStart": 12.75,
+      "ctcEnd": 12.81,
+      "confidence": 0.2829,
+      "time": 12.67,
+      "end": 12.97
+    },
+    {
+      "word": "strange",
+      "ctcStart": 13.05,
+      "ctcEnd": 13.11,
+      "confidence": 0.1076,
+      "time": 12.97,
+      "end": 13.45
+    },
+    {
+      "word": "strange",
+      "ctcStart": 13.53,
+      "ctcEnd": 13.59,
+      "confidence": 0.1151,
+      "time": 13.45,
+      "end": 13.87
+    },
+    {
+      "word": "simulation",
+      "ctcStart": 13.95,
+      "ctcEnd": 14.01,
+      "confidence": 0.001,
+      "time": 13.87,
+      "end": 14.5
+    }
+  ],
+  "timingNote": "Local SenseVoice CTC, 60 ms resolution, 80 ms emission lead; singing onset estimates, no human listening certification."
+}

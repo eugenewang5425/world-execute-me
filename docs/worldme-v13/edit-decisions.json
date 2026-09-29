@@ -1,0 +1,192 @@
+{
+  "fps": 60,
+  "cuts": [
+    {
+      "name": "opening",
+      "source": "output/worldme-v13-opening.mp4",
+      "sourceFrame": 0,
+      "startFrame": 0,
+      "frames": 2052,
+      "file": "output/v13-assembly/part-00.mp4",
+      "postEffects": {
+        "shakeEvents": 0,
+        "inversionIntervals": 0
+      }
+    },
+    {
+      "name": "geometry",
+      "source": "output/worldme-v13-geometry.mp4",
+      "sourceFrame": 0,
+      "startFrame": 2052,
+      "frames": 1206,
+      "file": "output/v13-assembly/part-01.mp4",
+      "postEffects": {
+        "shakeEvents": 0,
+        "inversionIntervals": 0
+      }
+    },
+    {
+      "name": "base",
+      "source": "output/worldme-v12-full.mp4",
+      "sourceFrame": 3258,
+      "startFrame": 3258,
+      "frames": 4380,
+      "file": "output/v13-assembly/part-02.mp4",
+      "postEffects": {
+        "shakeEvents": 68,
+        "inversionIntervals": 0
+      }
+    },
+    {
+      "name": "training",
+      "source": "output/worldme-v13-training.mp4",
+      "sourceFrame": 0,
+      "startFrame": 7638,
+      "frames": 222,
+      "file": "output/v13-assembly/part-03.mp4",
+      "postEffects": {
+        "shakeEvents": 0,
+        "inversionIntervals": 0
+      }
+    },
+    {
+      "name": "base",
+      "source": "output/worldme-v12-full.mp4",
+      "sourceFrame": 7860,
+      "startFrame": 7860,
+      "frames": 1314,
+      "file": "output/v13-assembly/part-04.mp4",
+      "postEffects": {
+        "shakeEvents": 0,
+        "inversionIntervals": 0
+      }
+    },
+    {
+      "name": "execution",
+      "source": "output/worldme-v13-execution.mp4",
+      "sourceFrame": 0,
+      "startFrame": 9174,
+      "frames": 846,
+      "file": "output/v13-assembly/part-05.mp4",
+      "postEffects": {
+        "shakeEvents": 0,
+        "inversionIntervals": 0
+      }
+    },
+    {
+      "name": "base",
+      "source": "output/worldme-v12-full.mp4",
+      "sourceFrame": 10020,
+      "startFrame": 10020,
+      "frames": 1149,
+      "file": "output/v13-assembly/part-06.mp4",
+      "postEffects": {
+        "shakeEvents": 24,
+        "inversionIntervals": 7
+      }
+    },
+    {
+      "name": "love",
+      "source": "output/worldme-v13-love.mp4",
+      "sourceFrame": 0,
+      "startFrame": 11169,
+      "frames": 1845,
+      "file": "output/v13-assembly/part-07.mp4",
+      "postEffects": {
+        "shakeEvents": 0,
+        "inversionIntervals": 0
+      }
+    }
+  ],
+  "newFrames": 6171,
+  "totalFrames": 13014,
+  "effects": {
+    "totalWordImpulses": 115,
+    "loveWindows": [
+      {
+        "startFrame": 11133,
+        "endFrame": 11169,
+        "word": "love",
+        "highBandPeak": 109.13561408251661
+      },
+      {
+        "startFrame": 11349,
+        "endFrame": 11392,
+        "word": "love",
+        "highBandPeak": 125.557970517063
+      },
+      {
+        "startFrame": 11601,
+        "endFrame": 11619,
+        "word": "love",
+        "highBandPeak": 110.88214865023185
+      },
+      {
+        "startFrame": 11795,
+        "endFrame": 11892,
+        "word": "love",
+        "highBandPeak": 135.79339642549343
+      }
+    ]
+  },
+  "outputs": [
+    {
+      "file": "output/worldme-v13-full.mp4",
+      "meta": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1920,
+            "height": 1080,
+            "r_frame_rate": "60/1",
+            "duration": "216.900000",
+            "nb_frames": "13014"
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "r_frame_rate": "0/0",
+            "duration": "216.900000",
+            "nb_frames": "10169"
+          }
+        ],
+        "format": {
+          "duration": "216.900000",
+          "size": "505730578"
+        }
+      },
+      "decode": "passed"
+    },
+    {
+      "file": "output/worldme-v13-studies.mp4",
+      "meta": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1920,
+            "height": 1080,
+            "r_frame_rate": "60/1",
+            "duration": "102.850000",
+            "nb_frames": "6171"
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "r_frame_rate": "0/0",
+            "duration": "102.850000",
+            "nb_frames": "4823"
+          }
+        ],
+        "format": {
+          "duration": "102.850000",
+          "size": "189778336"
+        }
+      },
+      "decode": "passed"
+    }
+  ]
+}

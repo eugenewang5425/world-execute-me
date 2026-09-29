@@ -1,0 +1,338 @@
+{
+  "passed": true,
+  "keyframes": [
+    {
+      "study": "opening",
+      "time": 0.2,
+      "sourceToEncodedMAE": 1.423616898148148
+    },
+    {
+      "study": "opening",
+      "time": 9,
+      "sourceToEncodedMAE": 2.1284934413580245
+    },
+    {
+      "study": "opening",
+      "time": 17.2,
+      "sourceToEncodedMAE": 2.033249742798354
+    },
+    {
+      "study": "opening",
+      "time": 19.3,
+      "sourceToEncodedMAE": 2.128622685185185
+    },
+    {
+      "study": "opening",
+      "time": 24,
+      "sourceToEncodedMAE": 2.5339949845679013
+    },
+    {
+      "study": "opening",
+      "time": 31,
+      "sourceToEncodedMAE": 2.6157806069958847
+    },
+    {
+      "study": "geometry",
+      "time": 3.7,
+      "sourceToEncodedMAE": 0.9727906378600824
+    },
+    {
+      "study": "geometry",
+      "time": 6.8,
+      "sourceToEncodedMAE": 0.7527636316872428
+    },
+    {
+      "study": "geometry",
+      "time": 8.7,
+      "sourceToEncodedMAE": 0.782255658436214
+    },
+    {
+      "study": "geometry",
+      "time": 10.9,
+      "sourceToEncodedMAE": 2.124945987654321
+    },
+    {
+      "study": "geometry",
+      "time": 13,
+      "sourceToEncodedMAE": 1.957460133744856
+    },
+    {
+      "study": "geometry",
+      "time": 18.4,
+      "sourceToEncodedMAE": 2.0959561471193418
+    },
+    {
+      "study": "geometry",
+      "time": 20.8,
+      "sourceToEncodedMAE": 2.1641319444444442
+    },
+    {
+      "study": "sensation",
+      "time": 1.8,
+      "sourceToEncodedMAE": 2.1535063014403293
+    },
+    {
+      "study": "sensation",
+      "time": 3.1,
+      "sourceToEncodedMAE": 2.2464924125514405
+    },
+    {
+      "study": "sensation",
+      "time": 4,
+      "sourceToEncodedMAE": 2.1847048611111113
+    },
+    {
+      "study": "roles",
+      "time": 1.9,
+      "sourceToEncodedMAE": 2.1260018004115224
+    },
+    {
+      "study": "roles",
+      "time": 2.8,
+      "sourceToEncodedMAE": 2.1409201388888888
+    },
+    {
+      "study": "roles",
+      "time": 5.8,
+      "sourceToEncodedMAE": 2.109068287037037
+    },
+    {
+      "study": "roles",
+      "time": 10.4,
+      "sourceToEncodedMAE": 2.121702031893004
+    },
+    {
+      "study": "systems",
+      "time": 1.8,
+      "sourceToEncodedMAE": 2.2065496399176956
+    },
+    {
+      "study": "systems",
+      "time": 3.3,
+      "sourceToEncodedMAE": 2.160108024691358
+    },
+    {
+      "study": "systems",
+      "time": 8.5,
+      "sourceToEncodedMAE": 3.366216563786008
+    },
+    {
+      "study": "systems",
+      "time": 9.7,
+      "sourceToEncodedMAE": 2.8234780092592593
+    },
+    {
+      "study": "systems",
+      "time": 10.6,
+      "sourceToEncodedMAE": 2.407695473251029
+    },
+    {
+      "study": "systems",
+      "time": 13,
+      "sourceToEncodedMAE": 2.2605697016460904
+    },
+    {
+      "study": "systems",
+      "time": 17.6,
+      "sourceToEncodedMAE": 2.1482793209876543
+    },
+    {
+      "study": "systems",
+      "time": 21.7,
+      "sourceToEncodedMAE": 2.31809670781893
+    },
+    {
+      "study": "systems",
+      "time": 27.2,
+      "sourceToEncodedMAE": 2.208684413580247
+    },
+    {
+      "study": "systems",
+      "time": 34.55,
+      "sourceToEncodedMAE": 2.2338985339506174
+    },
+    {
+      "study": "systems",
+      "time": 37.5,
+      "sourceToEncodedMAE": 2.329564686213992
+    },
+    {
+      "study": "systems",
+      "time": 39.9,
+      "sourceToEncodedMAE": 2.1617914094650206
+    },
+    {
+      "study": "systems",
+      "time": 43.65,
+      "sourceToEncodedMAE": 2.152931455761317
+    },
+    {
+      "study": "systems",
+      "time": 47.5,
+      "sourceToEncodedMAE": 2.159749871399177
+    },
+    {
+      "study": "learning",
+      "time": 0.2,
+      "sourceToEncodedMAE": 2.2010956790123455
+    },
+    {
+      "study": "learning",
+      "time": 1.5,
+      "sourceToEncodedMAE": 2.138187371399177
+    },
+    {
+      "study": "learning",
+      "time": 3.6,
+      "sourceToEncodedMAE": 2.1833571244855965
+    }
+  ],
+  "joinFrames": [
+    {
+      "frame": 0,
+      "source": "opening",
+      "mae": 0.004437371399176954
+    },
+    {
+      "frame": 2051,
+      "source": "opening",
+      "mae": 0.032346322016460906
+    },
+    {
+      "frame": 2052,
+      "source": "geometry",
+      "mae": 0.00474729938271605
+    },
+    {
+      "frame": 3323,
+      "source": "geometry",
+      "mae": 0.3041872427983539
+    },
+    {
+      "frame": 3324,
+      "source": "base",
+      "mae": 0.45933706275720165
+    },
+    {
+      "frame": 3857,
+      "source": "base",
+      "mae": 0.13447145061728394
+    },
+    {
+      "frame": 3858,
+      "source": "sensation",
+      "mae": 0.02221900720164609
+    },
+    {
+      "frame": 4301,
+      "source": "sensation",
+      "mae": 0.04000192901234568
+    },
+    {
+      "frame": 4302,
+      "source": "base",
+      "mae": 0.011206918724279836
+    },
+    {
+      "frame": 5633,
+      "source": "base",
+      "mae": 0.14791087962962962
+    },
+    {
+      "frame": 5634,
+      "source": "roles",
+      "mae": 0.012390689300411522
+    },
+    {
+      "frame": 6512,
+      "source": "roles",
+      "mae": 0.0884008487654321
+    },
+    {
+      "frame": 6513,
+      "source": "base",
+      "mae": 0.009185956790123457
+    },
+    {
+      "frame": 7859,
+      "source": "base",
+      "mae": 0.07267682613168724
+    },
+    {
+      "frame": 7860,
+      "source": "systems",
+      "mae": 0.007566229423868313
+    },
+    {
+      "frame": 10729,
+      "source": "systems",
+      "mae": 0.03766396604938271
+    },
+    {
+      "frame": 10730,
+      "source": "base",
+      "mae": 0.32459555041152266
+    },
+    {
+      "frame": 10937,
+      "source": "base",
+      "mae": 0.22701581790123457
+    },
+    {
+      "frame": 10938,
+      "source": "learning",
+      "mae": 0.1344528034979424
+    },
+    {
+      "frame": 11168,
+      "source": "learning",
+      "mae": 0.0316480195473251
+    },
+    {
+      "frame": 11169,
+      "source": "base",
+      "mae": 0.0036940586419753085
+    },
+    {
+      "frame": 13013,
+      "source": "base",
+      "mae": 0.003208590534979424
+    }
+  ],
+  "audioChecks": [
+    {
+      "start": 33.6,
+      "correlation": 0.9995549046635083
+    },
+    {
+      "start": 54.8,
+      "correlation": 0.9996355521604465
+    },
+    {
+      "start": 64,
+      "correlation": 0.9990704677873415
+    },
+    {
+      "start": 93.3,
+      "correlation": 0.9998878165518964
+    },
+    {
+      "start": 130.5,
+      "correlation": 0.9996343193720574
+    },
+    {
+      "start": 178.3,
+      "correlation": 0.9995492527216255
+    },
+    {
+      "start": 182,
+      "correlation": 0.9992812066698233
+    },
+    {
+      "start": 185.6,
+      "correlation": 0.9993846493957503
+    }
+  ],
+  "maxSourceMAE": 3.366216563786008,
+  "maxJoinMAE": 0.45933706275720165
+}
